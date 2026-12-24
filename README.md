@@ -1,0 +1,98 @@
+# GameDay Rules
+
+A fast, static directory of game-day rules for every NFL stadium and NBA arena: bag policy, max bag size, medical and diaper bag exceptions, allowed and prohibited items, cashless status, mobile ticketing, parking and transit.
+
+- **Scope:** 30 NFL stadiums + 30 NBA arenas = 60 venues. Shared venues are one page each: MetLife Stadium (Giants & Jets) and SoFi Stadium (Rams & Chargers). The Lakers (Crypto.com Arena) and Clippers (Intuit Dome) have separate pages.
+- **Stack:** Next.js (App Router) + TypeScript + Tailwind CSS. Every page is statically generated at build time.
+- **Hosting:** Vercel (free `*.vercel.app` subdomain for now).
+
+## Pages
+
+| Route | What it is |
+| --- | --- |
+| `/` | Search (team, venue, city), league tabs, bag-policy filters, venue cards |
+| `/nfl`, `/nba` | League index pages |
+| `/venues/[slug]` | Venue detail: At a Glance, bag policy, items, cashless & tickets, parking & transit, gate checklist, official source, FAQ + JSON-LD |
+| `/sitemap.xml`, `/robots.txt` | Generated from the venue data |
+
+## Data
+
+All venue data lives in **`src/data/venues.json`**, an array of venue objects. Types are in **`src/data/types.ts`**.
+
+Each venue has:
+
+```jsonc
+{
+  "slug": "metlife-stadium",
+  "name": "MetLife Stadium",
+  "league": "NFL",                  // "NFL" | "NBA"
+  "teams": ["New York Giants", "New York Jets"],
+  "city": "East Rutherford",
+  "state": "NJ",
+  "bagPolicy": {
+    "verdict": "clear-bag",        // "clear-bag" | "small-clutch-only" | "small-bag" | "size-limited"
+    "label": "Clear bag",          // short badge text
+    "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+    "rules": ["..."],
+    "medicalException": "...",
+    "diaperBagException": "...",
+    "bagCheck": "..."
+  },
+  "items": {
+    "portableChargers": { "status": "allowed", "note": "..." },   // status: allowed | restricted | prohibited | not-stated
+    "waterBottles": { "status": "...", "note": "..." },
+    "cameras": { "status": "...", "note": "..." },
+    "signs": { "status": "...", "note": "..." },
+    "umbrellas": { "status": "...", "note": "..." }
+  },
+  "cashless": { "status": "cashless", "note": "..." },          // "cashless" | "not-confirmed"
+  "mobileTicketing": { "required": true, "note": "..." },       // true | false | null
+  "parking": ["..."],
+  "transit": ["..."],
+  "officialSource": { "url": "https://...", "label": "..." },
+  "lastVerified": "2026-12-23",
+  "notes": ["..."]               // optional
+}
+```
+
+Bag policy verdicts:
+
+- `clear-bag`: NFL-style clear bag policy (clear bag up to 12" x 6" x 12" plus a small clutch). Also used for FedExForum's clear-bag rule.
+- `small-clutch-only`: only a small clutch, wristlet or wallet-size bag.
+- `small-bag`: small bags up to roughly 10" x 6" x 2" (or similar), no full-size purses or backpacks.
+- `size-limited`: bags allowed up to a larger limit such as 14" x 14" x 6".
+
+## Weekly update routine
+
+For each venue whose official policy page changed (or on the weekly pass):
+
+1. Open the venue's `officialSource.url` and compare it with the stored fields.
+2. Edit only that venue's object in `src/data/venues.json`. Keep the JSON valid (double quotes, no trailing commas).
+3. Set its `lastVerified` to the date you checked it, e.g. `"2026-12-30"`. The site shows this as "Verified Dec 2026".
+4. Validate and rebuild:
+
+   ```bash
+   npm run validate:data
+   npm run build
+   ```
+
+5. Commit and push. Vercel redeploys automatically from the connected GitHub repo.
+
+To add a venue, append a new object with a unique `slug`; its page, sitemap entry and cards are generated automatically.
+
+## Local development
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
+```
+
+## Configuration
+
+- `NEXT_PUBLIC_SITE_URL`: canonical site URL used for metadata, `sitemap.xml` and `robots.txt`. Defaults to `https://gamedayrules.vercel.app`. Set it in Vercel when a custom domain is added.
+
+## Disclaimer
+
+Policies change and can vary by event. Every venue page links to the official source. GameDay Rules is independent and not affiliated with the NFL, NBA or any team.

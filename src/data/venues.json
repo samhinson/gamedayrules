@@ -1,0 +1,3899 @@
+[
+  {
+    "slug": "state-farm-stadium",
+    "name": "State Farm Stadium",
+    "league": "NFL",
+    "teams": [
+      "Arizona Cardinals"
+    ],
+    "city": "Glendale",
+    "state": "AZ",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diapers and wipes must be in a clear bag; diaper bags are prohibited.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "Charging stations / portable charger rentals are located on multiple levels (e.g. Main Level sections 104, 123, 136)."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "One plain bottled water is referenced among allowed beverages; sports drinks and flavored water are not permitted. See the official page."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Personal still-photo cameras are welcome."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "State Farm Stadium and the Cardinals use a cashless, contactless approach for food, beverage and merchandise."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Digital ticketing via the Cardinals; see azcardinals.com/digitaltickets."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.statefarmstadium.com/clear-bag-policy",
+      "label": "State Farm Stadium Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "mercedes-benz-stadium",
+    "name": "Mercedes-Benz Stadium",
+    "league": "NFL",
+    "teams": [
+      "Atlanta Falcons"
+    ],
+    "city": "Atlanta",
+    "state": "GA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags must be clear and comply with the bag-size requirements. Baby items must be carried in an approved clear bag.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, handheld signs and flags may not exceed 3 ft x 5 ft."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Mercedes-Benz Stadium is a cashless venue; cash-to-card kiosks are available."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "A mobile ticket is required for entry."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.mercedesbenzstadium.com/visit/a-to-z-guide",
+      "label": "Mercedes-Benz Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "m-t-bank-stadium",
+    "name": "M&T Bank Stadium",
+    "league": "NFL",
+    "teams": [
+      "Baltimore Ravens"
+    ],
+    "city": "Baltimore",
+    "state": "MD",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Put child/diaper necessities into an approved clear bag.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners are permitted if not commercial, political or offensive."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "M&T Bank Stadium is a cashless venue; reverse ATMs on the lower level, club level and upper level."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "MTA Maryland park-and-ride and transit; call 410-539-5000 or visit mta.maryland.gov."
+    ],
+    "officialSource": {
+      "url": "https://www.baltimoreravens.com/game-day/nfl-bag-policy",
+      "label": "Ravens NFL Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "highmark-stadium",
+    "name": "Highmark Stadium",
+    "league": "NFL",
+    "teams": [
+      "Buffalo Bills"
+    ],
+    "city": "Orchard Park",
+    "state": "NY",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags accompanied by a child are approved.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "ChargeFUZE portable charger rentals available."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Bottles, thermoses and other beverage containers are not permitted."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Still cameras permitted; video cameras and cameras with extended lenses restricted."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners and signs generally permitted unless stadium management deems otherwise."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "All concession and retail locations accept cashless payment only; two reverse ATMs on site."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.buffalobills.com/stadium/a-z-guide",
+      "label": "Highmark Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "New Highmark Stadium opened for the 2026 season."
+    ]
+  },
+  {
+    "slug": "bank-of-america-stadium",
+    "name": "Bank of America Stadium",
+    "league": "NFL",
+    "teams": [
+      "Carolina Panthers"
+    ],
+    "city": "Charlotte",
+    "state": "NC",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "Transparent plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\", or",
+        "A purse, bag or clutch no larger than 4.5\" x 6.5\".",
+        "All non-transparent bags (backpacks, cinch bags, fanny packs, diaper bags, camera/binocular cases) and purses larger than 4.5\" x 6.5\" are prohibited."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "EZ Charger rental kiosks offer mobile power banks."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Two sealed, non-flavored 16.9 oz water bottles per person are allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Compact still cameras and binoculars permitted; video cameras, GoPros, tripods, selfie sticks and detachable lenses prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs and flags must be football or event related with no commercial or political messages."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are on the prohibited list."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless facility; credit, debit, touch-free payment or the Panthers app. Prepaid debit cards accepted."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All entry is via mobile tickets in the Panthers app or Ticketmaster."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.bankofamericastadium.com/stadium/boastadiumpolicies.html",
+      "label": "Bank of America Stadium Fan Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "soldier-field",
+    "name": "Soldier Field",
+    "league": "NFL",
+    "teams": [
+      "Chicago Bears"
+    ],
+    "city": "Chicago",
+    "state": "IL",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, flags and signs permitted if they don't obstruct others' views."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Soldier Field is a cashless venue."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.soldierfield.com/plan-your-visit/bag-policy",
+      "label": "Soldier Field Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "paycor-stadium",
+    "name": "Paycor Stadium",
+    "league": "NFL",
+    "teams": [
+      "Cincinnati Bengals"
+    ],
+    "city": "Cincinnati",
+    "state": "OH",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diapers and wipes can be carried in a clear bag; non-clear diaper bags are not permitted.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.bengals.com/stadium/prohibited-items-bag-policy",
+      "label": "Paycor Stadium Prohibited Items and Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "huntington-bank-field",
+    "name": "Huntington Bank Field",
+    "league": "NFL",
+    "teams": [
+      "Cleveland Browns"
+    ],
+    "city": "Cleveland",
+    "state": "OH",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags (with an appropriately aged child), nursing bags and medical bags are permitted after inspection at the medical exception entrances (Southwest or Southeast Canada Dry City Club entrance).",
+      "bagCheck": "Umbrellas and strollers may be checked at the Bag Check Tent at the SW corner of the stadium."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "For Browns games, cameras and video cameras are allowed if they don't interfere with others."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners and signs permitted at most events."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are not permitted (may be checked at the Bag Check Tent)."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Fully cashless stadium; cash-to-card machines available."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://huntingtonbankfield.com/clear-bag-prohibited-items/",
+      "label": "Huntington Bank Field Clear Bag & Prohibited Items"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "att-stadium",
+    "name": "AT&T Stadium",
+    "league": "NFL",
+    "teams": [
+      "Dallas Cowboys"
+    ],
+    "city": "Arlington",
+    "state": "TX",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Compact still cameras permitted; lenses longer than 3\" prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless stadium: all food, beverage, parking and retail transactions."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.attstadium.com/stadium-info/bags/",
+      "label": "AT&T Stadium Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "empower-field-at-mile-high",
+    "name": "Empower Field at Mile High",
+    "league": "NFL",
+    "teams": [
+      "Denver Broncos"
+    ],
+    "city": "Denver",
+    "state": "CO",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "Any bag no larger than 4.5\" x 6.5\", with or without a strap (includes fanny packs and crossbody bags).",
+        "Any clear bag no larger than 12\" x 6\" x 12\" (clear backpack, gallon zip-lock bag, clear carry bag, clear cinch bag).",
+        "Additional clothing, jackets, blankets and small collapsible umbrellas may be carried in hand."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diapers and wipes may be carried in an approved clear bag; diaper bags are not permitted.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Hand-held still camera photography welcomed for non-commercial use."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs or flags larger than 3 ft x 5 ft, not event related, or obstructing views are not allowed."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Small collapsible umbrellas may be carried in hand."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.empowerfieldatmilehigh.com/clear-bag-policy-1",
+      "label": "Empower Field Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "ford-field",
+    "name": "Ford Field",
+    "league": "NFL",
+    "teams": [
+      "Detroit Lions"
+    ],
+    "city": "Detroit",
+    "state": "MI",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Small clutch bag, camera and binocular cases not exceeding 4.5\" x 6.5\".",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Strollers, car seat carriers and diaper bags are not permitted.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Food, beverages or liquids (cans, bottles, boxes, flasks) are prohibited."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras with lenses longer than five inches are prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Large umbrellas are prohibited."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.fordfield.com/plan-your-visit/faqs-guest-help",
+      "label": "Ford Field FAQs & Guest Help"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "lambeau-field",
+    "name": "Lambeau Field",
+    "league": "NFL",
+    "teams": [
+      "Green Bay Packers"
+    ],
+    "city": "Green Bay",
+    "state": "WI",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Small cameras, binoculars and cell phones acceptable if carried loosely (no cases)."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are prohibited."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless payment; gameday parking is cashless."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Gameday parking is cashless; official lots listed around $50 on the A-Z guide."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.packers.com/lambeau-field/carry-in-policy",
+      "label": "Lambeau Field Carry-In Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "nrg-stadium",
+    "name": "NRG Stadium",
+    "league": "NFL",
+    "teams": [
+      "Houston Texans"
+    ],
+    "city": "Houston",
+    "state": "TX",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Necessary diaper bags and medical bags are subject to inspection before entry.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Handheld banners/signs generally permitted if event related and in good taste."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.nrgpark.com/a-z-guide/",
+      "label": "NRG Park A-Z Visitor Guide"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Bag policies vary per event; all Texans games and NFL events follow the NFL Clear Bag Policy."
+    ]
+  },
+  {
+    "slug": "lucas-oil-stadium",
+    "name": "Lucas Oil Stadium",
+    "league": "NFL",
+    "teams": [
+      "Indianapolis Colts"
+    ],
+    "city": "Indianapolis",
+    "state": "IN",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Medical exceptions are permitted at all gates; bags with medical devices and supplies, including breast pumps, are allowed after inspection.",
+      "diaperBagException": "All other bags, including diaper bags, must adhere to the clear bag policy. Diapers can be carried in a clear bag.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "An empty plastic water bottle may be brought in and filled at water stations."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners permitted on an event-by-event basis if in good taste."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Completely cashless for all events, including retail, concessions, bars and the Colts Pro Shop."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.lucasoilstadium.com/attending-an-event/clear-bag-policy/",
+      "label": "Lucas Oil Stadium Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "everbank-stadium",
+    "name": "EverBank Stadium",
+    "league": "NFL",
+    "teams": [
+      "Jacksonville Jaguars"
+    ],
+    "city": "Jacksonville",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Dream Finders Fan Lockers available at Gate 1 (small lockers 11\" W x 6\" H x 15\" D)."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Two 16.9 oz factory-sealed water bottles per ticket allowed for Jaguars games."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless venue; ATMs have been removed from the premises."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://everbankstadium.com/a-z-guide",
+      "label": "EverBank Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Outside food is permitted for Jaguars home games if unwrapped and placed in a one-gallon clear plastic bag."
+    ]
+  },
+  {
+    "slug": "arrowhead-stadium",
+    "name": "GEHA Field at Arrowhead Stadium",
+    "league": "NFL",
+    "teams": [
+      "Kansas City Chiefs"
+    ],
+    "city": "Kansas City",
+    "state": "MO",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions for medically necessary items and accessibility needs after security screening.",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.gehafieldatarrowhead.com/plan-your-visit/clear-bag-policy",
+      "label": "Arrowhead Stadium Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "allegiant-stadium",
+    "name": "Allegiant Stadium",
+    "league": "NFL",
+    "teams": [
+      "Las Vegas Raiders"
+    ],
+    "city": "Las Vegas",
+    "state": "NV",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "Bags must be clear plastic, vinyl or PVC and must not exceed 12\" x 6\" x 12\".",
+        "One-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Small clutch bags, purses or wallets, 4.5\" x 6.5\" x 2\" or smaller.",
+        "Binoculars allowed; binocular cases are not permitted."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Bag check available: North (Lot B, south of Hacienda Ave), West (5455 Polaris Ave), East (Lot E). $20 per bag, cashless."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "chargeFUZE portable charger rentals via the chargeFUZE app."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Empty, soft-sided water bottles are permitted."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless venue; cash not accepted at parking, retail or concessions. Cash-to-card kiosks available."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Entry with a valid electronic ticket on a mobile device (or commemorative ticket stock). PDF print-at-home tickets not accepted."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Rideshare, taxi or public transit are the most convenient ways to reach the stadium from Harry Reid International Airport."
+    ],
+    "officialSource": {
+      "url": "https://www.allegiantstadium.com/plan-your-visit/a-z-guide",
+      "label": "Allegiant Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "sofi-stadium",
+    "name": "SoFi Stadium",
+    "league": "NFL",
+    "teams": [
+      "Los Angeles Rams",
+      "Los Angeles Chargers"
+    ],
+    "city": "Inglewood",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are on the prohibited list; carry baby items in an approved clear bag.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "One 20 oz factory-sealed plastic water bottle per guest, or one 20 oz empty clear reusable bottle. Hard-sided and collapsible bottles prohibited."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Still cameras for personal use OK; tripods, monopods and selfie sticks prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Handheld banners and signs permitted if they don't contain advertising."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Only small, collapsible umbrellas that fit in an approved clear bag."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless facility; all points of sale are credit, debit or gift card only."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.sofistadium.com/plan-your-visit/stadium-policies",
+      "label": "SoFi Stadium Stadium Policies"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "hard-rock-stadium",
+    "name": "Hard Rock Stadium",
+    "league": "NFL",
+    "teams": [
+      "Miami Dolphins"
+    ],
+    "city": "Miami Gardens",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Factory-sealed plastic bottles of water 20 oz or less permitted; reusable water bottles not permitted."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Video cameras, monopods, tripods, selfie sticks, audio recorders and professional cameras prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cash no longer accepted at parking gates, box office, concessions and retail; ATMs removed."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.hardrockstadium.com/stadium-policy/",
+      "label": "Hard Rock Stadium Stadium Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "us-bank-stadium",
+    "name": "U.S. Bank Stadium",
+    "league": "NFL",
+    "teams": [
+      "Minnesota Vikings"
+    ],
+    "city": "Minneapolis",
+    "state": "MN",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Medical necessity bags allowed on a case-by-case basis.",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Vikings games: one 32 oz factory-sealed plastic bottle of water per person."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Still cameras for personal use welcome."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Handheld banners and signs 18\" x 24\" or smaller permitted."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cash payments are not accepted inside U.S. Bank Stadium."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.usbankstadium.com/plan-your-visit/a-z-guide",
+      "label": "U.S. Bank Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "gillette-stadium",
+    "name": "Gillette Stadium",
+    "league": "NFL",
+    "teams": [
+      "New England Patriots"
+    ],
+    "city": "Foxborough",
+    "state": "MA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One-gallon clear plastic freezer bag (does not exceed 11\" x 11\").",
+        "Bag that is clear plastic, vinyl or PVC (does not exceed 12\" x 12\" x 6\").",
+        "Small wristlet or handheld wallet not to exceed 6.5\" x 4.5\".",
+        "Bags of any other kind are not permitted."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Still cameras allowed without a case."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners/flags may be prohibited due to size or message content."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Completely cashless stadium; only contactless payment options accepted. No ATMs on site."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "See the Gillette Stadium Transportation page for public transportation options."
+    ],
+    "officialSource": {
+      "url": "https://www.gillettestadium.com/bag-policy/",
+      "label": "Gillette Stadium Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "caesars-superdome",
+    "name": "Caesars Superdome",
+    "league": "NFL",
+    "teams": [
+      "New Orleans Saints"
+    ],
+    "city": "New Orleans",
+    "state": "LA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "Clear vinyl bag no larger than 12\" x 12\" x 6\", or one gallon-size Ziploc bag.",
+        "Small clutch purse no larger than 4.5\" x 6.5\", with or without a strap.",
+        "Any other bag is prohibited. Express lanes at all entrances for guests without bags."
+      ],
+      "medicalException": "Exception for medically necessary items after inspection and tagging.",
+      "diaperBagException": "Diaper bags must comply with the NFL clear bag policy.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless operation including concessions, merchandise and parking."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Parking garages accept credit and debit cards only."
+    ],
+    "transit": [
+      "A public transportation stop is on Poydras Street across from Gate A, ground level."
+    ],
+    "officialSource": {
+      "url": "https://www.caesarssuperdome.com/plan-your-visit/nfl-bag-and-screening-policies",
+      "label": "Caesars Superdome NFL Bag & Screening Policies"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "metlife-stadium",
+    "name": "MetLife Stadium",
+    "league": "NFL",
+    "teams": [
+      "New York Giants",
+      "New York Jets"
+    ],
+    "city": "East Rutherford",
+    "state": "NJ",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear bag 12\" x 6\" x 12\" or smaller per person.",
+        "Small non-clear purse/handbag (clutch-type) 4.5\" x 6.5\" or smaller.",
+        "Non-clear bags exceeding 4.5\" x 6.5\" are not permitted, including purses, camera/binocular cases, backpacks, fanny packs, diaper bags and briefcases."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "Mobile charging kiosks rent portable chargers."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are on the prohibited list."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cash-free venue; cash not accepted at concession stands or retail locations."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Tickets to all events are accessible via mobile device only."
+    },
+    "parking": [
+      "Parking fees may be paid via cash, credit card or pre-paid permit."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.metlifestadium.com/plan-your-visit/clear-bag-policy",
+      "label": "MetLife Stadium Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "lincoln-financial-field",
+    "name": "Lincoln Financial Field",
+    "league": "NFL",
+    "teams": [
+      "Philadelphia Eagles"
+    ],
+    "city": "Philadelphia",
+    "state": "PA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Still cameras permitted if the lens does not exceed the stated limit."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs, banners and flags smaller than 18 x 24, event-related and handheld are permitted."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless stadium; cash-to-card machines in the Pepsi lobby, section 105 and other locations."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.lincolnfinancialfield.com/a-z-stadium-information/",
+      "label": "Lincoln Financial Field A-Z Stadium Information"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "acrisure-stadium",
+    "name": "Acrisure Stadium",
+    "league": "NFL",
+    "teams": [
+      "Pittsburgh Steelers"
+    ],
+    "city": "Pittsburgh",
+    "state": "PA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags containing medically necessary items are permitted after inspection at the gate.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Factory-sealed plastic bottles of water or soft drinks 24 oz or less permitted."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://acrisurestadium.com/guest-services/clear-bag-policy/",
+      "label": "Acrisure Stadium Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Outside food of any kind is allowed if contained in a clear plastic bag."
+    ]
+  },
+  {
+    "slug": "levis-stadium",
+    "name": "Levi's Stadium",
+    "league": "NFL",
+    "teams": [
+      "San Francisco 49ers"
+    ],
+    "city": "Santa Clara",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags accompanying a child are permitted but subject to search and tagging.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Factory-sealed plastic water bottles under 24 oz, or reusable transparent water bottles."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras with lenses larger than 3 inches prohibited."
+      },
+      "signs": {
+        "status": "prohibited",
+        "note": "For NFL games, signs and banners of any size or type are not permitted."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas allowed if they don't obstruct other fans' views."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless venue; reverse ATMs at section C117 and section 130."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Mobile ticketing; see 49ers.com/tickets/mobile."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.levisstadium.com/bagpolicy/",
+      "label": "Levi's Stadium Bag Policy"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "For all events, food may be brought in if placed in clear plastic wrappings or bags that comply with the NFL bag policy."
+    ]
+  },
+  {
+    "slug": "lumen-field",
+    "name": "Lumen Field",
+    "league": "NFL",
+    "teams": [
+      "Seattle Seahawks"
+    ],
+    "city": "Seattle",
+    "state": "WA",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Clear backpacks within the dimensions and with no more than 2 pockets.",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Exceptions for medically necessary items, including diaper bags, after inspection at the designated entrance.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Lumen Field publishes a cashless stadium guide."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.lumenfield.com/plan-your-visit-stadium-guide/clear-bag-policy",
+      "label": "Lumen Field Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "raymond-james-stadium",
+    "name": "Raymond James Stadium",
+    "league": "NFL",
+    "teams": [
+      "Tampa Bay Buccaneers"
+    ],
+    "city": "Tampa",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "No bags (clutch only)",
+      "maxDimensions": "4.5\" x 6.5\" clutch purse",
+      "rules": [
+        "A \"No Bag\" policy is in effect for all events.",
+        "Guests may bring one clutch purse no larger than 4.5\" x 6.5\".",
+        "Return all other bags to your vehicle or use the storage lockers on Tom McEwen Blvd, south of the Suzuki Marine gate."
+      ],
+      "medicalException": "Contact Guest Services for medical or special needs exceptions.",
+      "diaperBagException": "Contact Guest Services for diaper bag / special needs exceptions.",
+      "bagCheck": "Storage lockers for rent on Tom McEwen Blvd, south of Gate Suzuki Marine."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional cameras, cameras with detachable lenses and attachable phone lenses restricted."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Only handheld signs 11\" x 17\" or smaller; no wood or metal; not commercial, political or obscene."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are not permitted."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "All food and beverage locations are cashless; parking lots use cashless, contactless transactions."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.raymondjamesstadium.com/az-guide",
+      "label": "Raymond James Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Unlike most NFL stadiums, Raymond James Stadium does not allow clear bags."
+    ]
+  },
+  {
+    "slug": "nissan-stadium",
+    "name": "Nissan Stadium",
+    "league": "NFL",
+    "teams": [
+      "Tennessee Titans"
+    ],
+    "city": "Nashville",
+    "state": "TN",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Clear diaper bags only.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Still cameras permitted; camera cases cannot be larger than 4.5\" x 6.5\"."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs no larger than standard poster board (28\" x 22\") allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Credit card and mobile payment only at all vendors, concession stands, bars and parking."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://nissanstadium.com/clear-bag-policy/",
+      "label": "Nissan Stadium Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "The Titans' new stadium is scheduled to open in 2027; the 2026 season is at Nissan Stadium."
+    ]
+  },
+  {
+    "slug": "northwest-stadium",
+    "name": "Northwest Stadium",
+    "league": "NFL",
+    "teams": [
+      "Washington Commanders"
+    ],
+    "city": "Landover",
+    "state": "MD",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
+      "rules": [
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
+        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
+        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+      ],
+      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Still and digital cameras permitted at sporting events if they don't interfere with others."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available; stadium lots are typically cashless."
+    ],
+    "transit": [
+      "Check the official stadium site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.northweststadium.com/a-z-guide",
+      "label": "Northwest Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "state-farm-arena",
+    "name": "State Farm Arena",
+    "league": "NBA",
+    "teams": [
+      "Atlanta Hawks"
+    ],
+    "city": "Atlanta",
+    "state": "GA",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Single-compartment drawstring bags, purses or fashion backpacks smaller than 14\" x 14\" x 6\" are permitted.",
+        "Backpacks and hard-sided bags of any size are prohibited.",
+        "All bags are subject to screening.",
+        "Check your specific event listing, as the bag policy can vary by event."
+      ],
+      "medicalException": "Medical bags are exempt from the size requirement but subject to search.",
+      "diaperBagException": "Diaper bags accompanying a child are exempt from the size requirement but subject to search.",
+      "bagCheck": "Non-compliant bags can be checked near Gate 2 off Centennial Olympic Park Dr., from two hours before the event until one hour after. Same-day retrieval required."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Reusable water bottles are on the prohibited items list."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras with interchangeable or detachable lenses prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs or flags larger than 11\" x 17\", on poles, or with objectionable content are prohibited."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are listed with prohibited optical-illusion items."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.statefarmarena.com/plan-your-visit/bag-policy",
+      "label": "State Farm Arena Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "td-garden",
+    "name": "TD Garden",
+    "league": "NBA",
+    "teams": [
+      "Boston Celtics"
+    ],
+    "city": "Boston",
+    "state": "MA",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "6\" x 4\" x 1.5\"",
+      "rules": [
+        "Small bags, clutches, crossbodies and wristlets are permitted.",
+        "Bags, including clear bags, should not exceed 6\" x 4\" x 1.5\".",
+        "All permitted bags are subject to visual or x-ray screening."
+      ],
+      "medicalException": "Exceptions for bags needed for medical purposes and breast pump bags, subject to visual search and x-ray.",
+      "diaperBagException": "Exceptions for diaper bags, subject to visual search and x-ray screening.",
+      "bagCheck": "Oversized bags can be stored at the Event Bag Check next to the TD Garden box office on Level 1, east side of North Station."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "restricted",
+        "note": "Portable chargers permitted if they meet the bag policy. ChargeFUZE rentals available."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Empty plastic water bottles up to 32 oz permitted for Bruins and Celtics games; glass and metal bottles prohibited."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs up to 8.5\" x 11\" that comply with the Code of Conduct."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas that collapse to 12 inches or less are allowed."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.tdgarden.com/plan-your-visit/need-to-know/a-z-guide",
+      "label": "TD Garden A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "barclays-center",
+    "name": "Barclays Center",
+    "league": "NBA",
+    "teams": [
+      "Brooklyn Nets"
+    ],
+    "city": "Brooklyn",
+    "state": "NY",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\"",
+      "rules": [
+        "Bags larger than 10\" x 6\" x 2\" are not permitted.",
+        "All permitted bags are subject to security screening, including X-ray.",
+        "Designated No Bag Lanes are available for guests entering without bags."
+      ],
+      "medicalException": "Exceptions for guests with medical needs.",
+      "diaperBagException": "Exceptions for guests caring for infants.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.barclayscenter.com/bags-backpacks-large-bags-suit-cases",
+      "label": "Barclays Center Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "spectrum-center",
+    "name": "Spectrum Center",
+    "league": "NBA",
+    "teams": [
+      "Charlotte Hornets"
+    ],
+    "city": "Charlotte",
+    "state": "NC",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "5\" x 7\" x 1.5\"",
+      "rules": [
+        "Only small bags, clutches, crossbody bags and wristlets no more than 5\" x 7\" x 1.5\" are permitted, clear or opaque.",
+        "Backpacks, totes, briefcases, camera bags, cinch/drawstring bags and clear bags larger than the limit are prohibited.",
+        "Bag requirements may change for a specific event."
+      ],
+      "medicalException": "Exceptions may be made for bags required for medical or disability-related needs.",
+      "diaperBagException": "Exceptions may be made for diaper bags accompanying an infant or young child.",
+      "bagCheck": "No general bag storage."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless; concession stands, bars and retail accept major credit/debit cards and mobile payments."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Most events use mobile tickets via the Hornets + Spectrum Center app or Ticketmaster."
+    },
+    "parking": [
+      "Check the Parking and Traffic Information page or SpotHero for current options."
+    ],
+    "transit": [
+      "Next to the Charlotte Transportation Center; accessible by light rail, streetcar and bus (CATS)."
+    ],
+    "officialSource": {
+      "url": "https://www.spectrumcentercharlotte.com/plan-your-visit/a-z-guide",
+      "label": "Spectrum Center A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "united-center",
+    "name": "United Center",
+    "league": "NBA",
+    "teams": [
+      "Chicago Bulls"
+    ],
+    "city": "Chicago",
+    "state": "IL",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\"",
+      "rules": [
+        "Small purse or personal bag up to 10\" x 6\" x 2\".",
+        "No backpacks or other bags are allowed."
+      ],
+      "medicalException": "Exceptions for required medical equipment; medical bags over 10\" x 6\" x 2\" must be at least 2/3 filled with medical supplies.",
+      "diaperBagException": "Not stated separately; contact Guest Relations for family needs.",
+      "bagCheck": "Binbox locker rentals near the Uber Zone at Madison St and Wood St; the only approved storage option."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Sporting events: non-flash still cameras allowed if they don't block views; tripods prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Flags, banners and signs up to 8.5\" x 11\" permitted; none on poles or sticks."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Fully cashless; Apple Pay, Google Pay, Samsung Pay and credit/debit cards accepted."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Official lots open to the public 2.5 hours before event time."
+    ],
+    "transit": [
+      "Multiple CTA bus and 'L' train stops are within walking distance."
+    ],
+    "officialSource": {
+      "url": "https://www.unitedcenter.com/venue/frequently-asked-questions/",
+      "label": "United Center FAQ"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "rocket-arena",
+    "name": "Rocket Arena",
+    "league": "NBA",
+    "teams": [
+      "Cleveland Cavaliers"
+    ],
+    "city": "Cleveland",
+    "state": "OH",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Purses and bags 14\" x 14\" x 6\" or smaller are permitted and must fit under your seat.",
+        "Bags larger than 6\" x 9\" x 1\", including diaper and medical bags, must go through the designated X-ray lane.",
+        "Backpacks of any size are prohibited.",
+        "Clear bags are still searched and/or X-rayed."
+      ],
+      "medicalException": "Medical bags limited to 14\" x 14\" x 6\"; larger than 6\" x 9\" x 1\" must use the X-ray lane.",
+      "diaperBagException": "Diaper bags limited to 14\" x 14\" x 6\"; larger than 6\" x 9\" x 1\" must use the X-ray lane.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional/commercial cameras with interchangeable or detachable lenses prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs/posters with explicit or derogatory language prohibited."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Permitted if closed length does not exceed 16\" and it fits under your seat."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.rocketarena.com/guest-experience/security-policies",
+      "label": "Rocket Arena Security Policies"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "american-airlines-center",
+    "name": "American Airlines Center",
+    "league": "NBA",
+    "teams": [
+      "Dallas Mavericks"
+    ],
+    "city": "Dallas",
+    "state": "TX",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Purses up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\" purse",
+      "rules": [
+        "Wristlet, wallet or clutch 4.5\" x 6.5\" permitted at all entrances.",
+        "Purses no larger than 14\" L x 6\" W x 14\" H allowed at the four main X-ray entrances (North, East, West, South doors).",
+        "No backpacks or large totes. Clear bags permitted but not required.",
+        "Only a small wristlet, wallet or clutch is permitted at the Chase entrance."
+      ],
+      "medicalException": "Medical bags permitted, subject to security inspection.",
+      "diaperBagException": "Diaper/baby bags accompanying a small child, under 14\" x 6\" x 14\", permitted at all entrances after inspection.",
+      "bagCheck": "No oversized bag or luggage check."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Non-professional, non-flash still photography permitted at most events; video cameras, GoPros, selfie sticks prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Permitted only if collapsed length does not exceed 12\"; pointed tips prohibited."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless facility; credit/debit cards accepted, reverse ATMs available."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All tickets are digital via Ticketmaster or the Dallas Mavs app."
+    },
+    "parking": [
+      "Pre-purchase parking through JustPark; parking is card/debit only."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.americanairlinescenter.com/plan-your-visit/arena-faq",
+      "label": "American Airlines Center Arena FAQ"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "ball-arena",
+    "name": "Ball Arena",
+    "league": "NBA",
+    "teams": [
+      "Denver Nuggets"
+    ],
+    "city": "Denver",
+    "state": "CO",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "4\" x 6\" x 1.5\"",
+      "rules": [
+        "Bags, including purses, are not allowed.",
+        "Clutches, wristlets and fanny packs 4\" x 6\" x 1.5\" or smaller are allowed.",
+        "Purses and backpacks are prohibited."
+      ],
+      "medicalException": "Medical bags 14\" x 14\" x 6\" or smaller allowed after x-ray screening at the VIP/ADA Door #1 (Grand or East Atrium).",
+      "diaperBagException": "Diaper bags 14\" x 14\" x 6\" or smaller allowed after x-ray screening at the VIP/ADA Door #1.",
+      "bagCheck": "Binbox lockers near the Infinity Sculpture in the Grand Atrium Plaza; from $15 per bag. No bag check inside the arena."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.ballarena.com/plan-your-visit/bag-policy/",
+      "label": "Ball Arena Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "little-caesars-arena",
+    "name": "Little Caesars Arena",
+    "league": "NBA",
+    "teams": [
+      "Detroit Pistons"
+    ],
+    "city": "Detroit",
+    "state": "MI",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "4\" x 6\" x 1.5\"",
+      "rules": [
+        "Single compartment bags, wallets, clutches, fanny packs and clear bags smaller than 4\" x 6\" x 1.5\" are permitted.",
+        "Bags larger than 4\" x 6\" x 1.5\", including laptop, tablet, camera and binocular bags, are prohibited."
+      ],
+      "medicalException": "Medical bags required for dietary or medical necessity, smaller than 16\" x 16\" x 8\", are permitted.",
+      "diaperBagException": "Diaper bags and parenting bags smaller than 16\" x 16\" x 8\" are permitted.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "A single, crushable, empty plastic water bottle 20 oz or less is permitted."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras without detachable lenses permitted; professional cameras with detachable lenses larger than 8\" prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs and flags larger than 11\" x 17\" or on poles prohibited."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas that do not obstruct views are permitted."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Transactions are cashless; reverse ATM kiosks convert cash to prepaid cards."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Pre-reserve parking at ParkDistrictDetroit.com."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.313presents.com/venue/little-caesars-arena/little-caesars-a-z-guide",
+      "label": "Little Caesars Arena A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "chase-center",
+    "name": "Chase Center",
+    "league": "NBA",
+    "teams": [
+      "Golden State Warriors"
+    ],
+    "city": "San Francisco",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Maximum bag size is 14\" x 14\" x 6\", including purses, totes, fanny packs, diaper bags and medical bags.",
+        "Bags do not need to be clear.",
+        "Backpacks are not permitted, except single-compartment drawstring bags and single-compartment fashion backpack-style purses.",
+        "Bags smaller than 10\" x 6\" x 2\" may enter at any entrance; larger bags up to 14\" x 14\" x 6\" must use designated X-ray lanes."
+      ],
+      "medicalException": "Medical bags allowed within the 14\" x 14\" x 6\" limit.",
+      "diaperBagException": "Diaper bags allowed within the 14\" x 14\" x 6\" limit.",
+      "bagCheck": "Oversized bags may be checked at the Bike Valet on Terry A Francois Blvd or Chase Center Bag Check ($10 donation)."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "Charging stations rent portable chargers ($5 per hour)."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Outside food or beverage, including bottled and reusable water bottles, not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "No interchangeable/detachable lenses, external flash, or lenses over 3\"; no tripods or selfie sticks."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs, flags and banners may not exceed 11\" x 17\" or be attached to a pole."
+      },
+      "umbrellas": {
+        "status": "allowed",
+        "note": "Umbrellas are allowed."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking; options at chasecenter.com/parking."
+    ],
+    "transit": [
+      "BART and Muni serve the area; showing your event ticket lets you ride Muni free on the day of the event. Ferry service for some games."
+    ],
+    "officialSource": {
+      "url": "https://www.chasecenter.com/plan-your-visit/a-to-z-guide/",
+      "label": "Chase Center A to Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "toyota-center",
+    "name": "Toyota Center",
+    "league": "NBA",
+    "teams": [
+      "Houston Rockets"
+    ],
+    "city": "Houston",
+    "state": "TX",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\"",
+      "rules": [
+        "Bags no larger than 10\" x 6\" x 2\" are permitted.",
+        "All bags are subject to search.",
+        "For Rockets games, bags must enter via designated bag entrances: Jackson Street Entrance, Bell Atrium Entrance, or Skybridge (premium)."
+      ],
+      "medicalException": "Medical bags permitted.",
+      "diaperBagException": "Diaper bags permitted.",
+      "bagCheck": "Binbox lockers at the Jackson Street Entrance and Skybridge entrance (Level 3, Tundra Garage). No re-entry."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless venue; debit/credit and mobile payments accepted."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.toyotacenter.com/Bags",
+      "label": "Toyota Center Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "gainbridge-fieldhouse",
+    "name": "Gainbridge Fieldhouse",
+    "league": "NBA",
+    "teams": [
+      "Indiana Pacers"
+    ],
+    "city": "Indianapolis",
+    "state": "IN",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 6x10x2",
+      "maxDimensions": "6\" x 10\" x 2\"",
+      "rules": [
+        "Bags larger than 6\" x 10\" x 2\" are prohibited.",
+        "Backpacks are prohibited.",
+        "All bags subject to inspection."
+      ],
+      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
+      "diaperBagException": "Not stated on the page checked; contact the arena for diaper bag exceptions.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Audio/video recorders, professional cameras and tripods prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.gainbridgefieldhouse.com/prohibited-items",
+      "label": "Gainbridge Fieldhouse Prohibited Items"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "intuit-dome",
+    "name": "Intuit Dome",
+    "league": "NBA",
+    "teams": [
+      "LA Clippers"
+    ],
+    "city": "Inglewood",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\"",
+      "rules": [
+        "Only personal clutches, including clear bags, no larger than 10\" x 6\" x 2\" are permitted."
+      ],
+      "medicalException": "Exceptions for medical needs up to 14\" x 14\" x 6\", screened by X-ray.",
+      "diaperBagException": "Exceptions for childcare needs up to 14\" x 14\" x 6\", screened by X-ray.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Empty reusable water bottles smaller than a quart encouraged for refill stations."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional cameras with interchangeable lenses, GoPros, monopods, tripods and selfie sticks prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are listed among prohibited items."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless arena; payment is managed through the Intuit Dome app."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Download the LA Clippers + Intuit Dome app, create an account and complete your profile to access tickets."
+    },
+    "parking": [
+      "Parking garages open about 4 hours before events."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.intuitdome.com/about/a-z-guide",
+      "label": "Intuit Dome A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "crypto-com-arena",
+    "name": "Crypto.com Arena",
+    "league": "NBA",
+    "teams": [
+      "Los Angeles Lakers"
+    ],
+    "city": "Los Angeles",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "5\" x 9\" x 1\"",
+      "rules": [
+        "Bags, backpacks, purses, totes, clear bags, fanny packs and camera bags are not allowed.",
+        "Small clutches and wallets smaller than 5\" x 9\" x 1\" are permitted and subject to inspection."
+      ],
+      "medicalException": "Medical bags smaller than 14\" x 14\" x 6\" must go through X-ray screening.",
+      "diaperBagException": "Parental bags smaller than 14\" x 14\" x 6\" must go through X-ray screening.",
+      "bagCheck": "Binbox lockers adjacent to the Kobe Bryant Entrance next to the LA Kings Monument (Binbox app)."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Unopened plastic water bottles, one liter or smaller, one per person."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Non-professional, non-flash still photography permitted at most events; camera bags not allowed."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs no larger than 11\" x 17\", not on sticks."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Advance parking available through the arena's events page; a digital parking pass must be presented."
+    ],
+    "transit": [
+      "Blocks from the Metro A and E Lines; see the arena's Public Transportation page."
+    ],
+    "officialSource": {
+      "url": "https://www.cryptoarena.com/general-info-faq",
+      "label": "Crypto.com Arena General Information & FAQ"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "fedexforum",
+    "name": "FedExForum",
+    "league": "NBA",
+    "teams": [
+      "Memphis Grizzlies"
+    ],
+    "city": "Memphis",
+    "state": "TN",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "6\" x 8\" x 2\" clear bag",
+      "rules": [
+        "Only clear bags made of plastic, vinyl or PVC no larger than 6\" x 8\" x 2\" are allowed.",
+        "Clear bags may not have all-over print or decoration that blocks the view of contents; metal or chain straps prohibited.",
+        "Wallets no larger than 5\" x 3.5\" and one quart-size or smaller clear plastic storage/freezer bag are also allowed.",
+        "Clear bags and wallets are screened through X-ray machines."
+      ],
+      "medicalException": "Exceptions for medically necessary items after inspection.",
+      "diaperBagException": "Not stated separately; contact the arena for diaper bag exceptions.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.fedexforum.com/news/detail/fedexforum-implements-clear-bag-policy",
+      "label": "FedExForum Clear Bag Policy"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Clear-bag policy announced by FedExForum; confirm current details on the official site before attending."
+    ]
+  },
+  {
+    "slug": "kaseya-center",
+    "name": "Kaseya Center",
+    "league": "NBA",
+    "teams": [
+      "Miami Heat"
+    ],
+    "city": "Miami",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\"",
+      "rules": [
+        "Only bags not exceeding 10\" x 6\" x 2\" are permitted.",
+        "Bags, backpacks, briefcases and duffle bags larger than that are prohibited.",
+        "All guests and belongings are subject to screening."
+      ],
+      "medicalException": "Medical bags are scanned through X-ray machines.",
+      "diaperBagException": "Infant bags are scanned through X-ray machines.",
+      "bagCheck": "Binbox lockers available for rent. No check-in for prohibited items."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional camera equipment including multiple lenses prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas allowed but must remain closed."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "No cash for tickets, parking, merchandise or food & beverage; reverse ATMs on site."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.kaseyacenter.com/guest-services/a-z-guide",
+      "label": "Kaseya Center A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "fiserv-forum",
+    "name": "Fiserv Forum",
+    "league": "NBA",
+    "teams": [
+      "Milwaukee Bucks"
+    ],
+    "city": "Milwaukee",
+    "state": "WI",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\" (clear, or non-clear via X-ray)",
+      "rules": [
+        "Bags smaller than 10\" x 6\" x 2\", or clear bags smaller than 14\" x 14\" x 6\", may be screened and enter at any entrance.",
+        "Non-clear bags larger than 10\" x 6\" x 2\" but not exceeding 14\" x 14\" x 6\" must be X-ray screened at designated bag screening lanes.",
+        "No backpacks, large duffles or luggage.",
+        "Bag restrictions may vary for specific events."
+      ],
+      "medicalException": "Bags needed for medical necessity allowed with additional screening.",
+      "diaperBagException": "Diaper bags no larger than 14\" x 14\" x 6\" allowed with additional screening.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "allowed",
+        "note": "Non-professional cameras allowed unless otherwise specified."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, flags and signs larger than 11\" x 17\" not permitted."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "No cash at the box office, concessions or retail; cash can be exchanged for a prepaid card."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Use the Bucks app or Ticketmaster app for game tickets."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.fiservforum.com/plan-your-visit/a-z-guide",
+      "label": "Fiserv Forum A-Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "target-center",
+    "name": "Target Center",
+    "league": "NBA",
+    "teams": [
+      "Minnesota Timberwolves"
+    ],
+    "city": "Minneapolis",
+    "state": "MN",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "5\" x 9\" clutch",
+      "rules": [
+        "Bags no larger than 5\" x 9\" are permitted.",
+        "Small wallets or clutches 5\" x 9\" or smaller are permitted."
+      ],
+      "medicalException": "Medical bags permitted, subject to search. Larger bags for portable electric breast pumps permitted if you alert security.",
+      "diaperBagException": "Diaper bags permitted, subject to search upon entry.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "allowed",
+        "note": "Collapsible umbrellas permitted."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "All concessions and merchandise stands are cashless."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.targetcenter.com/plan-your-visit-1/faqs",
+      "label": "Target Center Arena Policies & FAQ"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Strollers are not permitted inside Target Center."
+    ]
+  },
+  {
+    "slug": "smoothie-king-center",
+    "name": "Smoothie King Center",
+    "league": "NBA",
+    "teams": [
+      "New Orleans Pelicans"
+    ],
+    "city": "New Orleans",
+    "state": "LA",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Maximum bag size is 14\" W x 14\" H x 6\" D.",
+        "Backpacks/knapsacks are prohibited.",
+        "Policy may change depending on event; check the specific event page."
+      ],
+      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
+      "diaperBagException": "Not stated on the page checked; contact the arena for diaper bag exceptions.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs and flags generally allowed if in good taste and not obstructing views."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless operation including concessions, merchandise and parking; cash-to-card at sections 108 and 310."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Seven garages and two surface lots in the Superdome/Smoothie King Center complex."
+    ],
+    "transit": [
+      "Rideshare zone on Poydras Street, north of the campus."
+    ],
+    "officialSource": {
+      "url": "https://www.smoothiekingcenter.com/plan-your-visit/a-z-guide",
+      "label": "Smoothie King Center A to Z Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "madison-square-garden",
+    "name": "Madison Square Garden",
+    "league": "NBA",
+    "teams": [
+      "New York Knicks"
+    ],
+    "city": "New York",
+    "state": "NY",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 22x14x9",
+      "maxDimensions": "22\" x 14\" x 9\"",
+      "rules": [
+        "Bags do not have to be clear, but must fit comfortably under your seat.",
+        "Oversized bags larger than 22\" x 14\" x 9\" are prohibited.",
+        "All bags, regardless of size, are screened with X-ray technology."
+      ],
+      "medicalException": "Contact Guest Relations (212-465-6225) for additional needs.",
+      "diaperBagException": "Contact Guest Relations (212-465-6225) for additional needs.",
+      "bagCheck": "No bag or coat check."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "chargeFUZE portable charger rentals at 9 locations."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Outside food and beverage not permitted; water fountains throughout."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Video cameras, monopods, tripods, selfie sticks, audio recorders and professional cameras with telephoto or zoom lenses prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Credit/debit cards or mobile payment (Google Pay, Apple Pay); reverse ATMs convert cash."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Digital tickets presented on your smartphone (some 'device free' events require printed tickets)."
+    },
+    "parking": [
+      "Book nearby parking through SpotHero."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.msg.com/madison-square-garden/faqs",
+      "label": "Madison Square Garden FAQs"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "paycom-center",
+    "name": "Paycom Center",
+    "league": "NBA",
+    "teams": [
+      "Oklahoma City Thunder"
+    ],
+    "city": "Oklahoma City",
+    "state": "OK",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 6x9x2",
+      "maxDimensions": "6\" x 9\" x 2\"",
+      "rules": [
+        "Bags smaller than 6\" x 9\" x 2\" are allowed, including clear bags.",
+        "All items, including autograph items, must be 6\" x 9\" x 2\" or smaller.",
+        "All bags are searched upon entry."
+      ],
+      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
+      "diaperBagException": "Not stated on the page checked; contact the arena for diaper bag exceptions.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "allowed",
+        "note": "chargeFUZE portable phone charger rental kiosks on site."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional/interchangeable lenses or lenses longer than 3\", monopods, tripods and flash prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs and posters 11\" x 17\" or smaller; no poles or sticks."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless venue; cards accepted, reverse ATMs available."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.paycomcenter.com/guest-services/a-z-guest-guide",
+      "label": "Paycom Center A-Z Guest Guide"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "kia-center",
+    "name": "Kia Center",
+    "league": "NBA",
+    "teams": [
+      "Orlando Magic"
+    ],
+    "city": "Orlando",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "4.5\" x 6.5\" x 1\" clutch",
+      "rules": [
+        "Bags are not permitted at Kia Center events.",
+        "Guests may bring one small clutch 4.5\" x 6.5\" x 1\" or less."
+      ],
+      "medicalException": "Medical bags (max 14\" x 14\" x 6\") are exceptions but subject to X-ray at designated entry locations.",
+      "diaperBagException": "Parent bags (max 14\" x 14\" x 6\") are exceptions but subject to X-ray at designated entry locations.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Magic games: non-flash still cameras allowed; detachable lenses longer than 3\" and tripods prohibited."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Digital tickets on your smartphone are accepted."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.kiacenter.com/plan-your-visit/bag-policy/",
+      "label": "Kia Center Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "xfinity-mobile-arena",
+    "name": "Xfinity Mobile Arena",
+    "league": "NBA",
+    "teams": [
+      "Philadelphia 76ers"
+    ],
+    "city": "Philadelphia",
+    "state": "PA",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Hand clutches, wristlets and small purses not exceeding 4.5\" x 6.5\" permitted without X-ray (still inspected).",
+        "Bags larger than 4.5\" x 6.5\" and smaller than 14\" x 14\" x 6\" are X-ray screened at bag entry locations (Broad Street, 11th Street, Premium Entrance) for Sixers and Flyers games.",
+        "Backpacks, suitcases and large multi-compartment bags are restricted."
+      ],
+      "medicalException": "Medical equipment bags smaller than 14\" x 14\" x 6\" permitted after X-ray.",
+      "diaperBagException": "Parental bags smaller than 14\" x 14\" x 6\" permitted after X-ray.",
+      "bagCheck": "Lockers for prohibited bags on the 11th Street side; $5 to $15 by size, credit cards only."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Plastic refillable water bottles allowed but must be empty."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Collapsible and folding umbrellas permitted; large golf-type umbrellas prohibited."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.xfinitymobilearena.com/plan-your-visit/security-policy",
+      "label": "Xfinity Mobile Arena Security Policy"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Formerly Wells Fargo Center."
+    ]
+  },
+  {
+    "slug": "mortgage-matchup-center",
+    "name": "Mortgage Matchup Center",
+    "league": "NBA",
+    "teams": [
+      "Phoenix Suns"
+    ],
+    "city": "Phoenix",
+    "state": "AZ",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 14x14x6",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "Small clutches and crossbody bags are permitted.",
+        "Purses and single-compartment drawstring bags are permitted if they comply with the 14\" x 14\" x 6\" size policy.",
+        "Standard backpacks are not permitted.",
+        "Guests without bags or with clutches smaller than 4\" x 6\" can use the Evolv express entry lanes."
+      ],
+      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
+      "diaperBagException": "Diaper bags permitted if they comply with the 14\" x 14\" x 6\" size policy.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "For Suns home games, each guest may bring one sealed plastic water bottle."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Professional camera equipment not permitted; flash photography and extended recording prohibited at sporting events."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, signs and flags must be flame-retardant and handheld; not displayed during game play."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Fully cashless; reverse ATMs convert cash to prepaid cards."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "More than 700 on-site parking spaces; purchase ahead via ParkWhiz."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://mortgagematchupcenter.com/plan-your-visit/policies-and-rules/",
+      "label": "Mortgage Matchup Center Policies and Rules"
+    },
+    "lastVerified": "2026-12-23",
+    "notes": [
+      "Formerly Footprint Center."
+    ]
+  },
+  {
+    "slug": "moda-center",
+    "name": "Moda Center",
+    "league": "NBA",
+    "teams": [
+      "Portland Trail Blazers"
+    ],
+    "city": "Portland",
+    "state": "OR",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 10x6x2",
+      "maxDimensions": "10\" x 6\" x 2\" (NBA games)",
+      "rules": [
+        "For NBA and WNBA games, bags up to 10\" x 6\" x 2\" are permitted and require secondary screening.",
+        "For non-basketball events, bags up to 14\" x 14\" x 6\" are permitted.",
+        "Bag policy is subject to change by event."
+      ],
+      "medicalException": "Contact guest experience for accessibility accommodations.",
+      "diaperBagException": "Not stated separately; contact the arena for diaper bag exceptions.",
+      "bagCheck": "Bag check on the Commons between Dr. Jacks and the Annex Box Office."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs cannot be larger than 11\" x 17\", blank, or attached to sticks."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are on the prohibited list."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cash-free arenas; reverse ATMs available."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Mobile-only tickets via the Trail Blazers/Rose Quarter app. Screenshots will not grant entry."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.rosequarter.com/plan-your-visit/venue-guide",
+      "label": "Rose Quarter Venue Guide (A-Z)"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "golden-1-center",
+    "name": "Golden 1 Center",
+    "league": "NBA",
+    "teams": [
+      "Sacramento Kings"
+    ],
+    "city": "Sacramento",
+    "state": "CA",
+    "bagPolicy": {
+      "verdict": "small-bag",
+      "label": "Small bags up to 8x6x1",
+      "maxDimensions": "8\" x 6\" x 1\"",
+      "rules": [
+        "Bags larger than 8\" x 6\" x 1\" are prohibited.",
+        "Backpacks are prohibited."
+      ],
+      "medicalException": "Bags accepted as medical bags must be searched and tagged by a security supervisor.",
+      "diaperBagException": "Not stated separately; contact Guest Services for diaper bag exceptions.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras with detachable lenses and selfie sticks not permitted."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs, flags and banners no larger than 11\" x 17\" and not on poles."
+      },
+      "umbrellas": {
+        "status": "allowed",
+        "note": "Umbrellas permitted for all arena events."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cashless arena; chip cards, tap-to-pay and mobile/wearable payments accepted."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.golden1center.com/faqs/",
+      "label": "Golden 1 Center FAQs"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "frost-bank-center",
+    "name": "Frost Bank Center",
+    "league": "NBA",
+    "teams": [
+      "San Antonio Spurs"
+    ],
+    "city": "San Antonio",
+    "state": "TX",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 12x12x6",
+      "maxDimensions": "12\" x 12\" x 6\"",
+      "rules": [
+        "Bags must be 12\" x 12\" x 6\" or smaller, clear or not.",
+        "Backpacks, oversized totes or purses, duffel bags, luggage, camera bags, laptop bags and oversized drawstring bags are not permitted.",
+        "Magnetometer screening at each entry. Policies may vary by tour."
+      ],
+      "medicalException": "Medical bags are allowed and will be screened and tagged by security.",
+      "diaperBagException": "Diaper bags are allowed and will be screened and tagged by security.",
+      "bagCheck": "Binbox lockers, $10, outside the Main East Entrance and Michelob Ultra Club Entrance."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.frostbankcenter.com/arena/bag-policy",
+      "label": "Frost Bank Center Bag Policy"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "scotiabank-arena",
+    "name": "Scotiabank Arena",
+    "league": "NBA",
+    "teams": [
+      "Toronto Raptors"
+    ],
+    "city": "Toronto",
+    "state": "ON",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "6.5\" x 4.5\" clutch",
+      "rules": [
+        "Only small purses, clutch or fanny pack type bags smaller than 6.5\" x 4.5\" (16.5 cm x 11.5 cm) are permitted.",
+        "Policy subject to change on an event-by-event basis."
+      ],
+      "medicalException": "Bags required for medical or other reasons may be permitted subject to X-ray inspection (gates 1, 3 and 5).",
+      "diaperBagException": "Bags required for other reasons may be permitted subject to X-ray inspection (gates 1, 3 and 5).",
+      "bagCheck": "Bag check available for $25 in the galleria across from Gate 1."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Fully cash-free venue; debit, credit and contactless payments."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All tickets delivered digitally and scanned from mobile devices."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.scotiabankarena.com/know-before-you-go",
+      "label": "Scotiabank Arena Know Before You Go"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "delta-center",
+    "name": "Delta Center",
+    "league": "NBA",
+    "teams": [
+      "Utah Jazz"
+    ],
+    "city": "Salt Lake City",
+    "state": "UT",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "4\" x 6\" x 2\" clutch",
+      "rules": [
+        "Bags, including purses, are not allowed.",
+        "Clutches no larger than 4\" x 6\" x 2\" are allowed.",
+        "No camera bags."
+      ],
+      "medicalException": "Medical bags no larger than 14\" x 14\" x 6\" allowed; X-rayed at Door 5 (main entrance, northeast corner).",
+      "diaperBagException": "Diaper bags no larger than 14\" x 14\" x 6\" allowed; X-rayed at Door 5.",
+      "bagCheck": "Not stated on the official page we checked."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Only small cameras up to 3\" H x 4\" W x 1\" D with lenses extending no more than 1\"."
+      },
+      "signs": {
+        "status": "prohibited",
+        "note": "Banners, flags, posters and signs not permitted unless specified by the event."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Cash-free environment for all purchases."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Digital tickets via the Delta Center or Utah Jazz apps."
+    },
+    "parking": [
+      "Accessible parking in the Park Place lot northeast of the arena."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.deltacenter.com/arena-policies-faq/",
+      "label": "Delta Center Arena Policies & FAQ"
+    },
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "slug": "capital-one-arena",
+    "name": "Capital One Arena",
+    "league": "NBA",
+    "teams": [
+      "Washington Wizards"
+    ],
+    "city": "Washington",
+    "state": "DC",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "4\" x 6\" clutch",
+      "rules": [
+        "Strict no bag policy: bags, backpacks and purses are not permitted.",
+        "Wallet-size clutches no larger than 4\" x 6\" are permitted and subject to screening."
+      ],
+      "medicalException": "Medical bags no larger than 14\" x 14\" x 6\" permitted; use the entrance at 6th and F Street.",
+      "diaperBagException": "Parenting bags no larger than 14\" x 14\" x 6\" permitted; use the entrance at 6th and F Street.",
+      "bagCheck": "No checking or storage of prohibited items."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+      },
+      "waterBottles": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Wizards/Capitals games: point-and-shoot and SLR cameras allowed; video cameras, monopods, tripods and selfie sticks not allowed."
+      },
+      "signs": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+      },
+      "umbrellas": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked."
+      }
+    },
+    "cashless": {
+      "status": "not-confirmed",
+      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+    },
+    "parking": [
+      "Prepay parking online when available."
+    ],
+    "transit": [
+      "Check the official arena site for transit, rideshare and drop-off details."
+    ],
+    "officialSource": {
+      "url": "https://www.capitalonearena.com/arena-policies",
+      "label": "Capital One Arena Policies"
+    },
+    "lastVerified": "2026-12-23"
+  }
+]
