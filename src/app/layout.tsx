@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
   },
   robots: { index: true, follow: true },
+  verification: { google: "5iLRAlot7OjITXNoU712jMgzLwCyQsdK9OxxBP_CJ_E" },
 };
 
 export const viewport: Viewport = {
