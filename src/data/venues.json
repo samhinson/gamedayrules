@@ -420,41 +420,46 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+        "status": "restricted",
+        "note": "Unopened bottled water is allowed. Other beverage containers (bottles, cans and cups) are prohibited."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Photo cameras with lenses exceeding 6 inches (including attached or extendable lenses) are prohibited. Video cameras, recording equipment, tripods and monopods are prohibited."
       },
       "signs": {
         "status": "not-stated",
         "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "prohibited",
+        "note": "Umbrellas are on the prohibited items list."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Paycor Stadium is cashless for all events; credit, debit and mobile payments only. Cash-to-card kiosks are on the north side by Gate B (Sections 120/122) and the south side by Gate E (Sections 148/149)."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": false,
+      "note": "Mobile tickets are in the Official Bengals App; screenshots will not scan. Printed tickets from the box office are still accepted, but print-at-home PDF tickets are not."
     },
     "parking": [
-      "Prepay parking online when available; stadium lots are typically cashless."
+      "Buy parking ahead of time. Stadium parking can also be booked through SpotHero.",
+      "CRG garages (Premium, West, Mid and East) open six hours before kickoff. Surface lots (Lot 1U, A, B, D, E, Hilltop, Hilltop North and Longworth Hall) open four hours before kickoff.",
+      "For the 2026 season, Lot 1 and Lot A have reduced capacity because of the Brent Spence Bridge project."
     ],
     "transit": [
-      "Check the official stadium site for transit, rideshare and drop-off details."
+      "Cincinnati Metro buses run from across Hamilton County to stops near Paycor Stadium for $2.20 each way.",
+      "TANK runs the Southbank Shuttle from the Covington and Newport riverfronts on game days for $1, every 15 minutes. Stops are 2nd St. at Race St. (Newport) and 3rd St. at Race St. (Covington).",
+      "The Connector streetcar links Downtown, Over-the-Rhine and The Banks and is free to ride.",
+      "Rideshare drop-off and pickup must be on the north curb of 2nd Street, between Vine Street and Walnut Street, from 4 hours before the game until 2 hours after."
     ],
     "officialSource": {
       "url": "https://www.bengals.com/stadium/prohibited-items-bag-policy",
       "label": "Paycor Stadium Prohibited Items and Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "huntington-bank-field",
@@ -782,7 +787,7 @@
   },
   {
     "slug": "nrg-stadium",
-    "name": "NRG Stadium",
+    "name": "Reliant Stadium",
     "league": "NFL",
     "teams": [
       "Houston Texans"
@@ -809,42 +814,46 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+        "status": "prohibited",
+        "note": "Outside food and beverages, bottles and cans are prohibited. Exceptions are made for medical reasons and children."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Small cameras with lenses no longer than 3\" are permitted after inspection. Professional-grade lenses and video cameras are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Handheld banners/signs generally permitted if event related and in good taste."
+        "note": "Handheld signs and banners are welcome if they are football-related and in good taste, and small enough for one person to hold."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Umbrellas are permitted if they are small enough to be stored under your seat. Oversized umbrellas are prohibited."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Food, beverage and merchandise are cashless. Credit, debit, Apple Pay and Android Pay are accepted."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets are mobile. Access them through your Texans account or the Houston Texans app."
     },
     "parking": [
-      "Prepay parking online when available; stadium lots are typically cashless."
+      "All Reliant Park lots require a pre-purchased mobile parking pass. Limited cashless (credit/debit) lots may be available on site.",
+      "Green, Yellow and Purple lots are reached from Main St. Blue and Red lots are reached from Kirby Dr. Maroon and Orange lots use the Fannin St. exit.",
+      "Lot gates open 4 hours before kickoff (Platinum lots open 5 hours before)."
     ],
     "transit": [
-      "Check the official stadium site for transit, rideshare and drop-off details."
+      "METRORail runs for all Texans home games. METRORail guests should get off at the Reliant Park stop off Fannin and enter at gate 2.",
+      "Rideshare and taxi drop-off is at Yellow 35, Gate 16B, off Main Street."
     ],
     "officialSource": {
-      "url": "https://www.nrgpark.com/a-z-guide/",
-      "label": "NRG Park A-Z Visitor Guide"
+      "url": "https://www.reliantpark.com/a-z-guide/",
+      "label": "Reliant Park A-Z Visitor Guide"
     },
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-24",
     "notes": [
+      "Formerly NRG Stadium; the stadium returned to the name Reliant Stadium in August 2026.",
       "Bag policies vary per event; all Texans games and NFL events follow the NFL Clear Bag Policy."
     ]
   },
@@ -983,7 +992,7 @@
   },
   {
     "slug": "arrowhead-stadium",
-    "name": "GEHA Field at Arrowhead Stadium",
+    "name": "Arrowhead Stadium",
     "league": "NFL",
     "teams": [
       "Kansas City Chiefs"
@@ -1006,24 +1015,24 @@
     },
     "items": {
       "portableChargers": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+        "status": "allowed",
+        "note": "Portable chargers no larger than 6\" x 3\" x 1.5\" are permitted. They must be disconnected from devices during inspection."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+        "status": "restricted",
+        "note": "One factory-sealed bottled water, 20 oz or less, is permitted. Other food and beverages are prohibited."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Small still cameras under 6\" without a case are permitted. Video or professional cameras are prohibited."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Banners, signs and flags no larger than 3' x 5' are permitted if they are event-related and in good taste. They may not be hung on walls or rails."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Small compact umbrellas are permitted but cannot be opened in the stadium."
       }
     },
     "cashless": {
@@ -1035,16 +1044,21 @@
       "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
     },
     "parking": [
-      "Prepay parking online when available; stadium lots are typically cashless."
+      "Parking must be bought in advance. Cash is not accepted at the toll booths.",
+      "Parking passes are Red, Gold or Platinum and are kept in the Chiefs Mobile App. Add them to your mobile wallet before game day."
     ],
     "transit": [
-      "Check the official stadium site for transit, rideshare and drop-off details."
+      "Bus service to Arrowhead Stadium is available on the RideKC 47-Broadway line (KCATA).",
+      "Rideshare drop-off and pickup (Uber, Lyft, zTrip) is at the Missouri Welcome Center between Gates 1 and 2 on Blue Ridge Cutoff. A parking pass bought in advance is needed to enter the Truman Sports Complex."
     ],
     "officialSource": {
       "url": "https://www.gehafieldatarrowhead.com/plan-your-visit/clear-bag-policy",
       "label": "Arrowhead Stadium Clear Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24",
+    "notes": [
+      "Formerly GEHA Field at Arrowhead Stadium; the stadium returned to the name Arrowhead Stadium for the 2026 season."
+    ]
   },
   {
     "slug": "allegiant-stadium",
@@ -1400,16 +1414,16 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+        "status": "prohibited",
+        "note": "Bottles, cans, containers and outside food and drink are on the prohibited items list."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Video and audio recording devices, including GoPros, are prohibited. Camera rules can vary by event."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Banners, signs and flags are generally allowed if they are in good taste, not offensive and do not block views. Large banners or banners in poor taste are prohibited."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -1421,20 +1435,22 @@
       "note": "Cashless operation including concessions, merchandise and parking."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Tickets are mobile only. Accept or claim them in your Ticketmaster (or AXS) account before you arrive."
     },
     "parking": [
+      "The Superdome complex has seven public garages (1, 1A, 2, 2A, 5, 6 and Champions Garage) and two surface lots (Lot 3 and Lot 4). Not all are open for every event.",
       "Parking garages accept credit and debit cards only."
     ],
     "transit": [
-      "A public transportation stop is on Poydras Street across from Gate A, ground level."
+      "A public transportation stop is on Poydras Street across from Gate A, ground level.",
+      "The designated rideshare zone is on Duncan Plaza, north of the campus, between LaSalle St. and Loyola Ave."
     ],
     "officialSource": {
       "url": "https://www.caesarssuperdome.com/plan-your-visit/nfl-bag-and-screening-policies",
       "label": "Caesars Superdome NFL Bag & Screening Policies"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "metlife-stadium",
@@ -1727,45 +1743,49 @@
     },
     "items": {
       "portableChargers": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+        "status": "allowed",
+        "note": "Portable phone chargers are allowed for phone use, but not to power other things such as LED costume lights."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally prohibited at NFL stadiums."
+        "status": "restricted",
+        "note": "Factory-sealed water bottles are allowed if not flavor-enhanced or sparkling. Empty soft-sided personal sports bottles are also allowed."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Personal still cameras are allowed. Cameras with video recording (including GoPros), professional cameras with lenses 200mm or longer, tripods and camera cases are not permitted."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "For Seahawks games, handheld banners and signs are allowed if event-related and in good taste, and they do not block views. Signs on sticks are not permitted."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Umbrellas are permitted if they are collapsible and do not interfere with other guests."
       }
     },
     "cashless": {
       "status": "cashless",
-      "note": "Lumen Field publishes a cashless stadium guide."
+      "note": "Lumen Field is cashless at concessions, retail, parking and vendors. Cash-to-card kiosks are in Olympic Hall (Section 131), on the Main Level (Section 103) and at the Event Center/WAMU Theater."
     },
     "mobileTicketing": {
       "required": null,
       "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
     },
     "parking": [
-      "Prepay parking online when available; stadium lots are typically cashless."
+      "On-site parking is in the Lumen Field Parking Garage (south of the stadium) and the North Lot. Passes can be bought in advance on Ticketmaster or SpotHero, depending on the event.",
+      "Most game-day parking is for season ticket holders. Other options include the Metro Parking Garage, Union Station Parking Garage and the T-Mobile Park garage.",
+      "Tailgating is not allowed in on-site parking lots."
     ],
     "transit": [
-      "Check the official stadium site for transit, rideshare and drop-off details."
+      "Link Light Rail (Line 1 and Line 2) serves three nearby stations: Pioneer Square, International District/Chinatown and Stadium.",
+      "The Sounder Train stops at King Street Station, about a football field away. King County Metro runs more than 15 bus routes that stop within 3 blocks.",
+      "There is no official rideshare zone. For pickup, walk a few blocks away from the stadium. Passenger drop-off is on Railroad Way S (also called Charles St.), across from the Lumen Field Pro Shop."
     ],
     "officialSource": {
       "url": "https://www.lumenfield.com/plan-your-visit-stadium-guide/clear-bag-policy",
       "label": "Lumen Field Clear Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "raymond-james-stadium",
@@ -2124,41 +2144,44 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "restricted",
+        "note": "Outside beverages are prohibited. For certain sporting events, reusable water bottles of 24 oz or smaller are allowed. Glass is never allowed."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Smartphones are permitted. Professional camera equipment (detachable lenses, lenses over 3\", external flash), video recording devices, monopods and tripods are not permitted."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Small signs, banners and posters up to 11\" x 17\" are welcome if related to the event and not on a stick or pole."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Umbrellas are permitted but must stay closed and stored during the event. Pointed-tip or large umbrellas are prohibited."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Concessions are cash-free. Cash can be converted to a prepaid debit card at Ready Credit cash-to-card kiosks."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets must be accessed digitally; printed tickets and screenshots are not valid. Barcodes appear 24-72 hours before the event."
     },
     "parking": [
-      "Prepay parking online when available."
+      "Parking around Barclays Center is very limited, and there is no on-site public parking. Public transit is recommended.",
+      "Nearby parking can be reserved in advance through SpotHero."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "The 2, 3, 4, 5, B and Q trains stop at Atlantic Ave, directly below the arena. The D, N and R trains stop at Atlantic Ave-Pacific St.",
+      "LIRR's Atlantic Terminal is across the street. Many buses stop nearby, including the B25, B26, B37, B38, B41, B45, B52, B63, B65, B67 and B103.",
+      "Drop-off and pickup zones are on Atlantic Avenue outside the VIP and Atlantic entrances, and on Flatbush outside the Main Entrance."
     ],
     "officialSource": {
       "url": "https://www.barclayscenter.com/bags-backpacks-large-bags-suit-cases",
       "label": "Barclays Center Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "spectrum-center",
@@ -2188,16 +2211,16 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "prohibited",
+        "note": "Outside food and beverages, including bottles, cans and glass containers, are prohibited. Exceptions may apply for medical, dietary or infant-care needs."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Cameras for personal, noncommercial still photos are generally allowed. Detachable lenses, professional equipment, tripods and selfie sticks may be restricted. Video recording devices, smart glasses and GoPros are prohibited."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Banners, flags and signs must be handheld, small enough for one guest to hold, and must not block views. They may not be attached to arena property."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -2216,13 +2239,14 @@
       "Check the Parking and Traffic Information page or SpotHero for current options."
     ],
     "transit": [
-      "Next to the Charlotte Transportation Center; accessible by light rail, streetcar and bus (CATS)."
+      "Spectrum Center is next to the CTC/Arena Station on the LYNX Blue Line and across Trade Street from the Charlotte Transportation Center.",
+      "Rideshare locations can change. East 5th Street is generally the most convenient spot; follow your app and posted signs."
     ],
     "officialSource": {
       "url": "https://www.spectrumcentercharlotte.com/plan-your-visit/a-z-guide",
       "label": "Spectrum Center A-Z Guide"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "united-center",
@@ -2445,41 +2469,45 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "restricted",
+        "note": "Empty (no liquid or ice) metal or plastic water bottles, 32 oz or less and not glass, are permitted for Nuggets, Avalanche and Mammoth games. They are prohibited for concerts unless the tour says otherwise."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Personal point-and-shoot cameras are welcome. Detachable or long lenses, external flash, video recording devices, monopods and tripods are not permitted."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Signs, banners and posters up to 22\" x 28\" are welcome, but not on a stick or pole. Only team-store Nuggets/Avalanche/Mammoth flags are allowed."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Large umbrellas, golf umbrellas and any umbrella with a pointed end are prohibited."
       }
     },
     "cashless": {
       "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "note": "Cashless status not confirmed. Ball Arena says concessions, suites and premium locations are cashless, but select locations accept cash. Binbox lockers do not accept cash."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All event tickets and parking passes are digital. Add them to your mobile wallet before you arrive."
     },
     "parking": [
-      "Prepay parking online when available."
+      "Buy parking in advance; on-site prices change with demand. Toyota Ball Arena lots open 3 hours before the event.",
+      "Toyota lots accept credit/debit cards. Cash is only accepted at the Tundra lot.",
+      "For Nuggets games, the 4Runner Lot, Tundra Lot, Elitch's Lot and RAV4 Lot (closest, premier parking) are open to the public."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "The Ball Arena/Elitch Gardens light rail stop is served by the D, E, H and W lines (RTD).",
+      "An RTD bus stop is at 9th Street and Auraria Parkway.",
+      "Rideshare, taxi and limo pickup and drop-off is only at the Ball Arena Rideshare lot, at the 5th and Walnut Streets entrance of the 4Runner West parking lot."
     ],
     "officialSource": {
       "url": "https://www.ballarena.com/plan-your-visit/bag-policy/",
       "label": "Ball Arena Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "little-caesars-arena",
@@ -2637,16 +2665,16 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "prohibited",
+        "note": "Outside food, drinks, and glass, plastic or metal containers are on the prohibited items list."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Professional cameras are prohibited without a media credential. Cameras with lenses up to 4 inches and no flash may be allowed for some events. Video cameras and GoPros are prohibited."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Banners, signs and flags up to 11\" x 17\" are allowed, but not on poles and not displayed during play."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -2658,20 +2686,24 @@
       "note": "Cashless venue; debit/credit and mobile payments accepted."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "AXS Mobile ID is the exclusive electronic ticketing system. Show your barcode in the Houston Rockets app or AXS app."
     },
     "parking": [
-      "Prepay parking online when available."
+      "The Toyota Tundra Garage (2,500 spaces, south side of the arena) is cashless. It opens 1.5 hours before doors.",
+      "On Rockets game days, the garage is only for passholders. About 10,000 spaces in nearby surface lots and street parking are available.",
+      "For concerts, reserve Tundra Garage parking in advance. Parking can also be booked through ParkWhiz."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "Houston METRO runs bus routes near Toyota Center (ridemetro.org).",
+      "For Lyft pickup, head west toward Austin St., on the other side of Root Memorial Square Park.",
+      "Construction near the George R. Brown Convention Center has closed Polk Street between Chartres Street and Avenida de las Americas to traffic."
     ],
     "officialSource": {
       "url": "https://www.toyotacenter.com/Bags",
       "label": "Toyota Center Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "gainbridge-fieldhouse",
@@ -2882,7 +2914,7 @@
         "Clear bags and wallets are screened through X-ray machines."
       ],
       "medicalException": "Exceptions for medically necessary items after inspection.",
-      "diaperBagException": "Not stated separately; contact the arena for diaper bag exceptions.",
+      "diaperBagException": "Diaper bag exceptions are possible when the child is present.",
       "bagCheck": "Not stated on the official page we checked."
     },
     "items": {
@@ -2891,43 +2923,45 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "prohibited",
+        "note": "Outside food or beverages of any kind, including alcoholic beverages, are prohibited."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "Small personal still cameras with a lens of 3 inches or smaller are allowed. Detachable lenses, video, audio and professional cameras are prohibited."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Banners, sticks and poles are prohibited. Small signs may be allowed if approved for the event, and may not block views or be offensive, political or commercial."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Small personal umbrellas (16 inches long and under) are allowed. Large golf umbrellas with pointed tips are not."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "FedExForum is cashless, with contactless payments such as Apple Pay and Google Pay at concession stands."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets are delivered by text or email and scanned from your mobile device. Screenshots will not scan."
     },
     "parking": [
-      "Prepay parking online when available."
+      "The attached FedExForum Gossett Motors Parking Garage has 1,500 spaces. Its two entrances are on Dr. M.L. King Jr. Avenue between B.B. King Boulevard and Fourth Street.",
+      "Garage parking is sold by the season for Grizzlies games. For other events, spots can be reserved through JustPark or the Grizzlies app."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "Express shuttle bus service and three trolley lines run within a few blocks of FedExForum.",
+      "Guest, taxi and shuttle drop-off and pickup is at the east end of the arena on Fourth Street between Beale and Dr. M.L. King Jr. Avenue. Vehicles may not wait there."
     ],
     "officialSource": {
       "url": "https://www.fedexforum.com/news/detail/fedexforum-implements-clear-bag-policy",
       "label": "FedExForum Clear Bag Policy"
     },
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-24",
     "notes": [
-      "Clear-bag policy announced by FedExForum; confirm current details on the official site before attending."
+      "FedExForum's clear bag policy (6\" x 8\" x 2\" clear bags) is listed on the official Know Before You Go and Arena Policies pages."
     ]
   },
   {
@@ -3667,44 +3701,46 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
+        "note": "Small portable chargers are not mentioned. Power-tool batteries, vehicle jump starters and portable power stations, including those with phone-charging or USB adapters, are prohibited."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "prohibited",
+        "note": "Outside food and beverages, and bottles, cans, thermoses and other beverage containers, are prohibited. Exceptions apply for baby bottles and small medically necessary items."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "For Spurs games and concerts, cameras with detachable lenses or lenses longer than three inches, and all video cameras, are prohibited."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "Handheld signs up to 11\" x 17\" are allowed. Signs on poles or sticks are not. Signs may not be displayed during play at sporting events."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "allowed",
+        "note": "Umbrellas may be kept under your seat if they do not take other guests' foot space, or checked at Guest Services near Section 101."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Frost Bank Center is cashless: debit, credit and tap-to-pay only. Cash-to-card kiosks are at Sections 3/4, 103 and 207."
     },
     "mobileTicketing": {
       "required": null,
       "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
     },
     "parking": [
-      "Prepay parking online when available."
+      "On-site parking is available; prices and availability vary by event. Pre-purchase parking online.",
+      "Parking is cashless and takes debit, credit or tap-to-pay."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "Drop-off can use any open parking lot gate.",
+      "After events, exit near Section 125 and meet your rideshare or driver at the Passenger & Rideshare Pick-Up Zone in Pink Lot. Pickup on surrounding streets is prohibited."
     ],
     "officialSource": {
       "url": "https://www.frostbankcenter.com/arena/bag-policy",
       "label": "Frost Bank Center Bag Policy"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "scotiabank-arena",
@@ -3733,20 +3769,20 @@
         "note": "Not stated on the official page we checked. Assume chargers must fit in your approved bag."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Outside drinks are generally not allowed."
+        "status": "restricted",
+        "note": "Empty, soft water bottles are welcome and can be filled at drinking fountains. Hard-shelled water bottles are prohibited."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Assume no professional cameras or detachable lenses."
+        "status": "restricted",
+        "note": "For NBA games, cameras with detachable lenses are prohibited and flash is not allowed. Concert camera rules vary by event."
       },
       "signs": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked. Signs with offensive content are never allowed."
+        "status": "restricted",
+        "note": "For sports events, posters and signs up to 22\" x 28\" are allowed if not obscene or commercial, and not on poles or sticks. Concert sign rules depend on the tour."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Umbrellas larger than 12\" in length are prohibited."
       }
     },
     "cashless": {
@@ -3758,16 +3794,18 @@
       "note": "All tickets delivered digitally and scanned from mobile devices."
     },
     "parking": [
-      "Prepay parking online when available."
+      "The two parking levels under the arena are for suite holders and office tenants. Thousands of public parking spaces are a short walk away.",
+      "The underground public garage at 15 York Street (Maple Leaf Square) connects indoors to the arena. Parking can be booked ahead through SpotHero."
     ],
     "transit": [
-      "Check the official arena site for transit, rideshare and drop-off details."
+      "Take the TTC Yonge/University subway line or GO Transit to Union Station, which is within easy walking distance of Scotiabank Arena.",
+      "Maple Leaf Square, outside Gate 6, connects to the underground PATH network."
     ],
     "officialSource": {
       "url": "https://www.scotiabankarena.com/know-before-you-go",
       "label": "Scotiabank Arena Know Before You Go"
     },
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-24"
   },
   {
     "slug": "delta-center",
