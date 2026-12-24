@@ -3,26 +3,29 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/venues";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, leagueListSummary } from "@/lib/venues";
+
+const DEFAULT_TITLE = SITE_NAME + ": " + leagueListSummary().replace(/ and /g, " & ") + " Bag Policies, Prohibited Items & Game-Day Rules";
+const SOCIAL_TITLE = SITE_NAME + ": " + leagueListSummary().replace(/ and /g, " & ") + " Bag Policies & Game-Day Rules";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME}: NFL & NBA Bag Policies, Prohibited Items & Game-Day Rules`,
-    template: `%s | ${SITE_NAME}`,
+    default: DEFAULT_TITLE,
+    template: "%s | " + SITE_NAME,
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: `${SITE_NAME}: NFL & NBA Bag Policies & Game-Day Rules`,
+    title: SOCIAL_TITLE,
     description: SITE_DESCRIPTION,
     url: "/",
   },
   twitter: {
     card: "summary",
-    title: `${SITE_NAME}: NFL & NBA Bag Policies & Game-Day Rules`,
+    title: SOCIAL_TITLE,
     description: SITE_DESCRIPTION,
   },
   robots: { index: true, follow: true },
