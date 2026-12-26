@@ -727,7 +727,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official pages we checked. Portable charger rentals powered by U Charge Up are available on the Main Concourse at Sections 100, 112, 133, 224 and 236."
       },
       "waterBottles": {
         "status": "prohibited",
@@ -747,25 +747,26 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Ford Field is a cashless venue. No cash is accepted, including at concessions and retail locations. Cash-to-card machines convert cash to a pre-paid debit card at Section 100 (Gate A), Section 127 (Gate D) and Sections 112/113 (Gate G)."
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "note": "Detroit Lions digital tickets are accessed and managed in the official Detroit Lions Mobile App; once added to your wallet they scan via RFID and never show a barcode. Load tickets before you arrive."
     },
     "parking": [
       "Parking facilities adjacent to Ford Field are first come, first served and generally open four hours before kickoff.",
       "Accessible parking is in Lot 4 (Montcalm St., north of Ford Field) and the Ford Field Parking Deck (St. Antoine off Madison)."
     ],
     "transit": [
-      "The official Ford Field and Lions pages checked do not list public transit or rideshare locations."
+      "The Detroit People Mover's Broadway Station (1441 W. Broadway at John R.) lists Ford Field among the places it serves.",
+      "The free QLINE streetcar runs on Woodward Avenue, with Montcalm St. and Grand Circus Park stops near downtown."
     ],
     "officialSource": {
       "url": "https://www.fordfield.com/plan-your-visit/faqs-guest-help",
       "label": "Ford Field FAQs & Guest Help"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-26",
     "notes": [
       "Strollers, car seat carriers and diaper bags are not permitted."
     ]
@@ -2035,8 +2036,8 @@
     },
     "items": {
       "portableChargers": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Batteries larger than an ordinary cellphone (3\" x 6\" x 1\") are on the prohibited items list."
       },
       "waterBottles": {
         "status": "prohibited",
@@ -2074,7 +2075,7 @@
       "url": "https://www.northweststadium.com/a-z-guide",
       "label": "Northwest Stadium A-Z Guide"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "state-farm-arena",
@@ -2117,13 +2118,13 @@
         "note": "Banners, signs or flags larger than 11\" x 17\", on poles or sticks, or with commercial or objectionable content are prohibited."
       },
       "umbrellas": {
-        "status": "prohibited",
-        "note": "Umbrellas are listed with prohibited optical-illusion items."
+        "status": "restricted",
+        "note": "Only umbrellas under 33 inches without pointed tips are permitted inside."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "State Farm Arena is a cashless environment. Card payment is required at all ticket, food & beverage, and retail locations; no cash payments are accepted. Contactless payments such as tap to pay are suggested."
     },
     "mobileTicketing": {
       "required": null,
@@ -2141,7 +2142,7 @@
       "url": "https://www.statefarmarena.com/plan-your-visit/bag-policy",
       "label": "State Farm Arena Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are welcome but must be checked at the Guest Service Center inside Gate 1."
     ]
@@ -2461,8 +2462,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Cash is no longer accepted as a form of payment inside Rocket Arena. Purchases must be made with a debit or credit card or mobile wallet such as Apple Pay or Google Pay. Cash can be exchanged for gift cards at five reverse ATMs, including the Ticket Lab and Street Level near Portal 27."
     },
     "mobileTicketing": {
       "required": null,
@@ -2480,7 +2481,7 @@
       "url": "https://www.rocketarena.com/guest-experience/security-policies",
       "label": "Rocket Arena Security Policies"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "american-airlines-center",
@@ -2751,7 +2752,7 @@
       "url": "https://www.chasecenter.com/plan-your-visit/a-to-z-guide/",
       "label": "Chase Center A to Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are permitted and can be checked at Guest Services near Portals 13 or 53."
     ]
@@ -2979,11 +2980,11 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Portable phone chargers can be rented at chargeFUZE stations on the Main and Upper-Level Concourses."
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Unopened plastic water bottles, one liter or smaller, one per person. Outside food and beverages otherwise are not permitted."
+        "note": "Unopened plastic water bottles, one liter or smaller, one per person, or an empty plastic refillable water bottle. Outside food and beverages otherwise are not permitted."
       },
       "cameras": {
         "status": "restricted",
@@ -2991,16 +2992,16 @@
       },
       "signs": {
         "status": "restricted",
-        "note": "Small signs are welcome; see the official sign policy for limits."
+        "note": "Small signs are welcome if event-related, no larger than 11\" x 17\" and not attached to a stick or pole. Flags and banners are on the prohibited list."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Pointed-tip umbrellas are on the prohibited items list."
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Crypto.com Arena is a fully cash-free venue that only accepts debit and credit cards, including contactless and mobile payment methods."
     },
     "mobileTicketing": {
       "required": null,
@@ -3018,7 +3019,7 @@
       "url": "https://www.cryptoarena.com/general-info-faq",
       "label": "Crypto.com Arena General Information & FAQ"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "fedexforum",
@@ -3306,30 +3307,30 @@
         "Backpacks/knapsacks are prohibited.",
         "Policy may change depending on event; check the specific event page."
       ],
-      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
+      "medicalException": "Exceptions are made for declared medically necessary items after proper inspection.",
       "diaperBagException": "Not stated on the page checked; contact the arena for diaper bag exceptions.",
-      "bagCheck": "Not stated on the official page we checked."
+      "bagCheck": "The Smoothie King Center is unable to store oversized or prohibited items."
     },
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Six free portable charger checkout stations (Entergy and ChargeFUZE) are on the Ground Level, 100 Level (Sections 108 and 120) and 300 Level (Sections 310 and 326)."
       },
       "waterBottles": {
         "status": "prohibited",
         "note": "Bottles are on the prohibited items list."
       },
       "cameras": {
-        "status": "not-stated",
-        "note": "Camera and recording policies vary by event; check the event page."
+        "status": "restricted",
+        "note": "For Pelicans games, no video cameras and no professional cameras with lenses longer than 6\" are allowed; all other cameras are allowed. Video and audio recording devices, including GoPros, are prohibited. Camera policies for other events vary; check the event page."
       },
       "signs": {
         "status": "restricted",
-        "note": "Banners, signs and flags are generally allowed if not large, in poor taste or commercial."
+        "note": "Banners, signs and flags are generally allowed if no larger than 11\" x 17\", in good taste, not commercial, and not obstructing views."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "prohibited",
+        "note": "Umbrellas are listed with prohibited optical-illusion items for Pelicans games."
       }
     },
     "cashless": {
@@ -3337,8 +3338,8 @@
       "note": "Smoothie King Center is a cashless operation, including concessions, merchandise and parking; cash-to-card kiosks are at Sections 108 and 310."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "The Pelicans have shifted to 100% mobile tickets and parking passes. Present tickets on your phone using the Pelicans app or the SeatGeek app."
     },
     "parking": [
       "The Superdome/Smoothie King Center complex has seven garages (#1, #1A, #2, #2A, #5, #6 and Champions Garage) and two surface lots (Lot 3 and Lot 4), about 7,000 vehicles. Garages accept credit or debit cards only."
@@ -3351,7 +3352,7 @@
       "url": "https://www.smoothiekingcenter.com/plan-your-visit/a-z-guide",
       "label": "Smoothie King Center A to Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are prohibited during NBA games but allowed at other events."
     ]
@@ -3544,14 +3545,14 @@
       "Prepaid parking is in the ThreatLocker Garage (formerly GEICO Garage) at 400 West South Street and the 520 W Pine St. Garage (formerly HD Supply). Other downtown garages include 55W Garage and Central Boulevard Garage."
     ],
     "transit": [
-      "SunRail and LYMMO serve downtown Orlando.",
-      "Rideshare drop-off and pickup is at the corner of Hughey and Pine Street."
+      "Public transportation options include SunRail and LYMMO, and rideshare options include Uber and Lyft.",
+      "Rideshare drop-off and pickup is at the corner of Hughey and Pine Street, a short walk from the arena."
     ],
     "officialSource": {
       "url": "https://www.kiacenter.com/plan-your-visit/bag-policy/",
       "label": "Kia Center Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "xfinity-mobile-arena",
@@ -3578,7 +3579,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Fuze phone charging stations rent portable chargers during events, including at Sections 111, 121, 203 and 214."
       },
       "waterBottles": {
         "status": "restricted",
@@ -3598,8 +3599,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "All transactions at Xfinity Mobile Arena are cashless, including retail, concessions and parking. Reverse ATMs that load cash onto a pre-paid debit card are outside Sections 122 and 214 and inside the Box Office."
     },
     "mobileTicketing": {
       "required": null,
@@ -3617,7 +3618,7 @@
       "url": "https://www.xfinitymobilearena.com/plan-your-visit/security-policy",
       "label": "Xfinity Mobile Arena Security Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-26",
     "notes": [
       "Formerly Wells Fargo Center."
     ]
@@ -4039,12 +4040,12 @@
       ],
       "medicalException": "Medical bags no larger than 14\" x 14\" x 6\" permitted; use the entrance at 6th and F Street.",
       "diaperBagException": "Parenting bags no larger than 14\" x 14\" x 6\" permitted; use the entrance at 6th and F Street.",
-      "bagCheck": "No checking or storage of prohibited items."
+      "bagCheck": "The arena will not check or store prohibited items. Guests with a bag that exceeds the permitted size may rent a Binbox storage locker on the 2nd Level of Gallery Place."
     },
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. chargeFUZE kiosks throughout the arena rent portable power banks."
       },
       "waterBottles": {
         "status": "restricted",
@@ -4064,25 +4065,25 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Capital One Arena is a cashless venue. Credit cards, debit cards and contactless smartphone payments are the only forms of payment accepted at concessions, retail locations and vendors/hawkers. Reverse ATMs are next to Guest Services on the 100 and 400 levels."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Mobile delivery is the only Ticketmaster delivery option; printed tickets and PDFs are not valid. Guests without a smartphone can bring photo ID and their account number to the box office on event night to have tickets printed."
     },
     "parking": [
-      "Capital One Arena has its own parking garage; vehicles are subject to search. Nearby lots can be booked through SpotHero."
+      "Parking is available at the Capital One Arena Garage and the Gallery Place Parking Garage; vehicles in the arena garage are subject to search. Nearby lots and garages can be booked through SpotHero."
     ],
     "transit": [
-      "Metro's Gallery Place/Chinatown and Metro Center stations serve the arena.",
-      "The official pages do not list a rideshare zone."
+      "Metro's Gallery Place/Chinatown station (Red, Green and Yellow lines) serves the arena, which is also within walking distance of Metro Center, Judiciary Square and Archives-Navy Memorial-Penn Quarter.",
+      "Designated rideshare drop-off and pick-up locations are 6th and E Street, 7th and E Street, 5th and G Street, and 8th and G Street."
     ],
     "officialSource": {
       "url": "https://www.capitalonearena.com/arena-policies",
       "label": "Capital One Arena Policies"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "oriole-park-at-camden-yards",
@@ -4201,7 +4202,7 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
+      "status": "cashless",
       "note": "Fenway Park food and beverage sales are fully cashless. Cash can be loaded onto a Mastercard debit card at Cash-2-Card kiosks (Gate E Concourse, Home Plate Concourse, Gate B Kids Concourse), or an Aramark gift card can be bought at Guest Services at Gate B."
     },
     "mobileTicketing": {
@@ -4221,7 +4222,7 @@
       "url": "https://www.mlb.com/redsox/ballpark/information/security",
       "label": "Fenway Park Security Guidelines"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "yankee-stadium",
@@ -5365,7 +5366,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. chargeFUZE phone charging stations are throughout the ballpark, including behind Sections 103/104, 119/120 and 125/126 on the Main Concourse."
       },
       "waterBottles": {
         "status": "restricted",
@@ -5385,8 +5386,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status for concessions is not confirmed on the official pages we checked. Parking is cashless, and three reverse ATMs convert cash to debit cards."
+      "status": "cashless",
+      "note": "All concession and merchandise purchases are cashless; credit/debit cards and mobile payment (Apple Pay and Google Pay) are accepted. Reverse ATMs that convert cash to a prepaid debit card are inside the Phillies New Era Team Store, on the main concourse behind Section 122/123 and in the elevator lobby behind Section 317. Parking is also cashless."
     },
     "mobileTicketing": {
       "required": null,
@@ -5405,7 +5406,7 @@
       "url": "https://www.mlb.com/phillies/ballpark/information/code-of-conduct",
       "label": "Citizens Bank Park Guest Code of Conduct"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "nationals-park",
@@ -5657,12 +5658,12 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status is not confirmed on the official pages we checked. Parking payments can be made with Apple Pay, Google Pay or credit card."
+      "status": "cashless",
+      "note": "American Family Field is cashless at concession stands and at all retail locations and portable kiosks. Credit/debit cards, Brewers Gift Cards, Apple Pay, Google Pay and pre-paid cards are accepted. Cash-to-card kiosks are next to Guest Relations near Section 116, behind Section 221 and near Section 418."
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most MLB teams use mobile tickets in the MLB Ballpark app. Load tickets before you arrive."
+      "note": "Game tickets and parking passes are accessed digitally via the MLB Ballpark app. If you cannot use digital tickets, the ballpark ticket windows can print tickets for the original purchaser for a small fee."
     },
     "parking": [
       "American Family Field parking lots use license plate recognition. Parking can be pre-purchased or bought on site via QR code.",
@@ -5680,7 +5681,7 @@
       "The Brewers A-to-Z guide page did not load its content, so details come from the official Security page.",
       "Personal-size food items such as a sandwich, small bag of pretzels or piece of fruit are permitted."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "pnc-park",
@@ -5726,8 +5727,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status is not confirmed on the official pages we checked. Cash-to-Card machines are behind Sections 119 and 319."
+      "status": "cashless",
+      "note": "PNC Park is now cashless; credit cards, debit cards or gift cards are accepted. Cash to Card machines are behind Sections 119 and 319."
     },
     "mobileTicketing": {
       "required": null,
@@ -5749,7 +5750,7 @@
     "notes": [
       "Guests are permitted to bring bottled water and food into PNC Park."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-26"
   },
   {
     "slug": "busch-stadium",
