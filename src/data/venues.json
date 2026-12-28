@@ -287,7 +287,9 @@
     "notes": [
       "New Highmark Stadium opened for the 2026 season.",
       "Strollers are prohibited inside Highmark Stadium."
-    ]
+    ],
+    "concertBagPolicy": "A Buffalo Bills concert page for Billy Joel at Highmark Stadium says the NFL Bag Policy will be enforced: clear bags smaller than 12\" x 6\" x 12\" or small clutch bags about 4.5\" x 6.5\". That event page still shows older mask guidance, so confirm the specific event page.",
+    "pursePolicy": "Small clutch bags about 4.5\" x 6.5\", with or without a handle or strap, may be carried in with one clear bag. The Bills A-Z Guide also says a clutch purse no larger than 6.5\" x 4.5\" is allowed."
   },
   {
     "slug": "bank-of-america-stadium",
@@ -357,7 +359,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "A pedestrian path near the stadium is under construction until fall 2027."
-    ]
+    ],
+    "pursePolicy": "Bank of America Stadium allows a purse, bag or clutch no larger than 4.5\" x 6.5\". Purses larger than that are prohibited."
   },
   {
     "slug": "soldier-field",
@@ -1205,7 +1208,8 @@
     "notes": [
       "Strollers are prohibited and can be checked at bag check for $20."
     ],
-    "pursePolicy": "Small clutch bags, purses or wallets 4.5\" x 6.5\" x 2\" or smaller can be taken in with one approved clear bag. Purses larger than that are prohibited."
+    "pursePolicy": "Small clutch bags, purses or wallets 4.5\" x 6.5\" x 2\" or smaller can be taken in with one approved clear bag. Purses larger than that are prohibited.",
+    "concertBagPolicy": "Allegiant Stadium's BTS World Tour Know Before You Go page repeats the stadium bag policy: clear bags no larger than 12\" x 6\" x 12\", and a small clutch, purse or wallet 4.5\" x 6.5\" x 2\" or smaller. Diaper bags are listed as prohibited on that concert page. Confirm the specific event page."
   },
   {
     "slug": "sofi-stadium",
@@ -1343,7 +1347,8 @@
       "label": "Hard Rock Stadium Stadium Policy"
     },
     "lastVerified": "2026-12-24",
-    "pursePolicy": "All purses or bags that exceed 12\" x 6\" x 12\" are prohibited. Non-clear bags that exceed 4.5\" x 6.5\" are prohibited."
+    "pursePolicy": "All purses or bags that exceed 12\" x 6\" x 12\" are prohibited. Non-clear bags that exceed 4.5\" x 6.5\" are prohibited.",
+    "concertBagPolicy": "Hard Rock Stadium says the Clear Bag Policy is in effect for all events. The A-Z Guide also says stadium policies can change for the requirements of the event promoter or the nature of the event."
   },
   {
     "slug": "us-bank-stadium",
@@ -1412,7 +1417,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers are not permitted."
-    ]
+    ],
+    "concertBagPolicy": "U.S. Bank Stadium says the bag policy varies by event. All Vikings home games follow the NFL Clear Bag Policy. For other events, including concerts, check the designated event page.",
+    "pursePolicy": "U.S. Bank Stadium allows a small clutch or bag smaller than 4.5\" x 6.5\" with or without a handle or strap. Related official pages prohibit purses larger than a small clutch bag."
   },
   {
     "slug": "gillette-stadium",
@@ -4221,7 +4228,9 @@
     "notes": [
       "Outside food and non-alcoholic drinks are allowed in a single approved bag for Orioles regular-season home games; food should be individual portions."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "concertBagPolicy": "The Orioles say the clear bag policy is in effect for the 2026 baseball season. The A-to-Z Guide also says special events at Oriole Park may require different policies. Do not assume the baseball bag policy applies to a concert.",
+    "pursePolicy": "A fanny pack or clutch purse no larger than 5\" x 7\" is allowed under the 2026 baseball-season bag policy."
   },
   {
     "slug": "fenway-park",
