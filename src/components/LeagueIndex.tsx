@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { League } from "@/data/types";
 import { VenueBrowser } from "@/components/VenueBrowser";
-import { latestVerified, leagueVenueNoun, venueCount, venuesByLeague, verifiedMonth } from "@/lib/venues";
+import { latestVerified, leagueCounts, leagueVenueNoun, venueCount, venuesByLeague, verifiedMonth } from "@/lib/venues";
 
 export function LeagueIndex({ league }: { league: League }) {
   const list = venuesByLeague(league);
@@ -24,7 +24,7 @@ export function LeagueIndex({ league }: { league: League }) {
       <VenueBrowser
         venues={list}
         initialLeague={league}
-        counts={{ All: venueCount(), NFL: venueCount("NFL"), NBA: venueCount("NBA"), MLB: venueCount("MLB") }}
+        counts={leagueCounts()}
       />
     </div>
   );

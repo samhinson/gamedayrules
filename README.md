@@ -1,8 +1,8 @@
 # GameDay Rules
 
-A fast, static directory of game-day rules for every NFL stadium and NBA arena: bag policy, max bag size, medical and diaper bag exceptions, allowed and prohibited items, cashless status, mobile ticketing, parking and transit.
+A fast, static directory of game-day rules for NFL, NBA, MLB, NWSL and MLS venues: bag policy, max bag size, medical and diaper bag exceptions, allowed and prohibited items, cashless status, mobile ticketing, parking and transit.
 
-- **Scope:** 30 NFL stadiums + 30 NBA arenas = 60 venues. Shared venues are one page each: MetLife Stadium (Giants & Jets) and SoFi Stadium (Rams & Chargers). The Lakers (Crypto.com Arena) and Clippers (Intuit Dome) have separate pages.
+- **Scope:** 30 NFL stadiums, 30 NBA arenas, 30 MLB ballparks, plus the first NWSL and MLS stadiums. Shared venues are one page each: MetLife Stadium (Giants & Jets), SoFi Stadium (Rams & Chargers), and Audi Field (D.C. United & Washington Spirit). The Lakers (Crypto.com Arena) and Clippers (Intuit Dome) have separate pages.
 - **Stack:** Next.js (App Router) + TypeScript + Tailwind CSS. Every page is statically generated at build time.
 - **Hosting:** Vercel (free `*.vercel.app` subdomain for now).
 
@@ -11,7 +11,7 @@ A fast, static directory of game-day rules for every NFL stadium and NBA arena: 
 | Route | What it is |
 | --- | --- |
 | `/` | Search (team, venue, city), league tabs, bag-policy filters, venue cards |
-| `/nfl`, `/nba` | League index pages |
+| `/nfl`, `/nba`, `/mlb`, `/nwsl`, `/mls` | League index pages |
 | `/venues/[slug]` | Venue detail: At a Glance, bag policy, items, cashless & tickets, parking & transit, gate checklist, official source, FAQ + JSON-LD |
 | `/sitemap.xml`, `/robots.txt` | Generated from the venue data |
 
@@ -25,7 +25,8 @@ Each venue has:
 {
   "slug": "metlife-stadium",
   "name": "MetLife Stadium",
-  "league": "NFL",                  // "NFL" | "NBA"
+  "league": "NFL",                  // "NFL" | "NBA" | "MLB" | "NWSL" | "MLS"
+  "leagues": ["MLS", "NWSL"],       // optional; include when one venue page serves more than one league
   "teams": ["New York Giants", "New York Jets"],
   "city": "East Rutherford",
   "state": "NJ",
@@ -95,4 +96,4 @@ npm start        # serve the production build
 
 ## Disclaimer
 
-Policies change and can vary by event. Every venue page links to the official source. GameDay Rules is independent and not affiliated with the NFL, NBA or any team.
+Policies change and can vary by event. Every venue page links to the official source. GameDay Rules is independent and not affiliated with the NFL, NBA, MLB, NWSL, MLS or any team.

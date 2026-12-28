@@ -1,5 +1,5 @@
 import { BAG_VERDICT_LABELS, type Venue } from "@/data/types";
-import { VERDICT_STYLES, verifiedMonth } from "@/lib/venues";
+import { VERDICT_STYLES, leagueLabel, verifiedMonth } from "@/lib/venues";
 
 export function BagBadge({ venue }: { venue: Venue }) {
   const { verdict, label } = venue.bagPolicy;
@@ -36,7 +36,7 @@ export function VerifiedBadge({ venue }: { venue: Venue }) {
 export function LeagueBadge({ venue }: { venue: Venue }) {
   return (
     <span className="inline-flex items-center rounded bg-ink px-2 py-0.5 text-xs font-black uppercase tracking-wider text-white">
-      {venue.league}
+      {leagueLabel(venue)}
     </span>
   );
 }

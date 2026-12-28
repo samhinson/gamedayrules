@@ -6166,5 +6166,157 @@
       "label": "Oracle Park Policies & Information"
     },
     "lastVerified": "2026-12-24"
+  },
+  {
+    "slug": "cpkc-stadium",
+    "name": "CPKC Stadium",
+    "league": "NWSL",
+    "teams": [
+      "Kansas City Current"
+    ],
+    "city": "Kansas City",
+    "state": "MO",
+    "bagPolicy": {
+      "verdict": "clear-bag",
+      "label": "Clear bag",
+      "maxDimensions": "12\" x 12\" x 6\" clear bag + 5\" x 9\" clutch",
+      "rules": [
+        "Clear bags cannot exceed 12\" x 12\" x 6\".",
+        "Non-clear wallets and clutches smaller than 5\" x 9\" are permitted.",
+        "Small clutches and purses measuring 5\" x 9\" or smaller may be permitted after inspection.",
+        "Backpacks, including clear backpacks, and drawstring bags of any size are not permitted.",
+        "All bags are subject to search as a condition of entry."
+      ],
+      "medicalException": "Medical bags are permitted and subject to inspection.",
+      "diaperBagException": "Childcare bags such as diaper bags are permitted when accompanied by a child; they are searched and tagged before entry.",
+      "bagCheck": "CPKC Stadium does not offer bag checks. Management cannot hold items for guests; prohibited items must be returned to the guest's vehicle."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "prohibited",
+        "note": "Stand-alone or detachable battery packs and battery-operated hand warmers are not permitted. Loose batteries, or batteries not used in a working permitted device, are also prohibited. CPKC Stadium does not offer phone charging services."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Empty metal or plastic water bottles or cups, 32 oz or less, with no liquids or ice, are permitted for KC Current matches, most concerts and special events. Sealed bottles, bottles or cans with liquid, and glass bottles are prohibited. Some concerts and special events may set additional restrictions."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Personal still-photo cameras are permitted. Video cameras, monopods, tripods and cameras with a detachable lens are not permitted. Non-detachable lenses 4 inches or less are permitted."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Signs no larger than 11\" x 17\" and flags no larger than 3' x 5' are allowed if they are paper or lightweight cloth, are not offensive, commercial or political, and do not use a pole longer than 1' of hollow PVC."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas smaller than 33 inches are permitted. Umbrellas with a pointed end are not permitted."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "CPKC Stadium is a cashless facility. Cash is not accepted; all major credit cards are accepted. Current Pay in the KC Current App can be used at points of sale. There are no ATM machines on the premises."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "A mobile ticket is required for entry. Tickets are accessed through the Kansas City Current App and can be added to Apple or Google Wallet."
+    },
+    "parking": [
+      "All guests must have a prepaid parking pass for on-site parking. Passes can be purchased through the KC Current.",
+      "On-site parking is first-come, first-served. Lot entrances are accessible via Berkley Parkway from I-29.",
+      "Parking lots open approximately 3 hours before the event. Vehicles must exit no later than 2 hours after the event."
+    ],
+    "transit": [
+      "The free KC Streetcar Riverfront stop is less than a five-minute walk to CPKC Stadium via KC Current Way.",
+      "Rideshare pickup and drop-off is on Lydia Avenue between General Parking (Red Lot) and Confluence Residences.",
+      "Pedestrians can walk from the River Market via the Grand Boulevard Bike & Pedestrian Bridge at 2nd & Grand or the Town of Kansas Bridge at 2nd & Main."
+    ],
+    "officialSource": {
+      "url": "https://cpkcstadium.com/a-z-guide",
+      "label": "CPKC Stadium A-Z Guide"
+    },
+    "lastVerified": "2026-12-28",
+    "notes": [
+      "Prohibited items may change based on the event type and at the discretion of CPKC Stadium management.",
+      "Strollers are permitted but cannot be stored in an aisle or stairway; they can be checked for free at the Guest Services Center near the Helzberg Diamonds Gate."
+    ]
+  },
+  {
+    "slug": "audi-field",
+    "name": "Audi Field",
+    "league": "MLS",
+    "leagues": [
+      "MLS",
+      "NWSL"
+    ],
+    "teams": [
+      "D.C. United",
+      "Washington Spirit"
+    ],
+    "city": "Washington",
+    "state": "DC",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Size-limited bags",
+      "maxDimensions": "14\" x 14\" x 6\"",
+      "rules": [
+        "No bags larger than 14\" x 14\" x 6\" are allowed.",
+        "Backpacks are not allowed. Cinch or drawstring bags that fit the size restriction are allowed.",
+        "Coolers, luggage, large purses and similar bags that exceed the size restriction are not allowed.",
+        "Clear bags that fit the size restriction are allowed.",
+        "Dedicated bag and no-bag lanes are set up at each gate. All bags are searched."
+      ],
+      "medicalException": "Medically necessary items that will not fit in a 14\" x 14\" x 6\" bag can use a separate entrance for screening. Contact guest services in advance at guestexperience@dcunited.com.",
+      "diaperBagException": "Diapers and wipes can be carried in any bag that meets the bag policy. Large diaper bags are not permitted. The prohibited-items list says special considerations will be made for parents caring for infants.",
+      "bagCheck": "Fans with non-compliant bags are turned away. Binbox lockers are available outside the gates for storing non-compliant bags."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. Fuze mobile charging kiosks rent chargers for a fee in the Premium Lobby, Premium Club and Sideline Suites."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Outside food and beverage is prohibited, including sealed, empty and reusable water bottles. Metal, plastic, glass or aluminum containers of any kind are prohibited. When a Heat Advisory is in effect, one sealed bottle of water up to 20 oz per person is allowed."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Personal-use cameras and video devices are permitted. Professional and commercial-grade cameras are not allowed. Only credentialed media may bring lenses longer than 8 inches, monopods or tripods. Camera bags must comply with the bag policy."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Banners, flags and signs are welcomed if they relate to the event, follow the fan code of conduct, do not obstruct views or stadium signage, and are not affixed to the stadium. Larger versions may be denied entry."
+      },
+      "umbrellas": {
+        "status": "prohibited",
+        "note": "Umbrellas are not allowed into Audi Field."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Audi Field is a cashless venue. An ATM is on the main concourse by the premium entry, and a reverse ATM next to the premium entry converts cash into a prepaid card. The D.C. United Box Office accepts cash, though credit card is preferred."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All event tickets are accessed from a mobile device, through the D.C. United App, Ticketmaster, or the Washington Spirit account tools for Spirit matches. Guests without a smartphone can visit the Audi Field Box Office on matchday with valid ID."
+    },
+    "parking": [
+      "Audi Field and D.C. United do not own or operate parking lots. Nearby parking can be reserved through SpotHero.",
+      "Parking is also available at the Anacostia Metrorail Station, one Green Line stop from Navy Yard-Ballpark."
+    ],
+    "transit": [
+      "Audi Field is near the Navy Yard-Ballpark Metrorail station on the Green Line. Waterfront station is also within walking distance.",
+      "Metrobus routes 74 and P6 serve Audi Field.",
+      "Rideshare drop-off before a match is near Nationals Park. After a match, the pickup zone is on Potomac Avenue; pickups are not allowed on South Capitol Street."
+    ],
+    "officialSource": {
+      "url": "https://www.dcunited.com/matchday/bags",
+      "label": "D.C. United Bag Policy"
+    },
+    "lastVerified": "2026-12-28",
+    "notes": [
+      "Audi Field is the home stadium for D.C. United (MLS) and the Washington Spirit (NWSL). One venue page covers both.",
+      "Washington Spirit's matchday guide says water bottles, including empty, reusable or sealed bottles, are not permitted except during a Heat Advisory."
+    ]
   }
 ]
