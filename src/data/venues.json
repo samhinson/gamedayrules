@@ -65,7 +65,9 @@
       "url": "https://www.statefarmstadium.com/clear-bag-policy",
       "label": "State Farm Stadium Clear Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "State Farm Stadium allows small non-clear bags within the specified dimensions, subject to search. Bags larger than 4.5\" x 6.5\" that are not completely clear are not permitted.",
+    "concertBagPolicy": "State Farm Stadium concert pages, including the Harry Styles listing, say the clear bag policy applies: one clear bag no larger than 12\" x 6\" x 12\" or a one-gallon freezer bag. Diaper bags are listed as prohibited for that event; email guestservices@statefarmstadium.com for infant needs. Confirm the specific event page."
   },
   {
     "slug": "mercedes-benz-stadium",
@@ -137,7 +139,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers and car seats are allowed inside but not in seating areas; check them at Guest Services, Section 116."
-    ]
+    ],
+    "pursePolicy": "Small, non-clear bags no larger than 4.5\" x 6.5\", with or without a handle or strap, are permitted.",
+    "concertBagPolicy": "Mercedes-Benz Stadium publishes one stadium bag policy for events, and concert event pages list the same clear-bag rules. The A-Z Guide also says policies and procedures are subject to change and may vary by event."
   },
   {
     "slug": "m-t-bank-stadium",
@@ -209,7 +213,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Food may be brought in a clear plastic bag."
-    ]
+    ],
+    "pursePolicy": "Small clutch bags or belt bags should not exceed 4.5\" x 6.5\". Purses larger than a clutch bag are prohibited.",
+    "concertBagPolicy": "The Baltimore Ravens say the NFL Clear Bag Policy is in effect for all stadium events, including Ravens games, college football games, concerts, and all other M&T Bank Stadium events."
   },
   {
     "slug": "highmark-stadium",
@@ -420,7 +426,9 @@
       "url": "https://www.soldierfield.com/plan-your-visit/bag-policy",
       "label": "Soldier Field Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Each member of a family, including children, may carry an approved clear bag and a clutch purse. Small non-clear bags must not exceed 4.5\" x 6.5\".",
+    "concertBagPolicy": "Soldier Field says the NFL Clear Bag Policy is in place for all events at the stadium."
   },
   {
     "slug": "paycor-stadium",
@@ -490,7 +498,8 @@
       "url": "https://www.bengals.com/stadium/prohibited-items-bag-policy",
       "label": "Paycor Stadium Prohibited Items and Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small clutch purses that are not clear and do not exceed 4.5\" x 6.5\" are permitted. Each family member may carry an approved clear bag and a clutch purse."
   },
   {
     "slug": "huntington-bank-field",
@@ -631,7 +640,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers are permitted; larger strollers can be checked at the concierge desk inside Entry E or K."
-    ]
+    ],
+    "pursePolicy": "A small clutch purse no larger than 4.5\" x 6.5\" is permitted. All purses, bags or containers larger than a small clutch bag are prohibited."
   },
   {
     "slug": "empower-field-at-mile-high",
@@ -699,7 +709,9 @@
       "url": "https://www.empowerfieldatmilehigh.com/clear-bag-policy-1",
       "label": "Empower Field Clear Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Purses are on Empower Field's non-approved bags list. Any bag no larger than 4.5\" x 6.5\", including fanny packs and crossbody bags, is allowed.",
+    "concertBagPolicy": "Empower Field says the permitted-items list is the stadium's standard policy and may differ for concerts or other non-football events. Check the event page for the confirmed list."
   },
   {
     "slug": "ford-field",
@@ -909,7 +921,9 @@
     "notes": [
       "Formerly NRG Stadium; the stadium returned to the name Reliant Stadium in August 2026.",
       "Bag policies vary per event; all Texans games and NFL events follow the NFL Clear Bag Policy."
-    ]
+    ],
+    "pursePolicy": "When a clear bag policy is in effect, a small clutch purse no larger than 4.5\" x 6.5\" is permitted.",
+    "concertBagPolicy": "Reliant Park says bag policies vary per event. Some events may follow a clear bag policy. All Houston Texans games and NFL contracted events follow the NFL Clear Bag Policy. Check the specific event page or email guestexperience@reliantpark.com."
   },
   {
     "slug": "lucas-oil-stadium",
@@ -979,7 +993,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Umbrella-style strollers are permitted."
-    ]
+    ],
+    "concertBagPolicy": "Lucas Oil Stadium says all bags brought into the stadium must adhere to the NFL clear bag policy. Anyone who enters is subject to security screening regardless of event."
   },
   {
     "slug": "everbank-stadium",
@@ -1189,7 +1204,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers are prohibited and can be checked at bag check for $20."
-    ]
+    ],
+    "pursePolicy": "Small clutch bags, purses or wallets 4.5\" x 6.5\" x 2\" or smaller can be taken in with one approved clear bag. Purses larger than that are prohibited."
   },
   {
     "slug": "sofi-stadium",
@@ -1212,7 +1228,7 @@
         "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
       ],
       "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
-      "diaperBagException": "Diaper bags are on the prohibited list; carry baby items in an approved clear bag.",
+      "diaperBagException": "Diaper bags with medically necessary items may be permitted, subject to additional screening and a bag tag. The prohibited-items list also names diaper bags, so confirm at the gate.",
       "bagCheck": "Non-approved bags can be stored for a fee at four bag valet locations at the corners of SoFi Stadium; SoFi cardholders can check bags for free."
     },
     "items": {
@@ -1257,7 +1273,9 @@
       "url": "https://www.sofistadium.com/plan-your-visit/stadium-policies",
       "label": "SoFi Stadium Stadium Policies"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small clutch bags cannot exceed 4.5\" x 6.5\". Purses larger than a clutch bag are prohibited.",
+    "concertBagPolicy": "SoFi Stadium says permitted bags for all events should be clear and no bigger than 12\" x 6\" x 12\", plus a gallon freezer bag or small clutch. The stadium also says the bag policy may vary per event, so check the event's Know Before You Go information."
   },
   {
     "slug": "hard-rock-stadium",
@@ -1324,7 +1342,8 @@
       "url": "https://www.hardrockstadium.com/stadium-policy/",
       "label": "Hard Rock Stadium Stadium Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "All purses or bags that exceed 12\" x 6\" x 12\" are prohibited. Non-clear bags that exceed 4.5\" x 6.5\" are prohibited."
   },
   {
     "slug": "us-bank-stadium",
@@ -1460,7 +1479,9 @@
       "url": "https://www.gillettestadium.com/bag-policy/",
       "label": "Gillette Stadium Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "A small wristlet or handheld wallet, with or without a handle or strap, not exceeding 6.5\" x 4.5\" is permitted. Bags of any other kind are not permitted except the listed clear bags.",
+    "concertBagPolicy": "Gillette Stadium says the bag policy applies on all ticketed event and game days. Cameras with detachable lenses and professional cameras are not permitted at Gillette Stadium concerts."
   },
   {
     "slug": "caesars-superdome",
@@ -1526,7 +1547,9 @@
       "url": "https://www.caesarssuperdome.com/plan-your-visit/nfl-bag-and-screening-policies",
       "label": "Caesars Superdome NFL Bag & Screening Policies"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small clutch bags or purses no larger than 4.5\" x 6.5\" are permitted. Clutch bags or purses larger than that are prohibited.",
+    "concertBagPolicy": "For non-NFL events, large or oversized bags are prohibited. The maximum bag size is 12\" x 12\" x 6\" and must be clear. This policy is subject to change depending on event or tour management, so check the specific event page. Recent concert listings have repeated the clear-bag and clutch rules."
   },
   {
     "slug": "metlife-stadium",
@@ -1594,7 +1617,9 @@
       "url": "https://www.metlifestadium.com/plan-your-visit/clear-bag-policy",
       "label": "MetLife Stadium Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small non-clear purses or handbags (clutch-type bags) 4.5\" x 6.5\" or less are permitted, one per person. Non-clear purses or handbags larger than that are not permitted.",
+    "concertBagPolicy": "MetLife Stadium says permissible bags follow the policy of the event. Bag check is complimentary for NFL events and $5 for non-NFL events. Check the specific event policy before a concert."
   },
   {
     "slug": "lincoln-financial-field",
@@ -1730,7 +1755,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Outside food of any kind is allowed if contained in a clear plastic bag."
-    ]
+    ],
+    "pursePolicy": "Small non-clear bags, including clutch-type purses or handbags, that do not exceed 4.5\" x 6.5\" are permitted. Non-clear bags larger than that, including purses, are not permitted.",
+    "concertBagPolicy": "Acrisure Stadium concert pages, including the current Bruno Mars listing, say the NFL Clear Bag Policy will be in effect: a clear bag or gallon freezer bag, or a small handheld purse clutch. Confirm the specific event page."
   },
   {
     "slug": "levis-stadium",
@@ -1801,7 +1828,9 @@
     "notes": [
       "For all events, food may be brought in if placed in clear plastic wrappings or bags that comply with the NFL bag policy.",
       "Strollers must be checked at a guest services station."
-    ]
+    ],
+    "pursePolicy": "Clear purses within 12\" x 6\" x 12\" and a small clutch bag 4.5\" x 6.5\" are permitted.",
+    "concertBagPolicy": "Levi's Stadium says the stadium bag policy is enforced for all stadium events, including concerts, matches and 49ers home games, unless otherwise noted."
   },
   {
     "slug": "lumen-field",
@@ -1870,7 +1899,9 @@
       "url": "https://www.lumenfield.com/plan-your-visit-stadium-guide/clear-bag-policy",
       "label": "Lumen Field Clear Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small clutches, purses or wallets that do not exceed 4.5\" x 6.5\", with or without a handle or strap, may be carried in with one clear bag.",
+    "concertBagPolicy": "Lumen Field says the clear bag policy applies to all stadium events. Walker's Lockers bag storage is offered for Seahawks events and large stadium events, including stadium concerts."
   },
   {
     "slug": "raymond-james-stadium",
@@ -1939,7 +1970,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Unlike most NFL stadiums, Raymond James Stadium does not allow clear bags."
-    ]
+    ],
+    "pursePolicy": "A no-bag policy is in effect for all events. Guests may bring one clutch purse no larger than 4.5\" x 6.5\".",
+    "concertBagPolicy": "Raymond James Stadium says a no-bag policy is in effect for all events, with one clutch purse no larger than 4.5\" x 6.5\". Other event policies should be checked on the designated event page."
   },
   {
     "slug": "nissan-stadium",
@@ -2145,7 +2178,9 @@
     "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are welcome but must be checked at the Guest Service Center inside Gate 1."
-    ]
+    ],
+    "pursePolicy": "Purses smaller than 14\" x 14\" x 6\" are permitted. Purses larger than that are prohibited.",
+    "concertBagPolicy": "State Farm Arena generally does not enforce a clear bag policy, but specific event organizers may choose to do so. Bag policies are subject to change based on event; check the event listing."
   },
   {
     "slug": "td-garden",
@@ -2215,7 +2250,9 @@
     "notes": [
       "All TD Garden events are mobile ticket only.",
       "Strollers must be checked at the Guest Services Office on Level 4, near Loge 4."
-    ]
+    ],
+    "pursePolicy": "Small bags, clutches, crossbodies and wristlets are permitted and should not exceed 6\" x 4\" x 1.5\".",
+    "concertBagPolicy": "TD Garden's bag policy is written for events generally. Some events may have their own policies, including banning signs. Check the specific event page."
   },
   {
     "slug": "barclays-center",
@@ -2282,7 +2319,8 @@
       "url": "https://www.barclayscenter.com/bags-backpacks-large-bags-suit-cases",
       "label": "Barclays Center Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Barclays Center's official bag policy limits bags to 10\" x 6\" x 2\" and does not state a separate purse exception. Exceptions are made for guests with medical needs and those caring for infants."
   },
   {
     "slug": "spectrum-center",
@@ -2414,7 +2452,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers must be checked at a Guest Relations booth (Gates 2 or 6, section 221, or the 300 level across from section 325)."
-    ]
+    ],
+    "pursePolicy": "Guests may enter with a small purse or personal bag up to 10\" x 6\" x 2\". No backpacks or other bags are allowed."
   },
   {
     "slug": "rocket-arena",
@@ -2617,7 +2656,8 @@
       "url": "https://www.ballarena.com/plan-your-visit/bag-policy/",
       "label": "Ball Arena Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "concertBagPolicy": "Ball Arena says its bag policy is the standard for all events unless otherwise specified by a special event or tour. Contact Guest Relations for event-specific information."
   },
   {
     "slug": "little-caesars-arena",
@@ -2755,7 +2795,9 @@
     "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are permitted and can be checked at Guest Services near Portals 13 or 53."
-    ]
+    ],
+    "pursePolicy": "Purses, including fashion backpack-style purses, are allowed if they meet the 14\" x 6\" x 14\" size limit. Standard backpacks are prohibited.",
+    "concertBagPolicy": "Chase Center says to check the event page for specific policies. Recent concert Know Before You Go pages have repeated the same bag rules: backpacks of any size and bags exceeding 14\" x 6\" x 14\" are prohibited."
   },
   {
     "slug": "toyota-center",
@@ -2823,7 +2865,9 @@
       "url": "https://www.toyotacenter.com/Bags",
       "label": "Toyota Center Bag Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Toyota Center permits bags no larger than 10\" x 6\" x 2\". The official bag-policy page does not state a separate purse size beyond that bag limit.",
+    "concertBagPolicy": "For concerts and third-party events, fans bringing bags may use any entrance for screening. Rockets games require designated bag entrances. The size limit on the official bag-policy page is the same: bags no larger than 10\" x 6\" x 2\", plus diaper bags and medical bags."
   },
   {
     "slug": "gainbridge-fieldhouse",
@@ -2891,7 +2935,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Collapsible strollers may be stored beneath your seat."
-    ]
+    ],
+    "pursePolicy": "Gainbridge Fieldhouse prohibits bags larger than 6\" x 10\" x 2\". The official prohibited-items page does not state a separate purse exception.",
+    "concertBagPolicy": "Gainbridge Fieldhouse says items on the prohibited list are subject to change based on individual events. Check the Know Before You Go email for the event."
   },
   {
     "slug": "intuit-dome",
@@ -3019,7 +3065,8 @@
       "url": "https://www.cryptoarena.com/general-info-faq",
       "label": "Crypto.com Arena General Information & FAQ"
     },
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-26",
+    "pursePolicy": "Purses are not allowed. Small clutches and wallets smaller than 5\" x 9\" x 1\" are permitted and subject to inspection."
   },
   {
     "slug": "fedexforum",
@@ -3089,7 +3136,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "FedExForum's clear bag policy (6\" x 8\" x 2\" clear bags) is listed on the official Know Before You Go and Arena Policies pages."
-    ]
+    ],
+    "pursePolicy": "FedExForum allows clear bags no larger than 6\" x 8\" x 2\" and wallets no larger than 5\" x 3.5\". The official clear-bag announcement does not mention purses separately.",
+    "concertBagPolicy": "FedExForum says the clear bag policy applies for all future events."
   },
   {
     "slug": "kaseya-center",
@@ -3154,7 +3203,8 @@
       "url": "https://www.kaseyacenter.com/guest-services/a-z-guide",
       "label": "Kaseya Center A-Z Guide"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Kaseya Center prohibits bags, purses, backpacks, briefcases and duffle bags larger than 10\" x 6\" x 2\". Medical and infant bags are permitted and must go through an X-ray machine."
   },
   {
     "slug": "fiserv-forum",
@@ -3176,7 +3226,7 @@
         "Bag restrictions may vary for specific events."
       ],
       "medicalException": "Bags needed for medical necessity allowed with additional screening.",
-      "diaperBagException": "Diaper bags no larger than 14\" x 14\" x 6\" are allowed with additional screening.",
+      "diaperBagException": "Exceptions are made for diaper bags no larger than 14\" x 14\" x 6\"; these bags receive additional screening.",
       "bagCheck": "Not stated on the official page we checked."
     },
     "items": {
@@ -3220,7 +3270,9 @@
       "url": "https://www.fiservforum.com/plan-your-visit/a-z-guide",
       "label": "Fiserv Forum A-Z Guide"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Guests may carry wallets, purses, fanny packs and crossbody bags smaller than 10\" x 6\" x 2\" into the arena.",
+    "concertBagPolicy": "Fiserv Forum says additional bag restrictions may apply for specific events. Check the individual event page or Know Before You Go communication. The bag policy is subject to change."
   },
   {
     "slug": "target-center",
@@ -3287,7 +3339,9 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers are not permitted inside Target Center."
-    ]
+    ],
+    "pursePolicy": "Small wallets or clutches 5\" x 9\" or smaller are permitted. Purses larger than 5\" x 9\" are prohibited.",
+    "concertBagPolicy": "Target Center says the permitted and prohibited item lists apply at all Target Center events unless otherwise noted. Check the specific event page if a show posts different rules."
   },
   {
     "slug": "smoothie-king-center",
@@ -3355,7 +3409,9 @@
     "lastVerified": "2026-12-26",
     "notes": [
       "Strollers are prohibited during NBA games but allowed at other events."
-    ]
+    ],
+    "concertBagPolicy": "Smoothie King Center says bag policy can differ by event and to check the specific event page. Recent concert listings, including Matt Rife, use a clear bag policy: clear vinyl bags no larger than 14\" x 14\" x 6\", a gallon Ziploc, and a small clutch purse no larger than 4.5\" x 6.5\". Those concert pages also say non-clear diaper bags are prohibited. Do not assume the general arena bag rule applies to a concert.",
+    "pursePolicy": "Smoothie King Center concert pages allow a small clutch purse no larger than 4.5\" x 6.5\". The A-Z Guide says bag policy can differ by event, so check the specific event page for purse rules."
   },
   {
     "slug": "madison-square-garden",
@@ -3423,7 +3479,8 @@
     "lastVerified": "2026-12-24",
     "notes": [
       "Strollers are permitted if collapsible and able to fit under the seat."
-    ]
+    ],
+    "concertBagPolicy": "Madison Square Garden says venue protocols and event requirements are subject to change. Check the event detail page for the specific event."
   },
   {
     "slug": "paycom-center",
@@ -3488,7 +3545,8 @@
       "url": "https://www.paycomcenter.com/guest-services/a-z-guest-guide",
       "label": "Paycom Center A-Z Guest Guide"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Paycom Center allows bags smaller than 6\" x 9\" x 2\", including clear bags. The official A-Z Guide does not state a separate purse exception."
   },
   {
     "slug": "kia-center",
@@ -3552,7 +3610,9 @@
       "url": "https://www.kiacenter.com/plan-your-visit/bag-policy/",
       "label": "Kia Center Bag Policy"
     },
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-26",
+    "pursePolicy": "Purses are included in Kia Center's no-bag policy. Guests may bring one small clutch 4.5\" x 6.5\" x 1\" or less. The page also says exceptions are made for small clutch bags no larger than 6.5\" x 4.5\".",
+    "concertBagPolicy": "Kia Center says bags are not permitted at Kia Center events. Camera rules differ for other events, but the bag-policy page does not publish a separate concert bag size."
   },
   {
     "slug": "xfinity-mobile-arena",
@@ -3758,7 +3818,9 @@
       "url": "https://www.rosequarter.com/plan-your-visit/venue-guide",
       "label": "Rose Quarter Venue Guide (A-Z)"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "concertBagPolicy": "Moda Center says bags larger than 10\" x 6\" x 2\" are prohibited for basketball games, and bags larger than 14\" x 14\" x 6\" are prohibited for non-basketball events. Bag policy is subject to change by event; check the Know Before You Go email.",
+    "pursePolicy": "The official Rose Quarter bag and purse policy permits bags up to 10\" x 6\" x 2\" for NBA and WNBA games, with secondary screening. The page does not list a separate purse size beyond that bag limit."
   },
   {
     "slug": "golden-1-center",
@@ -3822,7 +3884,8 @@
       "url": "https://www.golden1center.com/faqs/",
       "label": "Golden 1 Center FAQs"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Golden 1 Center prohibits bags larger than 8\" x 6\" x 1\". The official FAQ does not state a separate purse exception beyond that bag limit."
   },
   {
     "slug": "frost-bank-center",
@@ -3953,7 +4016,9 @@
       "url": "https://www.scotiabankarena.com/know-before-you-go",
       "label": "Scotiabank Arena Know Before You Go"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small purse-type bags smaller than 6.5\" x 4.5\", with or without a handle or strap, are permitted as a small clutch bag.",
+    "concertBagPolicy": "Scotiabank Arena says the restricted bag policy is subject to change on an event-by-event basis."
   },
   {
     "slug": "delta-center",
@@ -4083,7 +4148,9 @@
       "url": "https://www.capitalonearena.com/arena-policies",
       "label": "Capital One Arena Policies"
     },
-    "lastVerified": "2026-12-26"
+    "lastVerified": "2026-12-26",
+    "pursePolicy": "Bags, backpacks and purses are not permitted. Wallet-size clutches no larger than 4\" x 6\" are permitted and subject to screening.",
+    "concertBagPolicy": "Capital One Arena says its bag policy is in effect during all events. Camera rules differ for concerts, but the official page does not state a separate concert bag size."
   },
   {
     "slug": "oriole-park-at-camden-yards",
@@ -5610,7 +5677,9 @@
       "url": "https://www.mlb.com/reds/ballpark/information/guide",
       "label": "Great American Ball Park Policies and Procedures"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-24",
+    "pursePolicy": "Small purses are allowed. Bags cannot exceed 16\" x 16\" x 8\".",
+    "concertBagPolicy": "The Reds say the ballpark information guide applies to Reds baseball games. Policies and procedures may vary for other events at the ballpark."
   },
   {
     "slug": "american-family-field",
@@ -6239,7 +6308,9 @@
     "notes": [
       "Prohibited items may change based on the event type and at the discretion of CPKC Stadium management.",
       "Strollers are permitted but cannot be stored in an aisle or stairway; they can be checked for free at the Guest Services Center near the Helzberg Diamonds Gate."
-    ]
+    ],
+    "pursePolicy": "Non-clear wallets and clutches smaller than 5\" x 9\" are permitted. Small clutches and purses measuring 5\" x 9\" or smaller may be permitted after inspection.",
+    "concertBagPolicy": "CPKC Stadium says prohibited items may change based on the event type. Empty water bottles are permitted for KC Current matches, most concerts and special events, and some concerts may set additional restrictions. The official A-Z Guide does not publish a separate concert bag-size rule."
   },
   {
     "slug": "audi-field",
@@ -6317,6 +6388,7 @@
     "notes": [
       "Audi Field is the home stadium for D.C. United (MLS) and the Washington Spirit (NWSL). One venue page covers both.",
       "Washington Spirit's matchday guide says water bottles, including empty, reusable or sealed bottles, are not permitted except during a Heat Advisory."
-    ]
+    ],
+    "pursePolicy": "Large purses or similar bags that exceed the 14\" x 14\" x 6\" size restriction are not allowed."
   }
 ]

@@ -12,7 +12,7 @@ A fast, static directory of game-day rules for NFL, NBA, MLB, NWSL and MLS venue
 | --- | --- |
 | `/` | Search (team, venue, city), league tabs, bag-policy filters, venue cards |
 | `/nfl`, `/nba`, `/mlb`, `/nwsl`, `/mls` | League index pages |
-| `/venues/[slug]` | Venue detail: At a Glance, bag policy, items, cashless & tickets, parking & transit, gate checklist, official source, FAQ + JSON-LD |
+| `/venues/[slug]` | Venue detail: At a Glance, bag policy, items, cashless & tickets, parking & transit, gate checklist, official source, FAQ + JSON-LD, including concert, purse and diaper-bag questions |
 | `/sitemap.xml`, `/robots.txt` | Generated from the venue data |
 
 ## Data

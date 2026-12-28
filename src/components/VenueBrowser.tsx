@@ -76,7 +76,7 @@ export function VenueBrowser({
       </div>
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div role="tablist" aria-label="League" className="inline-flex overflow-hidden rounded-md border-2 border-ink">
+        <div role="tablist" aria-label="League" className="flex max-w-full overflow-x-auto rounded-md border-2 border-ink">
           {LEAGUE_TABS.filter((t) => t === "All" || counts[t] > 0 || t === initialLeague).map((t) => {
             const active = league === t;
             return (

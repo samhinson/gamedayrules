@@ -68,6 +68,16 @@ export interface Venue {
   lastVerified: string;
   /** Optional caveats, e.g. "Policy varies by event". */
   notes?: string[];
+  /**
+   * Official wording about purses, if the checked source states a purse rule.
+   * Omit when the official page does not mention purses.
+   */
+  pursePolicy?: string;
+  /**
+   * Official wording about concerts or other non-league events.
+   * Omit when a separate concert bag policy could not be verified.
+   */
+  concertBagPolicy?: string;
 }
 
 export const BAG_VERDICT_LABELS: Record<BagPolicyVerdict, string> = {

@@ -54,6 +54,9 @@ for (const v of venues) {
     errors.push(id + ": invalid mobileTicketing (required must be true, false or null)");
   if (!Array.isArray(v.parking) || !Array.isArray(v.transit)) errors.push(id + ": parking and transit must be arrays");
   if (!/^https?:\/\//.test(v.officialSource?.url ?? "")) errors.push(id + ": officialSource.url must be a URL");
+  for (const k of ["pursePolicy", "concertBagPolicy"]) {
+    if (v[k] !== undefined && (typeof v[k] !== "string" || !v[k])) errors.push(id + ": " + k + " must be a non-empty string when present");
+  }
 }
 
 const venueLeagues = (v) => (Array.isArray(v.leagues) && v.leagues.length ? v.leagues : [v.league]);

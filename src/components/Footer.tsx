@@ -3,7 +3,10 @@ import { activeLeagues, latestVerified, leagueListSummary, leagueVenueNoun, venu
 
 export function Footer() {
   const leagues = activeLeagues();
-  const summary = leagues.map((l) => venueCount(l) + " " + l + " " + leagueVenueNoun(l));
+  const summary = leagues.map((l) => {
+    const n = venueCount(l);
+    return n + " " + l + " " + leagueVenueNoun(l, n !== 1);
+  });
   const summaryText =
     summary.length <= 1 ? summary.join("") : summary.length === 2 ? summary.join(" and ") : summary.slice(0, -1).join(", ") + " and " + summary.at(-1);
   return (

@@ -48,7 +48,12 @@ function joinList(parts: string[]): string {
 
 /** "30 NFL stadiums, 30 NBA arenas and 30 MLB ballparks" (only leagues with venues). */
 export function leagueCountSummary(): string {
-  return joinList(activeLeagues().map((l) => `` + venueCount(l) + ` ` + l + ` ` + leagueVenueNoun(l)));
+  return joinList(
+    activeLeagues().map((l) => {
+      const n = venueCount(l);
+      return `` + n + ` ` + l + ` ` + leagueVenueNoun(l, n !== 1);
+    }),
+  );
 }
 
 /** "NFL, NBA and MLB" (only leagues with venues). */
