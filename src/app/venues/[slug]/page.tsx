@@ -5,7 +5,7 @@ import type { ItemRule } from "@/data/types";
 import { BagBadge, CashlessBadge, LeagueBadge, VerifiedBadge } from "@/components/Badges";
 import { GateChecklist, type ChecklistItem } from "@/components/GateChecklist";
 import { venueFaqs } from "@/lib/venue-faq";
-import { SITE_URL, getVenue, location, teamList, venues, verifiedDate, verifiedMonth } from "@/lib/venues";
+import { SITE_URL, getVenue, leagueLabel, location, teamList, venueLeagues, venues, verifiedDate, verifiedMonth } from "@/lib/venues";
 
 export const dynamicParams = false;
 
@@ -101,7 +101,7 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "All venues", item: `${SITE_URL}/` },
-        { "@type": "ListItem", position: 2, name: v.league, item: `${SITE_URL}/${v.league.toLowerCase()}` },
+        { "@type": "ListItem", position: 2, name: leagueLabel(v), item: `${SITE_URL}/${v.league.toLowerCase()}` },
         { "@type": "ListItem", position: 3, name: v.name, item: url },
       ],
     },
@@ -133,7 +133,13 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
 
       <nav aria-label="Breadcrumb" className="text-sm">
         <Link href="/" className="underline">All venues</Link> <span aria-hidden>/</span>{" "}
-        <Link href={`/${v.league.toLowerCase()}`} className="underline">{v.league}</Link> <span aria-hidden>/</span> {v.name}
+        {venueLeagues(v).map((league, i) => (
+          <span key={league}>
+            {i > 0 ? " · " : null}
+            <Link href={`/${league.toLowerCase()}`} className="underline">{league}</Link>
+          </span>
+        ))}{" "}
+        <span aria-hidden>/</span> {v.name}
       </nav>
 
       <header className="space-y-2">

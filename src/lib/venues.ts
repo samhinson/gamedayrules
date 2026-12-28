@@ -7,7 +7,22 @@ export const SITE_NAME = "GameDay Rules";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://gamedayrules.vercel.app").replace(/\/$/, "");
 
 /** Display order for leagues across nav, filters and copy. */
-export const LEAGUES: League[] = ["NFL", "NBA", "MLB"];
+export const LEAGUES: League[] = ["NFL", "NBA", "MLB", "NWSL", "MLS"];
+
+/** Leagues a venue belongs to. Shared venues list every league on one page. */
+export function venueLeagues(v: Venue): League[] {
+  const listed = new Set(v.leagues?.length ? v.leagues : [v.league]);
+  listed.add(v.league);
+  return [v.league, ...LEAGUES.filter((l) => listed.has(l) && l !== v.league)];
+}
+
+export function venueInLeague(v: Venue, league: League): boolean {
+  return venueLeagues(v).includes(league);
+}
+
+export function leagueLabel(v: Venue): string {
+  return venueLeagues(v).join(" · ");
+}
 
 /** "stadiums" | "arenas" | "ballparks" */
 export function leagueVenueNoun(league: League, plural = true): string {
@@ -22,7 +37,7 @@ export function leaguePath(league: League): string {
 
 /** Leagues that currently have at least one venue in venues.json. */
 export function activeLeagues(): League[] {
-  return LEAGUES.filter((l) => venues.some((v) => v.league === l));
+  return LEAGUES.filter((l) => venues.some((v) => venueInLeague(v, l)));
 }
 
 function joinList(parts: string[]): string {
@@ -33,7 +48,12 @@ function joinList(parts: string[]): string {
 
 /** "30 NFL stadiums, 30 NBA arenas and 30 MLB ballparks" (only leagues with venues). */
 export function leagueCountSummary(): string {
-  return joinList(activeLeagues().map((l) => `` + venueCount(l) + ` ` + l + ` ` + leagueVenueNoun(l)));
+  return joinList(
+    activeLeagues().map((l) => {
+      const n = venueCount(l);
+      return `` + n + ` ` + l + ` ` + leagueVenueNoun(l, n !== 1);
+    }),
+  );
 }
 
 /** "NFL, NBA and MLB" (only leagues with venues). */
@@ -51,11 +71,17 @@ export function getVenue(slug: string): Venue | undefined {
 }
 
 export function venuesByLeague(league: League): Venue[] {
-  return venues.filter((v) => v.league === league).sort((a, b) => a.name.localeCompare(b.name));
+  return venues.filter((v) => venueInLeague(v, league)).sort((a, b) => a.name.localeCompare(b.name));
 }
 
 export function venueCount(league?: League): number {
-  return league ? venues.filter((v) => v.league === league).length : venues.length;
+  return league ? venues.filter((v) => venueInLeague(v, league)).length : venues.length;
+}
+
+export function leagueCounts(): Record<"All" | League, number> {
+  const counts = { All: venues.length } as Record<"All" | League, number>;
+  for (const l of LEAGUES) counts[l] = venueCount(l);
+  return counts;
 }
 
 /** "2026-12-23" -> "Dec 2026" */

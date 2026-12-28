@@ -3,17 +3,25 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { BAG_VERDICT_LABELS, type BagPolicyVerdict, type League, type Venue } from "@/data/types";
+import { LEAGUES, leagueCounts, venueInLeague, venueLeagues } from "@/lib/venues";
 import { VenueCard } from "./VenueCard";
 
 type LeagueTab = "All" | League;
-const LEAGUE_TABS: LeagueTab[] = ["All", "NFL", "NBA", "MLB"];
+const LEAGUE_TABS: LeagueTab[] = ["All", ...LEAGUES];
 const VERDICTS: BagPolicyVerdict[] = ["clear-bag", "small-clutch-only", "small-bag", "size-limited"];
 
 function norm(s: string) {
   return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
-const TAB_HREF: Record<LeagueTab, string> = { All: "/", NFL: "/nfl", NBA: "/nba", MLB: "/mlb" };
+const TAB_HREF: Record<LeagueTab, string> = {
+  All: "/",
+  NFL: "/nfl",
+  NBA: "/nba",
+  MLB: "/mlb",
+  NWSL: "/nwsl",
+  MLS: "/mls",
+};
 
 export function VenueBrowser({
   venues,
@@ -32,10 +40,10 @@ export function VenueBrowser({
   const results = useMemo(() => {
     const q = norm(query.trim());
     return venues.filter((v) => {
-      if (league !== "All" && v.league !== league) return false;
+      if (league !== "All" && !venueInLeague(v, league)) return false;
       if (verdicts.length && !verdicts.includes(v.bagPolicy.verdict)) return false;
       if (!q) return true;
-      const hay = norm([v.name, v.city, v.state, v.league, ...v.teams].join(" "));
+      const hay = norm([v.name, v.city, v.state, ...venueLeagues(v), ...v.teams].join(" "));
       return q.split(/\s+/).every((part) => hay.includes(part));
     });
   }, [venues, query, league, verdicts]);
@@ -46,9 +54,7 @@ export function VenueBrowser({
 
   const counts = useMemo(() => {
     if (countsProp) return countsProp;
-    const c: Record<LeagueTab, number> = { All: venues.length, NFL: 0, NBA: 0, MLB: 0 };
-    for (const v of venues) c[v.league]++;
-    return c;
+    return leagueCounts();
   }, [venues, countsProp]);
 
   return (
@@ -70,7 +76,7 @@ export function VenueBrowser({
       </div>
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div role="tablist" aria-label="League" className="inline-flex overflow-hidden rounded-md border-2 border-ink">
+        <div role="tablist" aria-label="League" className="flex max-w-full overflow-x-auto rounded-md border-2 border-ink">
           {LEAGUE_TABS.filter((t) => t === "All" || counts[t] > 0 || t === initialLeague).map((t) => {
             const active = league === t;
             return (

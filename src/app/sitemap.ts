@@ -9,6 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE_URL + "/nfl", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
     { url: SITE_URL + "/nba", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
     { url: SITE_URL + "/mlb", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
+    { url: SITE_URL + "/nwsl", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
+    { url: SITE_URL + "/mls", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
     { url: SITE_URL + "/guides", lastModified: latest, changeFrequency: "weekly", priority: 0.8 },
     ...GUIDE_SLUGS.map((slug) => ({
       url: SITE_URL + "/guides/" + slug,

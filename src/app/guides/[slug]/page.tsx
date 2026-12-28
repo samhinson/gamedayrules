@@ -13,7 +13,7 @@ import {
   type GuideGroup,
   type GuideTable,
 } from "@/lib/guides";
-import { SITE_NAME, SITE_URL, latestVerified, location, teamList, verifiedMonth } from "@/lib/venues";
+import { SITE_NAME, SITE_URL, latestVerified, leagueLabel, location, teamList, verifiedMonth } from "@/lib/venues";
 
 export const dynamicParams = false;
 
@@ -117,7 +117,7 @@ function Table({ table }: { table: GuideTable }) {
               <th scope="row" className="px-3 py-2 font-normal">
                 <VenueLink venue={venue} />
                 <span className="block text-xs text-neutral-600">
-                  {venue.league} · {teamList(venue)} · {location(venue)}
+                  {leagueLabel(venue)} · {teamList(venue)} · {location(venue)}
                 </span>
               </th>
               {table.columns.map((c) => (

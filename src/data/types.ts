@@ -1,4 +1,4 @@
-export type League = "NFL" | "NBA" | "MLB";
+export type League = "NFL" | "NBA" | "MLB" | "NWSL" | "MLS";
 
 /**
  * Bag policy verdict used for badges and quick filters.
@@ -21,7 +21,13 @@ export interface ItemRule {
 export interface Venue {
   slug: string;
   name: string;
+  /** Primary league used for breadcrumbs and the default league page. */
   league: League;
+  /**
+   * All leagues that use this venue. Omit when the venue belongs only to `league`.
+   * Shared venues stay one page and appear on each listed league index.
+   */
+  leagues?: League[];
   teams: string[];
   city: string;
   state: string;
@@ -62,6 +68,16 @@ export interface Venue {
   lastVerified: string;
   /** Optional caveats, e.g. "Policy varies by event". */
   notes?: string[];
+  /**
+   * Official wording about purses, if the checked source states a purse rule.
+   * Omit when the official page does not mention purses.
+   */
+  pursePolicy?: string;
+  /**
+   * Official wording about concerts or other non-league events.
+   * Omit when a separate concert bag policy could not be verified.
+   */
+  concertBagPolicy?: string;
 }
 
 export const BAG_VERDICT_LABELS: Record<BagPolicyVerdict, string> = {

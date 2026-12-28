@@ -1,6 +1,6 @@
 import type { BagPolicyVerdict, ItemStatus, League, Venue } from "@/data/types";
 import { BAG_VERDICT_LABELS } from "@/data/types";
-import { leagueVenueNoun, venueCount, venuesByLeague } from "@/lib/venues";
+import { leagueListSummary, leagueVenueNoun, venueCount, venueInLeague, venues, venuesByLeague } from "@/lib/venues";
 
 export const ITEM_STATUS_LABELS: Record<ItemStatus, string> = {
   allowed: "Allowed",
@@ -75,11 +75,11 @@ export interface Guide {
   faqs: GuideFaq[];
 }
 
-const LEAGUE_ORDER: League[] = ["NFL", "NBA", "MLB"];
+const LEAGUE_ORDER: League[] = ["NFL", "NBA", "MLB", "NWSL", "MLS"];
 const ITEM_STATUSES: ItemStatus[] = ["allowed", "restricted", "prohibited", "not-stated"];
 
 function allVenues(): Venue[] {
-  return LEAGUE_ORDER.flatMap((l) => venuesByLeague(l));
+  return [...venues].sort((a, b) => a.name.localeCompare(b.name));
 }
 
 function plural(n: number, one: string, many = one + "s"): string {
@@ -101,9 +101,9 @@ function countBy<T extends string>(list: Venue[], pick: (v: Venue) => T, keys: T
 }
 
 function leagueBreakdown(list: Venue[]): string {
-  return LEAGUE_ORDER.filter((l) => list.some((v) => v.league === l))
+  return LEAGUE_ORDER.filter((l) => list.some((v) => venueInLeague(v, l)))
     .map((l) => {
-      const n = list.filter((v) => v.league === l).length;
+      const n = list.filter((v) => venueInLeague(v, l)).length;
       return n + " of " + venueCount(l) + " " + l + " " + leagueVenueNoun(l);
     })
     .join(", ");
@@ -483,10 +483,12 @@ function chargerGuide(): Guide {
   return {
     slug: "portable-charger-stadium-rules",
     shortTitle: "Portable Charger Rules",
-    title: "Can You Bring a Portable Charger to a Stadium or Arena? Venue-by-Venue Rules",
+    title: "Are Portable Chargers Allowed at Stadiums? Power Bank Rules",
     h1: "Can You Bring a Portable Charger to a Stadium or Arena?",
     description:
-      "Portable charger and power bank rules at NFL, NBA and MLB venues, compared venue by venue, plus where charger rentals are available.",
+      "Usually yes if it fits in your approved bag. See which " +
+      leagueListSummary() +
+      " venues allow portable chargers or power banks, which restrict them, and where you can rent one.",
     intro: [
       "Most venues do not publish a specific portable charger rule. When they do not, the safe assumption is that a small power bank is fine as long as it fits inside your approved bag and passes screening. This guide lists what each venue's official page says.",
     ],
@@ -579,10 +581,12 @@ function cashlessGuide(): Guide {
   return {
     slug: "cashless-stadiums-and-arenas",
     shortTitle: "Cashless Stadiums & Arenas",
-    title: "Cashless Stadiums & Arenas Guide: Which Venues Don't Take Cash",
+    title: "Are Stadiums Cashless? Which Venues Don't Take Cash",
     h1: "Cashless Stadiums & Arenas Guide",
     description:
-      "Which NFL, NBA and MLB venues are cashless, what to bring instead of cash, and how reverse ATMs (cash-to-card kiosks) work, with a venue-by-venue table.",
+      "Most major stadiums take only cards and mobile pay. See which " +
+      leagueListSummary() +
+      " venues are cashless, what to bring instead of cash, and how reverse ATMs work.",
     intro: [
       "Most major stadiums and arenas now take only cards and mobile payments. This guide lists which venues are confirmed cashless, explains reverse ATMs for fans who carry cash, and links to every venue page.",
     ],
@@ -613,10 +617,12 @@ function waterGuide(): Guide {
   return {
     slug: "stadium-water-bottle-rules",
     shortTitle: "Water Bottle Rules",
-    title: "Stadium & Arena Water Bottle Policies: Sealed, Empty & Reusable Rules",
+    title: "Can You Bring a Water Bottle Into a Stadium?",
     h1: "Stadium & Arena Water Bottle Policies",
     description:
-      "Can you bring a water bottle into a stadium or arena? Compare sealed, empty and reusable water bottle rules across NFL stadiums, NBA arenas and MLB ballparks.",
+      "Some stadiums allow a sealed bottle, some allow an empty reusable, and others ban outside bottles. Compare " +
+      leagueListSummary() +
+      " water bottle rules venue by venue.",
     intro: [
       "Water bottle rules vary more than almost any other item. Some venues allow one factory-sealed plastic bottle, some allow an empty reusable bottle you can refill at a fountain, and others ban outside bottles entirely. This guide compares every venue.",
     ],
