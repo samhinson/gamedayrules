@@ -589,13 +589,13 @@
       "label": "Clear bag",
       "maxDimensions": "12\" x 6\" x 12\" clear bag + 4.5\" x 6.5\" clutch",
       "rules": [
-        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\" (clear backpacks, clear fanny packs and clear cinch bags within those dimensions are OK).",
+        "One clear plastic, vinyl or PVC bag no larger than 12\" x 6\" x 12\".",
         "Or one one-gallon clear plastic freezer bag (Ziploc or similar).",
-        "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
-        "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
+        "Plus one small one-compartment clutch no larger than 4.5\" x 6.5\", with or without a strap, carried separately or inside the clear bag.",
+        "Backpacks, fanny packs, cinch bags, camera and binocular cases, computer bags, coolers, luggage and seat cushions are prohibited."
       ],
-      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
-      "diaperBagException": "Diaper bags are not allowed unless clear and within the size limit; carry diapers and wipes in an approved clear bag (NFL clear bag policy).",
+      "medicalException": "Exceptions are made for medically necessary items after inspection at a gate designated for this purpose.",
+      "diaperBagException": "The A to Z Guide lists diaper bags among exceptions for medical requirements or special needs. The bag policy page itself does not mention diaper bags.",
       "bagCheck": "The Mobile Locker Company stores non-compliant bags for a fee. For Cowboys games the storage areas are in Silver Lot 5 and Blue Lot 9; locations vary for other events."
     },
     "items": {
@@ -605,15 +605,15 @@
       },
       "waterBottles": {
         "status": "prohibited",
-        "note": "Bottles, cans or beverage containers of any kind are not allowed."
+        "note": "Bottles, cans, thermoses or beverage containers of any kind are not allowed. Exceptions are made for medical requirements or special needs."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Compact still cameras are permitted. Video cameras, tripods, monopods, selfie sticks and cameras with a lens longer than 3\" are prohibited."
+        "note": "Compact still cameras are permitted. Video cameras, GoPros, tripods, monopods, selfie sticks and cameras with a lens longer than 3\" are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Signs must be handheld, event-related and in good taste; signs or flags on sticks or poles are prohibited."
+        "note": "Signs must be handheld by one person, event-related and in good taste. Signs on sticks or poles, wood or metal signs, electronic signs, and commercial or political messages are prohibited."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -622,25 +622,29 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "All food, beverage, parking and retail transactions are cashless."
+      "note": "All food, beverage, parking and retail transactions are cashless. Major credit and debit cards and mobile pay are accepted."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets at AT&T Stadium are mobile and available in the Dallas Cowboys app, which links to SeatGeek. PDF and screenshot tickets are not accepted."
     },
     "parking": [
-      "About 12,000 spaces in numbered stadium lots plus lettered lots near Globe Life Field. Lots open five hours before Cowboys games.",
-      "Drop-off points include Lot 1 on Randol Mill and Lot 6 off Cowboys Way."
+      "About 12,000 spaces in 15 numbered stadium lots, plus nearly 12,000 in lettered lots near the Rangers ballpark. Lots generally open five hours before Cowboys games. Buying a pass before arrival is recommended.",
+      "Parking is directed, and groups that want to park together need passes for the same lot and must arrive together. RV parking is in Silver Lot 14 ($150).",
+      "Tailgating is allowed only in designated grass areas on lot perimeters, up to two hours after the game. It is not permitted in Lot 3, portions of Lot 5, Lot 8 and Lot 9.",
+      "Mobility shuttle carts run from each Cowboys parking lot to the stadium."
     ],
     "transit": [
       "The official pages do not list public transit service to the stadium.",
-      "The rideshare location is Lot 15. Taxis stage at the Miller LiteHouse entrance off North Collins Street and Cowboys Way."
+      "The rideshare location is Lot 15 off Randol Mill Road and Web Street.",
+      "Passenger drop-off is in Lot 1 on the north side of Randol Mill Road and Lot 6 off Cowboys Way. These may not be accessible for pick-up after events.",
+      "Passenger pick-up and taxis are at the Miller LiteHouse entrance off North Collins Street and Cowboys Way."
     ],
     "officialSource": {
       "url": "https://www.attstadium.com/stadium-info/bags/",
       "label": "AT&T Stadium Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "Strollers are permitted; larger strollers can be checked at the concierge desk inside Entry E or K."
     ],
@@ -1785,26 +1789,26 @@
         "Plus one small clutch or wallet no larger than 4.5\" x 6.5\", with or without a strap.",
         "No backpacks, purses, fanny packs, cinch bags, camera/binocular cases or diaper bags unless they are clear and within the size limit."
       ],
-      "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
+      "medicalException": "Medical bags and items must be inspected and are marked with a wristband or sticker. Arrive early.",
       "diaperBagException": "Diaper bags accompanying a child are permitted but subject to search and tagging.",
-      "bagCheck": "The Mobile Locker Co. provides bag check in the RV parking lot on the west side near the Hilton Hotel, $20 per bag."
+      "bagCheck": "The Mobile Locker Co. offers bag check for $20 per bag in the RV parking lot on the west side near the Hilton Hotel and on Tasman Drive near Marie P. DeBartolo Way at Gate F."
     },
     "items": {
       "portableChargers": {
         "status": "restricted",
-        "note": "Battery packs larger than a cell phone are prohibited."
+        "note": "Battery packs larger than a cell phone are prohibited. Charge Fuze charging stations are in the main Team Store, the United Club and at Sections 117 and 308."
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Factory-sealed plastic water bottles or reusable transparent water bottles, less than 24 ounces, no alcohol."
+        "note": "Factory-sealed plastic water bottles or reusable transparent water bottles under 24 ounces are allowed, with no alcohol. Thermoses, cans and glass bottles are prohibited."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Cameras with 3-inch lenses or shorter are permitted; cameras with lenses larger than 3 inches, detachable lenses and camera bags are prohibited."
+        "note": "Cameras with 3-inch lenses or shorter are permitted. Larger lenses, detachable lenses, camera bags, lights, tripods, monopods and selfie sticks are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Flags, signs or banners larger than 2' by 3' are prohibited."
+        "note": "Flags, signs and banners larger than 2' x 3' are prohibited, as are light-up signs and poles."
       },
       "umbrellas": {
         "status": "restricted",
@@ -1813,25 +1817,28 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Levi's Stadium is a cashless venue; reverse ATMs are at sections C117, 130 and 308."
+      "note": "Levi's Stadium is a cashless venue with no ATMs. Reverse ATMs are at Sections C117, 130 and 308, with a $500 limit per transaction."
     },
     "mobileTicketing": {
       "required": true,
-      "note": "Mobile ticketing; see 49ers.com/tickets/mobile."
+      "note": "Entry is mobile-only. Sign in to your 49ers account and add tickets and parking passes to your mobile wallet before arriving."
     },
     "parking": [
-      "Accessible parking is in Red Lot 1. Other lots are color-coded (Green, Blue, Pink).",
-      "Limited credit card lots are available on event day and may cost more than prepaid passes."
+      "Lots open 3.5 hours before the event or kickoff and close 2 hours after. Prepaid passes are recommended; limited credit card lots on event day may cost more. All lots are cashless.",
+      "Each pass covers one vehicle under 17 feet long and 8 feet wide. Accessible parking is in Red Lot 1 with a prepaid pass for any stadium lot and a valid placard or plate.",
+      "On 49ers game days, directed parking fills lots in order, so tailgate groups should arrive together. Tailgating is limited to one space per car, and amplified sound is prohibited."
     ],
     "transit": [
-      "VTA light rail stops at Great America Station; VTA buses stop at Tasman Drive and Great America Parkway. ACE trains serve the stadium from the East Bay and Central Valley.",
-      "Rideshare drop-off is along the bus stop south of Great America Parkway; rideshare pick-up is in Red Lot 7. The Waymo ride-hail lot is Yellow Lot 5."
+      "VTA light rail stops at Great America Station on the north side of the stadium. VTA buses drop off at Tasman Drive and Great America Parkway and at Tasman Drive and Calle Del Sol.",
+      "ACE serves 49ers weekend home games from Stockton and the East Bay. Capitol Corridor trains also serve the stadium. Caltrain riders transfer to the VTA Orange Line at Mountain View.",
+      "Rideshare drop-off is along the bus stop south of Great America Parkway; rideshare pick-up is in Red Lot 7. The Waymo ride-hail lot is Yellow Lot 5. Accessible drop-off and pick-up are also in Red Lot 7.",
+      "Free bike valet is outside Gates A and C for NFL games, open from 3 hours before until 1 hour after."
     ],
     "officialSource": {
       "url": "https://www.levisstadium.com/bagpolicy/",
       "label": "Levi's Stadium Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "For all events, food may be brought in if placed in clear plastic wrappings or bags that comply with the NFL bag policy.",
       "Strollers must be checked at a guest services station."
@@ -1996,12 +2003,12 @@
       "maxDimensions": "12\" x 12\" x 6\" clear bag + 4.5\" x 6.5\" clutch",
       "rules": [
         "Clear bags must be 12\" x 12\" x 6\" or smaller; clear cinch sacks, clear diaper bags and gallon bags are acceptable.",
-        "Plus one small clutch no larger than 4.5\" x 6.5\".",
+        "Plus one small non-clear clutch no larger than 4.5\" x 6.5\", even if placed inside the clear bag.",
         "Non-approved bags cannot be emptied and collapsed into a clear bag."
       ],
       "medicalException": "Exceptions are made for medically necessary items after inspection (NFL clear bag policy).",
-      "diaperBagException": "Clear diaper bags only.",
-      "bagCheck": "Lockers for oversized bags and prohibited items are outside Gates 3 and 9, starting at $10."
+      "diaperBagException": "Clear diaper bags only. Clear plastic bottles or sippy cups, wipes and baby food or formula in plastic containers for children under two are permitted.",
+      "bagCheck": "Lockers for oversized bags and prohibited items are outside Gates 3 and 9, starting at $10. Unattended items left outside the gates are confiscated."
     },
     "items": {
       "portableChargers": {
@@ -2010,46 +2017,50 @@
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Empty, clear, soft-sided bottles are allowed. Coolers, glass bottles and cans are prohibited."
+        "note": "Empty, clear, soft-sided bottles are allowed. Coolers, glass bottles, cans, thermoses and hard plastic tumblers are prohibited. See security staff for medical needs."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Still cameras are permitted; professional zoom lenses over 6\" are not permitted, and cameras cannot be carried in their own bag."
+        "note": "Still cameras are permitted. Lenses over 6\", video cameras, tripods and selfie sticks are not permitted, and cameras cannot be carried in their own bag."
       },
       "signs": {
         "status": "restricted",
-        "note": "Signs no larger than standard poster board (28\" x 22\"); banners or flags on sticks are prohibited."
+        "note": "Signs no larger than standard poster board (28\" x 22\") are allowed but may not be attached to the stadium or block views. Banners or flags on sticks or poles are prohibited."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "prohibited",
+        "note": "Umbrellas are prohibited."
       }
     },
     "cashless": {
       "status": "cashless",
-      "note": "Nissan Stadium accepts credit card and mobile payment only; a reverse ATM is behind section 124."
+      "note": "Nissan Stadium accepts credit card and mobile payment only at concessions, bars, parking and retail. A reverse ATM is behind Section 124."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets and parking passes are mobile. PDF/print-at-home tickets and season ticket cards are not accepted. Help is available at the ticket windows by Gate 1."
     },
     "parking": [
-      "On-site parking for Titans games is sold out with no day-of sales. Single-game parking in nearby lots can be bought online.",
-      "Accessible drop-off and pick-up is in Lot T."
+      "On-site parking for Titans games is sold out with no day-of sales. Single-game parking in nearby PMC lots can be booked online through the interactive campus map.",
+      "Gray Line and PMC park-and-ride shuttles run from 1221 Broadway ($50 per vehicle) and Franklin/Cool Springs ($70 per vehicle), dropping off at Woodland St. and S. 1st St.",
+      "Accessible parking requires an advance parking pass. Accessible drop-off and pick-up is in Lot T and requires a stadium-issued ADA Lane Pass requested in advance."
     ],
     "transit": [
-      "WeGo offers free local bus service, an express train from Donelson to Lebanon, and park-and-ride express buses.",
-      "The closest rideshare pick-up and drop-off locations are Crutcher St on the south end and Gay St on the north end across the Woodland Street Bridge; more zones are downtown."
+      "WeGo offers free local bus service, an express train from Donelson to Lebanon, and park-and-ride express buses. Buses stop at Woodland Street and S. 1st St. by the bridge.",
+      "The closest rideshare pick-up and drop-off locations are Crutcher St on the south end and Gay St on the north end across the Woodland Street Bridge; more than a dozen zones are downtown.",
+      "From downtown, the Woodland Street Bridge is the recommended walking route. The John Seigenthaler Pedestrian Bridge and Korean Veterans Blvd Bridge are alternatives.",
+      "The Gray Line Gameday Shuttle is $20 roundtrip. Free bike valet for Titans home games is on S. 1st St across from the foot of the pedestrian bridge."
     ],
     "officialSource": {
       "url": "https://nissanstadium.com/clear-bag-policy/",
       "label": "Nissan Stadium Clear Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "The Titans' new stadium is scheduled to open in 2027; the 2026 season is at Nissan Stadium.",
       "Strollers are not permitted."
-    ]
+    ],
+    "concertBagPolicy": "Nissan Stadium says the clear bag policy is in effect for all Nissan Stadium events, NFL and non-NFL."
   },
   {
     "slug": "northwest-stadium",
@@ -2208,52 +2219,54 @@
         "All permitted bags are subject to visual or x-ray screening."
       ],
       "medicalException": "Exceptions for bags needed for medical purposes and breast pump bags, subject to visual search and x-ray.",
-      "diaperBagException": "Exceptions for diaper bags, subject to visual search and x-ray screening.",
-      "bagCheck": "Non-compliant bags can be checked for $15 at the Event Bag Check on Level 1 in North Station, open two hours before the event until one hour after. The Mobile Locker Company on Legends Way also stores items for $15 per locker."
+      "diaperBagException": "Diaper bags are allowed but should be no larger than 14\" x 14\" x 6\" and are subject to visual search and x-ray screening.",
+      "bagCheck": "Non-compliant bags can be checked for $15 at the Event Bag Check next to the box office on Level 1, east side of North Station, open two hours before the event until one hour after. The Mobile Locker Company on Legends Way also stores items for $15 per locker until 1.5 hours after the event."
     },
     "items": {
       "portableChargers": {
         "status": "restricted",
-        "note": "Portable chargers are permitted if they meet the bag policy. ChargeFuze rentals are $2 per 30 minutes."
+        "note": "Portable chargers are permitted if they meet the bag policy. ChargeFuze rentals are $2 per 30 minutes (max $30)."
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Plastic water bottles up to 32 oz are permitted for Bruins and Celtics games but prohibited for concerts and other events unless otherwise communicated. Bottles and containers otherwise are not permitted."
+        "note": "Empty plastic water bottles up to 32 oz are permitted for Bruins and Celtics games but prohibited for concerts and other events unless otherwise communicated. Glass and metal bottles are prohibited."
       },
       "cameras": {
-        "status": "prohibited",
-        "note": "Cameras of any kind other than cellphones are prohibited; movie cameras and video or audio recording equipment are strictly prohibited."
+        "status": "restricted",
+        "note": "Official pages differ: the A-Z Guide prohibits all cameras other than cellphones, while the prohibited-items list allows small point-and-shoot and disposable cameras with 5x optical zoom or less. DSLRs, detachable lenses, video recorders, tripods and selfie sticks are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Signs up to 8 1/2\" x 11\" that comply with the Code of Conduct; no poles or sticks."
+        "note": "Official pages differ on size: the A-Z Guide allows up to 8 1/2\" x 11\" and the policies page up to 11\" x 14\". Signs must follow the Code of Conduct and may not be hung, block views, or use poles or sticks."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official pages checked on Dec 24."
+        "status": "restricted",
+        "note": "Umbrellas that do not collapse to 12 inches or less are prohibited."
       }
     },
     "cashless": {
       "status": "cashless",
-      "note": "TD Garden is a cash-to-card arena; only credit, debit and mobile payments are accepted. Cash-to-card kiosks are available."
+      "note": "TD Garden is a cash-to-card arena; only credit, debit and mobile payments are accepted. Free cash-to-card kiosks are across from Level 4 Loge 7/8, across from Level 7 Section 307 and outside Level 5 Ford SportsDeck."
     },
     "mobileTicketing": {
       "required": true,
       "note": "All TD Garden events are mobile ticket only."
     },
     "parking": [
-      "The North Station Garage directly underneath TD Garden charges a flat event rate of $65. Ramps are at 121 Nashua Street and 140 Causeway Street. Maximum vehicle height is 6'8\".",
-      "Parking can also be booked through SpotHero."
+      "The North Station Garage directly underneath TD Garden is $60 if pre-purchased on Ticketmaster or through Account Manager. Day-of rates are $70 for games and $65 for other events when entering within 4 hours of the start, valid for up to 8 hours.",
+      "Entrances are at 121 Nashua Street and 140 Causeway Street. Maximum vehicle height is 6'8\". EV chargers are on Levels 1 and 3; use the Causeway Street ramp.",
+      "Nearby parking can also be reserved through SpotHero."
     ],
     "transit": [
-      "North Station, beneath TD Garden, serves the MBTA Orange and Green Lines, Commuter Rail and buses.",
+      "North Station, beneath TD Garden, serves the MBTA Orange and Green Lines, Commuter Rail and buses. Enter TD Garden at the East or West entrance.",
+      "From the Red Line or South Station, switch to the eastbound Green Line at Park Street. From the Blue Line, switch at Government Center. From most southside Commuter Rail lines, take the Orange Line from Back Bay.",
       "There are no designated drop-off or pick-up locations in front of TD Garden. Since May 1, 2025, rideshare pick-up and drop-off is geolocated to Merrimac Street from 7 p.m. to 2 a.m. daily."
     ],
     "officialSource": {
       "url": "https://www.tdgarden.com/plan-your-visit/need-to-know/a-z-guide",
       "label": "TD Garden A-Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "All TD Garden events are mobile ticket only.",
       "Strollers must be checked at the Guest Services Office on Level 4, near Loge 4."
@@ -2891,17 +2904,17 @@
       "maxDimensions": "6\" x 10\" x 2\"",
       "rules": [
         "Bags larger than 6\" x 10\" x 2\" are prohibited.",
-        "Backpacks are prohibited.",
+        "Backpacks and hard-sided bags are prohibited.",
         "All bags subject to inspection."
       ],
       "medicalException": "An exception is made for medical equipment you must always have with you; bags should be no larger than necessary.",
-      "diaperBagException": "Baby bags are permitted into the building; oversized bags may be checked at the Hyatt Place.",
+      "diaperBagException": "Baby bags, plastic bottles and formula are permitted. If a bag is large enough to be an obstruction, guests may be asked to check it at the Hyatt Place across the street.",
       "bagCheck": "Oversized bags may be stored for a fee, subject to availability, at the Hyatt Place Indianapolis Downtown Valet Bell Services Desk, 130 S. Pennsylvania St."
     },
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked. Phone charging stations are available."
+        "note": "Not stated on the official page we checked. Rental phone charging stations are at Sections 2, 5, 17 and 116 and across from Sections 207 and 226."
       },
       "waterBottles": {
         "status": "prohibited",
@@ -2909,11 +2922,11 @@
       },
       "cameras": {
         "status": "restricted",
-        "note": "Non-professional still cameras (lenses under 6\") are allowed at Pacers and Fever games; video recording is prohibited."
+        "note": "Non-professional still cameras (generally lenses under 6\") are allowed at Pacers and Fever games. Video recording, tripods, monopods and selfie sticks are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Signs, flags and banners larger than 11\" x 17\" or affixed to a pole are prohibited."
+        "note": "Event-related signs up to 11\" x 17\" are allowed (size may vary by event). Signs may not be on poles, hung on the building or cover advertising."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -2922,24 +2935,26 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Gainbridge Fieldhouse is a cashless facility; cash-to-card machines are in the Entry Pavilion by the Box Office and at Sections 3, 19 and 210."
+      "note": "Gainbridge Fieldhouse is a cashless facility accepting credit cards and contactless payments. Cash-to-card machines are in the Entry Pavilion by the Box Office and at Sections 3, 19 and 210."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Entry is by mobile ticket through the Ticketmaster or Pacers app. Add tickets to your phone's wallet before arriving; screenshots are not accepted."
     },
     "parking": [
-      "The Virginia Avenue Parking Garage at the northeast corner (entrance off Maryland Street) connects to the Fieldhouse by sky bridge. Parking passes can be bought in advance through ParkWhiz; Denison manages many downtown facilities."
+      "The Virginia Avenue Parking Garage at the northeast corner (entrance off Maryland Street) connects to the Fieldhouse by a covered sky bridge on the third floor.",
+      "Parking passes can be bought in advance through ParkWhiz. Denison manages many downtown facilities, and street parking is available around the Fieldhouse."
     ],
     "transit": [
-      "IndyGo buses serve downtown; the Julia Carson Transit Center is the hub.",
-      "Rideshare drop-off and pick-up is on the streets surrounding the Fieldhouse. The ADA drop-off is on Pennsylvania Street."
+      "IndyGo buses serve downtown; the Julia Carson Transit Center is about two blocks from the Fieldhouse.",
+      "Rideshare drop-off and pick-up is on the streets surrounding the Fieldhouse. The ADA drop-off is on Pennsylvania Street directly in front of the Fieldhouse.",
+      "Bike racks are under the Virginia Avenue Garage near Maryland Street."
     ],
     "officialSource": {
       "url": "https://www.gainbridgefieldhouse.com/prohibited-items",
       "label": "Gainbridge Fieldhouse Prohibited Items"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "Collapsible strollers may be stored beneath your seat."
     ],
@@ -3232,30 +3247,30 @@
         "No backpacks, large duffles or luggage.",
         "Bag restrictions may vary for specific events."
       ],
-      "medicalException": "Bags needed for medical necessity allowed with additional screening.",
+      "medicalException": "Bags needed for medical necessity are allowed with additional screening at the designated bag screening lanes.",
       "diaperBagException": "Exceptions are made for diaper bags no larger than 14\" x 14\" x 6\"; these bags receive additional screening.",
       "bagCheck": "Not stated on the official page we checked."
     },
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked. chargeFUZE portable charger rentals are available."
+        "note": "Not stated on the official page we checked. chargeFUZE portable charger rentals are at Sections 104, 109, 205 and 225."
       },
       "waterBottles": {
         "status": "prohibited",
         "note": "Empty water bottles or drink containers (including plastic), bottled water, and glass or metal water bottles are on the prohibited items list."
       },
       "cameras": {
-        "status": "allowed",
-        "note": "Non-professional cameras are allowed unless otherwise specified; detachable lenses and lenses over 3.5 inches are restricted."
+        "status": "restricted",
+        "note": "Non-professional cameras are allowed unless otherwise specified. Flash, detachable lenses, lenses over 3.5 inches, tripods, monopods, selfie sticks and recording devices are prohibited."
       },
       "signs": {
         "status": "restricted",
-        "note": "Banners, flags and signs larger than 11\" x 17\" are not permitted; no poles."
+        "note": "Banners, flags and signs larger than 11\" x 17\" are not permitted. No poles, and signs may not be attached to any surface or block views."
       },
       "umbrellas": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "restricted",
+        "note": "Collapsible, solid-colored umbrellas no longer than 12 inches are allowed. Golf umbrellas, pointed tips and multi-colored optical-illusion umbrellas are prohibited."
       }
     },
     "cashless": {
@@ -3264,20 +3279,24 @@
     },
     "mobileTicketing": {
       "required": true,
-      "note": "Use the Bucks app or Ticketmaster app for game tickets."
+      "note": "Use the Bucks app, or the Ticketmaster app if purchased through Ticketmaster. Screenshots are not valid for entry."
     },
     "parking": [
-      "The 5th Street Parking Structure connects to the northwest main concourse at Section 114. Reserve through SpotHero; limited metered street parking is nearby."
+      "The 5th Street Parking Structure (1215 N. 5th St.) is entered from McKinley Avenue. Level 3 connects by skybridge to the main concourse at Section 114. EV charging is on Levels 2 and 3.",
+      "The Highland Structure (1030 N. 6th St.) is entered from 6th Street. Both structures are first-come, first-served, and rates vary by event.",
+      "Reserve discounted parking in advance through SpotHero. Limited metered street parking is nearby. There is no valet, and tailgating is not permitted."
     ],
     "transit": [
-      "Milwaukee County Transit System bus routes 19, 33 and 80 stop within walking distance.",
-      "Lyft rideshare pick-up and drop-off is on Juneau Avenue. Drop-offs are also listed at Juneau Ave near Vel R. Phillips Ave, Highland Ave and Vel R. Phillips Ave, and Dr. Martin Luther King Jr. Drive."
+      "Milwaukee County Transit System bus routes 19, 33 and 80 stop within walking distance. Use the Ride MCTS app to plan and buy tickets.",
+      "Official pages differ on rideshare: the A-Z Guide lists Highland and Vel R. Phillips Avenues near the Bucks Pro Shop, while the parking page lists Juneau Avenue.",
+      "Passenger drop-off is on Juneau Avenue near Vel R. Phillips Avenue, which is also recommended for guests with mobility needs.",
+      "Free bike parking is at street level in the 5th Street Parking Structure and in front of the Bucks Pro Shop."
     ],
     "officialSource": {
       "url": "https://www.fiservforum.com/plan-your-visit/a-z-guide",
       "label": "Fiserv Forum A-Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "pursePolicy": "Guests may carry wallets, purses, fanny packs and crossbody bags smaller than 10\" x 6\" x 2\" into the arena.",
     "concertBagPolicy": "Fiserv Forum says additional bag restrictions may apply for specific events. Check the individual event page or Know Before You Go communication. The bag policy is subject to change."
   },
@@ -3507,26 +3526,26 @@
         "All items, including autograph items, must be 6\" x 9\" x 2\" or smaller.",
         "All bags are searched upon entry."
       ],
-      "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
-      "diaperBagException": "Not stated on the page checked; contact the arena for diaper bag exceptions.",
+      "medicalException": "Medical bags are subject to search upon entry.",
+      "diaperBagException": "Diaper bags are subject to search upon entry.",
       "bagCheck": "Paycom Center will not safeguard personal belongings; guests with prohibited items may return them to their vehicle."
     },
     "items": {
       "portableChargers": {
-        "status": "allowed",
-        "note": "chargeFUZE portable charger rentals are at Sections 111, 118, 229 and 313."
+        "status": "not-stated",
+        "note": "Not stated on the official page we checked. chargeFUZE portable charger rentals are at Sections 111, 118, 229 and 313 for $2 per 30 minutes."
       },
       "waterBottles": {
-        "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "status": "prohibited",
+        "note": "Outside food and beverages and hard-sided containers such as insulated cups or mugs are prohibited. Water fountains are on each concourse."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Cameras with professional, interchangeable or detachable lenses or lenses longer than 3 inches are prohibited."
+        "note": "Cameras with professional, interchangeable or detachable lenses or lenses longer than 3 inches are prohibited, as are monopods, tripods, flash and selfie sticks. Audio and video recording are prohibited unless approved by the event."
       },
       "signs": {
         "status": "restricted",
-        "note": "Signs and posters 11\" x 17\" or smaller; no poles or sticks."
+        "note": "Signs and posters 11\" x 17\" or smaller; no poles or sticks. Advertising and political signage are not allowed."
       },
       "umbrellas": {
         "status": "restricted",
@@ -3535,24 +3554,27 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Paycom Center is a cashless venue; reverse ATMs are at the Northeast Entrance by Section 106, the Northwest Entrance and Sections 311/312."
+      "note": "Paycom Center is a cashless venue. Reverse ATMs are at the Northeast Entrance by Section 106, the Northwest Entrance by the Michelob Ultra Club and Sections 311/312, with no activation fee ($20-$500)."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Mobile tickets are the only delivery option for Thunder single-game tickets on Ticketmaster. Use the Ticketmaster or Thunder app; screenshots will not work."
     },
     "parking": [
-      "Downtown Oklahoma City lots and garages are available around Paycom Center (Parking OKC). The Prairie Surf Studios parking garage is entered from EK Gaylord."
+      "Downtown Oklahoma City lots and garages are available around Paycom Center (Parking OKC). The Prairie Surf Studios parking garage is entered from EK Gaylord.",
+      "EMBARK garages include Century Center (100 W Main St.), Convention Center (15 SW 4th St.), Sheridan/Walker (501 W Sheridan Ave.) and Arts District (431 W Main St.).",
+      "For the 2026-27 season, EMBARK's Game Day Shuttle links the Sheridan/Walker and Arts garages to the arena every 15 minutes, from two hours before until one hour after the game."
     ],
     "transit": [
-      "The OKC Streetcar serves downtown.",
+      "The OKC Streetcar's Scissortail stop is directly southwest of the arena at Oklahoma City Boulevard and South Robinson Avenue. Leave on the same loop you arrived on.",
+      "EMBARK's RAPID bus drops fans near the Paycom Center entrance on home game days, with free park-and-ride at Northwest Expressway and Meridian Avenue.",
       "Uber/Lyft pick-up and drop-off is at Second and Harvey, on the west side of Paycom Center."
     ],
     "officialSource": {
       "url": "https://www.paycomcenter.com/guest-services/a-z-guest-guide",
       "label": "Paycom Center A-Z Guest Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "pursePolicy": "Paycom Center allows bags smaller than 6\" x 9\" x 2\", including clear bags. The official A-Z Guide does not state a separate purse exception."
   },
   {
@@ -3711,7 +3733,7 @@
       ],
       "medicalException": "Not stated on the page checked; contact the arena for medical needs.",
       "diaperBagException": "Diaper bags permitted if they comply with the 14\" x 14\" x 6\" size policy.",
-      "bagCheck": "Not stated on the official page we checked."
+      "bagCheck": "No bag check is stated. Guest Services in the northwest pavilion checks items such as strollers and may decline storage or require items to be returned to a vehicle."
     },
     "items": {
       "portableChargers": {
@@ -3720,15 +3742,15 @@
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "For Suns and Mercury home games, each guest may bring one sealed plastic water bottle. Bottles, cans and coolers are otherwise prohibited."
+        "note": "For Suns and Mercury home games, each guest may bring one sealed plastic water bottle. Outside beverages, bottles, cans and coolers are otherwise prohibited."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Professional cameras, video recording devices and GoPros are not permitted; flash photography is prohibited at sporting events."
+        "note": "Professional cameras, video recording devices, GoPros and selfie sticks are not permitted. Flash photography and livestreaming are prohibited at sporting events."
       },
       "signs": {
         "status": "restricted",
-        "note": "Handheld, flame-retardant signs up to 18\" x 24\" for Suns and Mercury games (8 1/2\" x 11\" for concerts); no poles."
+        "note": "Handheld, flame-retardant signs up to 18\" x 24\" for Suns and Mercury games (8 1/2\" x 11\" for concerts). No poles, and signs may not be displayed during game play."
       },
       "umbrellas": {
         "status": "not-stated",
@@ -3737,29 +3759,33 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Fully cashless; reverse ATMs convert cash to prepaid cards."
+      "note": "Fully cashless. Reverse ATMs near the Ticket Office and Section 218 convert cash to prepaid cards."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets are mobile only, available in the Ticketmaster app or the Official Suns-Mercury-Arena app."
     },
     "parking": [
-      "The arena offers more than 700 on-site parking spaces; purchase ahead through ParkWhiz. Nearby downtown garages are listed on ParkWhiz.",
-      "Valet is only for select ticketed guests."
+      "The arena offers more than 700 on-site parking spaces, including accessible spaces. Purchase ahead through ParkWhiz, which also lists nearby downtown garages.",
+      "Event parking is generally available about 30 minutes before doors open, and there are no in-and-out privileges.",
+      "Valet is only for select ticketed guests and membership areas and is not open to the general public."
     ],
     "transit": [
-      "Valley Metro Rail: exit at 3rd St/Jefferson or 3rd St/Washington, or walk about 0.3 mile from the Downtown Phoenix Hub.",
-      "Lyft drop-off locations include 1st Street/Jefferson (arena plaza), S 2nd Street (The Ryan), S 3rd Street (Phoenix Convention Center) and E Jefferson Street (Hotel Palomar). Lyft pickup is at S 3rd Street and E Jefferson Street."
+      "Valley Metro Rail: exit at 3rd St/Jefferson or 3rd St/Washington, or walk about 0.3 mile from the Downtown Phoenix Hub. Light rail fare is included with game and event tickets (bus fare is not).",
+      "Lyft drop-off locations include 1st Street/Jefferson (arena plaza), S 2nd Street (The Ryan), S 3rd Street (Phoenix Convention Center) and E Jefferson Street (Hotel Palomar). Lyft pickup is at S 3rd Street and E Jefferson Street.",
+      "Accessible drop-off and pickup is at the green curb on 3rd St. just south of Jefferson.",
+      "Bike sharing is available near the south doors and at 3rd Street & Jefferson."
     ],
     "officialSource": {
       "url": "https://mortgagematchupcenter.com/plan-your-visit/policies-and-rules/",
       "label": "Mortgage Matchup Center Policies and Rules"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "notes": [
       "Formerly Footprint Center.",
       "Strollers are permitted but guests are asked to check them at Guest Services at the northwest corner."
-    ]
+    ],
+    "pursePolicy": "Purses are permitted if they comply with the 14\" x 14\" x 6\" size policy. Small clutches and crossbody bags are also permitted."
   },
   {
     "slug": "moda-center",
@@ -3846,7 +3872,7 @@
         "Bags larger than 8\" x 6\" x 1\" are prohibited.",
         "Backpacks are prohibited."
       ],
-      "medicalException": "Bags accepted as medical bags must be searched and tagged by a security supervisor.",
+      "medicalException": "Medical and ADA bags are allowed after additional screening and must be searched and tagged by a security supervisor. Items that can be carried on your person do not qualify as a medical necessity.",
       "diaperBagException": "Baby bags no larger than 16\" x 16\" x 8\" are permitted with plastic bottles and formula.",
       "bagCheck": "Not stated on the official page we checked."
     },
@@ -3861,7 +3887,7 @@
       },
       "cameras": {
         "status": "restricted",
-        "note": "Cameras with detachable lenses and selfie sticks are not permitted; video cameras are prohibited."
+        "note": "Cameras with detachable lenses, selfie sticks and tripods are not permitted. Video cameras and recording devices such as GoPros are prohibited."
       },
       "signs": {
         "status": "restricted",
@@ -3874,24 +3900,28 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Golden 1 Center is a cashless arena and does not have cash-to-card kiosks."
+      "note": "Golden 1 Center is a cashless arena that accepts chip cards, tap-to-pay and mobile payments. It does not have cash-to-card kiosks."
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "note": "The Kings ask fans to have tickets ready in the Sacramento Kings + Golden 1 Center app, which is used to buy, manage and transfer tickets."
     },
     "parking": [
-      "Parking garages associated with Golden 1 Center open two hours before the event; prepay through the City of Sacramento."
+      "Prepay for parking through the City of Sacramento's SacPark website. Passes are print-at-home or mobile, and spaces are first-come, first-served.",
+      "Garages associated with Golden 1 Center open two hours before the event. Prepaid passes are good until two hours after the event.",
+      "Pedestrian walkways to the arena are at 5th & J, 7th & K and 5th & L Streets. There is no shuttle from downtown garages, and tailgating is not allowed in city garages."
     ],
     "transit": [
-      "SacRT light rail has multiple stations within a block of the arena; weekend Gold Line construction may affect service.",
-      "ADA drop-off and pick-up is at 4th St. and J St. and at 6th St. and J St."
+      "SacRT light rail has multiple stations within a block of the arena. Weekend Gold Line construction may affect service, so check sacrt.com/stationclosure before you go.",
+      "Roseville Transit's Game Day Express runs non-stop from Roseville to Kings games.",
+      "ADA drop-off and pick-up is at 4th St. and J St., 6th St. and J St. (via the one-way alley) and 7th St. and K St.",
+      "Free bike valet is at Ali Yousseffi Square (7th & K St.), open from two hours before major events until 30 minutes after."
     ],
     "officialSource": {
       "url": "https://www.golden1center.com/faqs/",
       "label": "Golden 1 Center FAQs"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "pursePolicy": "Golden 1 Center prohibits bags larger than 8\" x 6\" x 1\". The official FAQ does not state a separate purse exception beyond that bag limit."
   },
   {
@@ -4041,7 +4071,7 @@
       "label": "Small clutch only",
       "maxDimensions": "4\" x 6\" x 2\" clutch",
       "rules": [
-        "Bags, including purses, are not allowed.",
+        "Bags, backpacks and purses are not allowed.",
         "Clutches no larger than 4\" x 6\" x 2\" are allowed.",
         "No camera bags."
       ],
@@ -4056,11 +4086,11 @@
       },
       "waterBottles": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked. Coolers or bottles (cans or glass) are prohibited."
+        "note": "Not stated on the official page we checked. Outside food and beverages, coolers and bottles (cans or glass) are prohibited."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Only small cameras no larger than 3\" x 4\" x 1\" with lenses extending no more than 1 inch are allowed; detachable lenses and video recording are prohibited."
+        "note": "Only small cameras no larger than 3\" x 4\" x 1\" with lenses extending no more than 1 inch are allowed. Detachable lenses, video recording devices, tripods, monopods and selfie sticks are prohibited."
       },
       "signs": {
         "status": "prohibited",
@@ -4073,25 +4103,27 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Delta Center is a cash-free environment; five cash-to-card machines are inside."
+      "note": "Delta Center is a cash-free environment. Five cash-to-card machines are inside: America First Atrium and Portals F and T on Level 3, and Portals HH and VV on Level 5."
     },
     "mobileTicketing": {
       "required": true,
-      "note": "Digital tickets via the Delta Center or Utah Jazz apps."
+      "note": "All tickets are digital and no paper tickets are used. Access them in the Delta Center or Utah Jazz apps."
     },
     "parking": [
-      "More than 10,000 parking spaces are within two blocks, including Park Place (50 North 300 West), the Gateway mall, the Triad Center and City Creek Center. Most locations no longer accept cash.",
-      "Accessible parking is in the Park Place lot northeast of the arena."
+      "More than 10,000 parking spaces are within two blocks. Most locations no longer accept cash, and prices vary by event.",
+      "Park Place (50 North 300 West) sells game-by-game passes through ParkWhiz; enter at Door 5. Accessible parking is also in the Park Place lot.",
+      "Covered options include the Gateway mall (75 South 400 West, enter at Door 8), the Triad Center (50 South 300 West, enter at Door 2) and City Creek Center (50 East South Temple, first 2 hours free)."
     ],
     "transit": [
-      "UTA TRAX serves downtown Salt Lake City.",
-      "Passenger drop-off is on 300 West; the Lyft pickup zone is at the southeast corner of the arena on 300 W."
+      "UTA TRAX is free if you enter and exit within the Free Fare Downtown Zone. TRAX stops running at midnight.",
+      "Passenger drop-off is on 300 West and may not be accessible for pick-up after games. The Lyft pickup zone is at the southeast corner of the arena on 300 W."
     ],
     "officialSource": {
       "url": "https://www.deltacenter.com/arena-policies-faq/",
       "label": "Delta Center Arena Policies & FAQ"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-29",
+    "pursePolicy": "Delta Center says bags, including purses, are not allowed. Clutches no larger than 4\" x 6\" x 2\" are allowed."
   },
   {
     "slug": "capital-one-arena",
@@ -4189,15 +4221,15 @@
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "One factory-sealed plastic non-alcoholic beverage no larger than 20 oz is allowed. Cans and glass bottles are prohibited. Frozen water bottles are prohibited."
+        "note": "One factory-sealed plastic non-alcoholic beverage no larger than 20 oz is allowed. Cans and glass bottles are prohibited. Frozen water bottles and ice packs are prohibited."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Cameras and video equipment for personal use only. Lenses longer than 7 inches, camera bags, monopods and tripods are not permitted."
+        "note": "Cameras and video equipment for personal use only; filming game footage is prohibited. Lenses longer than 7 inches, camera bags, monopods and tripods are not permitted."
       },
       "signs": {
         "status": "restricted",
-        "note": "Banners, signs and flags up to 3 ft x 2 ft made of light, flexible material are allowed. They may only be displayed between innings and before or after the game, and may not be paraded."
+        "note": "Banners, signs and flags up to 3 ft x 2 ft made of light, flexible material are allowed. They may only be displayed between innings and before or after the game, may not be paraded or attached to seats, and may not carry commercial or political messages."
       },
       "umbrellas": {
         "status": "allowed",
@@ -4206,20 +4238,23 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Oriole Park is a cashless ballpark. Cash is not accepted at parking lots, concession stands or ticket windows. A reverse ATM is on the Lower-Level Concourse near First Aid by Gate D."
+      "note": "Oriole Park is a cashless ballpark. Cash is not accepted at parking lots, concession stands or ticket windows. Apple Pay and Google Pay work at concession stands only. A reverse ATM is on the Lower-Level Concourse near First Aid by Gate D."
     },
     "mobileTicketing": {
       "required": true,
       "note": "Contactless digital tickets are required at Oriole Park; save tickets on your phone in the MLB Ballpark app before entry."
     },
     "parking": [
-      "Orioles parking lots are permit-only; buy parking in advance. Lots open 1 hour before gates open.",
-      "A very limited number of day-of-game spaces may be available in Lots F, G and H. Parking is credit card only.",
-      "Over 30,000 off-site spaces are in garages and lots throughout downtown and the Inner Harbor within one mile."
+      "Orioles parking lots are permit-only; buy parking in advance. Lots open 1 hour before gates open. Tailgating is not permitted.",
+      "A very limited number of day-of-game spaces may be available in Lots F, G and H. Parking is credit card only. Accessible spaces are in Lots A and B.",
+      "Over 30,000 off-site spaces are in garages and lots throughout downtown and the Inner Harbor within one mile. Avoid Residential Permit Parking areas, where cars are ticketed and towed.",
+      "The city turns traffic outbound at the start of the 7th inning. A Warner Street closure may affect Lots F, G, H, K, L, N and O."
     ],
     "transit": [
-      "MTA Light Rail, Metro Subway, MARC train, local buses and the Charm City Circulator serve Camden Yards.",
-      "Drop-off for guests is on the east side of the Warehouse at the Breezeway next to Gate A. Only vehicles dropping off or picking up guests with disabilities may stop curbside at the ballpark."
+      "MTA Light Rail, Metro Subway, MARC train, local buses and the Charm City Circulator serve Camden Yards. The Breezeway outside Gate A leads to the MARC and Light Rail.",
+      "There are no rideshare zones on the streets immediately around Oriole Park. The closest pick-up/drop-off zone is on Pratt St. near the Hilton Baltimore Inner Harbor.",
+      "Guest drop-off is on the east side of the Warehouse at the Breezeway next to Gate A. Guests with mobility needs can be dropped at Home Plate Plaza by Gate D. Only vehicles dropping off or picking up guests with disabilities may stop curbside.",
+      "Nearly 200 bike parking spots are around the ballpark, including at Gate A and the MARC Camden Station."
     ],
     "officialSource": {
       "url": "https://www.mlb.com/orioles/ballpark/information/guide",
@@ -4228,7 +4263,7 @@
     "notes": [
       "Outside food and non-alcoholic drinks are allowed in a single approved bag for Orioles regular-season home games; food should be individual portions."
     ],
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-29",
     "concertBagPolicy": "The Orioles say the clear bag policy is in effect for the 2026 baseball season. The A-to-Z Guide also says special events at Oriole Park may require different policies. Do not assume the baseball bag policy applies to a concert.",
     "pursePolicy": "A fanny pack or clutch purse no larger than 5\" x 7\" is allowed under the 2026 baseball-season bag policy."
   },
@@ -4314,14 +4349,14 @@
       "label": "Bags up to 16x16x8",
       "maxDimensions": "16\" x 16\" x 8\" soft-sided bag + one smaller personal item",
       "rules": [
-        "For Yankees games, each guest may bring one MLB-compliant bag: soft-sided and no larger than 16\" x 16\" x 8\".",
+        "For Yankees games, each guest may bring one MLB-compliant bag: soft-sided and no larger than 16\" x 16\" x 8\". Soft-sided backpacks within that size are allowed.",
         "Plus one smaller soft-sided personal item such as a handbag, clutch, tote or plastic grocery bag.",
         "All hard-sided bags and containers are strictly prohibited.",
-        "Bag-size bins are used at entry to confirm size. Policies may differ for other events at Yankee Stadium."
+        "Bags must fit into size-check bins without assistance and are subject to search or x-ray. Policies may differ for other events at Yankee Stadium."
       ],
       "medicalException": "Not stated on the official page we checked.",
       "diaperBagException": "Not stated on the official page we checked.",
-      "bagCheck": "There is no storage area for any items at Yankee Stadium."
+      "bagCheck": "There is no storage area for any items at Yankee Stadium. Guests arriving by public transit should take particular care, as no exceptions are made."
     },
     "items": {
       "portableChargers": {
@@ -4329,7 +4364,7 @@
         "note": "Not stated on the official page we checked."
       },
       "waterBottles": {
-        "status": "allowed",
+        "status": "restricted",
         "note": "Empty reusable non-glass water bottles up to 24 oz and clear factory-sealed plastic water bottles of 1 liter or less are permitted. Cans and glass bottles are prohibited."
       },
       "cameras": {
@@ -4338,7 +4373,7 @@
       },
       "signs": {
         "status": "restricted",
-        "note": "Banners, signs and flags that are offensive, obscene or encourage disruption are prohibited."
+        "note": "Banners, signs and flags that are offensive, obscene or encourage disruption are prohibited. Poles, staffs and sticks are not permitted."
       },
       "umbrellas": {
         "status": "restricted",
@@ -4347,20 +4382,22 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "The Box Office and all Yankee Stadium food and retail locations are cashless. Cash-to-Card kiosks are at the Box Office lobby by Gate 4, near Sections 110, 223 and 320C, and in the Team Store by Gate 6."
+      "note": "The Box Office and all Yankee Stadium food and retail locations are cashless. No-fee Cash-to-Card kiosks are at the Box Office lobby by Gate 4, near Sections 110, 223 and 320C, and in the Team Store by Gate 6."
     },
     "mobileTicketing": {
       "required": true,
-      "note": "All tickets are delivered digitally through the MLB Ballpark app (100% mobile ticketing)."
+      "note": "All tickets are delivered digitally through the MLB Ballpark app (100% mobile ticketing). Add them to Apple or Google Wallet before arriving; screenshots are not valid."
     },
     "parking": [
-      "The Yankees do not operate the surrounding lots and garages; prepaid game parking is sold by City Parking.",
-      "Recommended garages include the 161st Street Garage, River Avenue Garage and Ruppert Plaza Garage."
+      "The Yankees do not operate the surrounding lots and garages. Prepaid game parking is sold by City Parking, which sets rates; prebook online before arriving.",
+      "Recommended garages: Ruppert Plaza Garage (1 Macombs Dam Park), 161st Street Garage (20 East 161st Street) and River Avenue Garage (950 River Avenue).",
+      "From the Major Deegan Expressway (I-87), use Exit 4 or 5 northbound and Exit 5 southbound."
     ],
     "transit": [
-      "The No. 4 and D trains stop at 161st Street/Yankee Stadium (B train on weekdays).",
+      "The No. 4 and D trains stop at 161st Street/Yankee Stadium at East 161st Street and River Avenue (B train on weekdays only).",
       "Metro-North stops at Yankees-E. 153rd St station, steps from the gates.",
-      "Pregame and postgame rideshare details are not stated on the official pages we checked."
+      "Bx6 and Bx13 buses stop at East 161st Street and River Avenue; Bx1 and Bx2 stop at East 161st Street and the Grand Concourse.",
+      "Car service dispatch is outside Gate 2. For drop-off or pickup of guests with disabilities, contact Disabled Services."
     ],
     "officialSource": {
       "url": "https://www.mlb.com/yankees/ballpark/information/policies",
@@ -4369,7 +4406,7 @@
     "notes": [
       "Guests may bring food for individual consumption; apples and oranges must be sliced or sectioned."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-29"
   },
   {
     "slug": "tropicana-field",
@@ -5984,28 +6021,29 @@
       "rules": [
         "Only soft-sided, single-pocket bags and containers 16\" x 16\" x 8\" or smaller are permitted.",
         "Backpacks or other multi-pocket bags, including multi-pocket purses, are prohibited.",
-        "Hard-sided briefcases, coolers and containers are prohibited regardless of size."
+        "Hard-sided briefcases, coolers and containers are prohibited regardless of size.",
+        "All permitted bags are subject to search on entry and inside the ballpark. All gates use inspection lanes for guests carrying permitted items."
       ],
       "medicalException": "Not stated on the official page we checked.",
       "diaperBagException": "Not stated on the official page we checked.",
-      "bagCheck": "Claim check and storage for permitted items is available at Gates A-E; select prohibited items may also be claim checked. Storage outside Gate E on the Wynkoop Walkway handles items prohibited by security rules."
+      "bagCheck": "Permitted items and select prohibited items can be claim checked at Gates A-E. Hard-sided coolers and containers and bags larger than 16\" x 16\" x 8\" can only be claim checked at the tent outside Gate E on the Wynkoop Walkway."
     },
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Device charging stations are available at Sections 129, 144, 227 and 306."
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Plastic beverage containers and insulated cups or thermoses of 22 oz or smaller are permitted. Glass bottles and aluminum or metal cans are prohibited."
+        "note": "Plastic beverage containers and empty hydration packs are permitted. Insulated cups and thermoses must be 22 oz or smaller. Glass bottles and aluminum or metal cans are prohibited."
       },
       "cameras": {
         "status": "restricted",
-        "note": "Still and video cameras are permitted; flash photography is not allowed. Monopods and tripods are not permitted."
+        "note": "Non-commercial still photography and hand-held video cameras for personal use are permitted, but game action may not be recorded. Flash photography, monopods, tripods and selfie sticks are not permitted."
       },
       "signs": {
-        "status": "allowed",
-        "note": "Baseball-related banners and signs in good taste are permitted; they may not be affixed to railings or seats."
+        "status": "restricted",
+        "note": "Baseball-related banners and signs in good taste are permitted. They may not be attached to sticks, affixed to railings or seats, or block another guest's view."
       },
       "umbrellas": {
         "status": "restricted",
@@ -6014,20 +6052,22 @@
     },
     "cashless": {
       "status": "not-confirmed",
-      "note": "Coors Field is not fully cashless: some concession locations accept cash (Sections 109, 134 grill side, 306 and 327). Parking entrances accept credit cards only."
+      "note": "Coors Field is not fully cashless: concession locations at Sections 109, 134 (grill side), 306 and 327 accept cash, and the ticket office accepts cash. Parking entrances accept credit cards only."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "All tickets are available digitally. Load tickets before you arrive."
+      "required": true,
+      "note": "Tickets are scanned from the MLB Ballpark app on a mobile device. Print-at-home tickets are not accepted for entry."
     },
     "parking": [
-      "The official Coors Field lots (Lot A and Lot B) are at Park Avenue West and Wazee Street; advance passes are $18-$28.",
-      "A 950-space garage is accessed at 27th and Blake Street. Valet is at 22nd and Blake ($40-$45).",
-      "About 18,000 spaces are within a 15-minute walk downtown."
+      "Lot A sits just outside Gate A (from $20; 1-10 minute walk) and can fill quickly. Lot B is next to it (from $18; about a 15-minute walk). Lots open 2.5 hours before first pitch.",
+      "Reserve through SpotHero on the Rockies parking page, or buy at the ticket office, a Dugout Store or the lot entrance. If advance passes sell out, limited day-of-game parking may remain in Lot B.",
+      "A covered garage with four EV charging stations is accessed at 27th and Blake Street, and a shuttle runs from the lots to Gate A. Valet in the VIP Lot at 22nd and Blake starts at $40, is sold only at the lot from 2 hours before the game, and is not offered for fireworks games.",
+      "About 18,000 downtown spaces are within a 15-minute walk. Parking meters and restrictions nearby are strictly enforced until 11 p.m. during the season."
     ],
     "transit": [
-      "RTD light rail: the most convenient stop is Union Station (A, B, C, E, G or W Lines), with two other stations nearby. RTD buses also serve the area.",
-      "Uber is listed as a way to reach Coors Field; specific rideshare zones are not stated."
+      "RTD light rail: the most convenient stop is Union Station (A, B, C, E, G or W Lines), with two other stations nearby. RTD local and regional buses also serve the area.",
+      "Uber has dedicated pickup areas at Coors Field; check the Uber app for the one nearest you. The accessible drop-off is across from Gate B at 22nd and Blake Streets.",
+      "Bike parking is available near Gates A, B and E."
     ],
     "officialSource": {
       "url": "https://www.mlb.com/rockies/ballpark/information/guide",
@@ -6036,7 +6076,7 @@
     "notes": [
       "Food items are permitted, including glass baby food jars; fruits larger than a grapefruit must be sliced."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-29"
   },
   {
     "slug": "dodger-stadium",
@@ -6054,7 +6094,8 @@
       "rules": [
         "Bags, backpacks, beach bags, coolers and large purses are not permitted.",
         "Clear plastic bags no larger than 12\" x 12\" x 6\" are permitted.",
-        "Non-clear wristlets or clutches no larger than 5\" x 8\" x 2\" are permitted."
+        "Non-clear wristlets or clutches no larger than 5\" x 8\" x 2\" are permitted.",
+        "All permitted bags are subject to search."
       ],
       "medicalException": "Adult diaper bags are permitted.",
       "diaperBagException": "Diaper bags that accompany infants are permitted.",
@@ -6084,20 +6125,23 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "All purchases at the stadium are cashless. Five Cash-to-Card kiosks are available. Parking gates do not accept cash."
+      "note": "All purchases at the stadium are cashless. Five no-fee Cash-to-Card kiosks are available and load up to $500. Parking gates do not accept cash."
     },
     "mobileTicketing": {
       "required": true,
-      "note": "All Dodger games are digitally ticketed, accessed exclusively through the MLB Ballpark app."
+      "note": "All Dodger games are digitally ticketed, accessed exclusively through the MLB Ballpark app. Go-Ahead Entry facial authentication is available at select gates."
     },
     "parking": [
-      "General parking is $40 in advance or $45 at the gate. Exterior parking in Lots 13 and 14 on Stadium Way is $5 for specific events.",
-      "Oversize vehicle parking is $65 in Lot 12. Tailgating is prohibited."
+      "General parking is $40 in advance or $45 at the gate. Parking gates open about 2.5 hours before game time, and parking can sell out for full-capacity games.",
+      "Exterior parking in Lots 13 and 14 on Stadium Way is $5 for specific events, first-come, first-served, with a 10-15 minute uphill walk to the stadium.",
+      "Oversize vehicle parking in Lot 12 is $65 in advance or $70 at the gate; enter through Sunset Gate A on Vin Scully Ave. Tailgating is prohibited.",
+      "Accessible parking is in Lots B, D, G, I, L, N and P. A courtesy mobility shuttle can be requested by calling 323-224-2611."
     ],
     "transit": [
-      "Dodger Stadium Express shuttles run from Union Station (Alameda Street side) and drop off in Lot G; South Bay service drops off in Lot I.",
+      "The free Dodger Express runs from the Alameda Street side of Union Station starting 2.5 hours before typical games, drops off in Lot G and returns until 45 minutes after the game. Parking at Union Station is $8.",
+      "Free South Bay service boards at Slauson, Manchester, Harbor Freeway, Rosecrans or Harbor Gateway Transit Center (Bay 9) and drops off in Lot I.",
       "Metro Bus routes 2 and 4 stop at Sunset Blvd. and Vin Scully Avenue.",
-      "Uber may drop off at any autogate; other car services drop off in Lot 1 via Gate B. After the game, Uber and car services pick up in Lot 1."
+      "Uber may drop off at any autogate; other car services drop off in Lot 1 via Gate B. After the game, Uber and car services pick up in Lot 1. Taxis use the first base side of Lot I."
     ],
     "officialSource": {
       "url": "https://www.mlb.com/dodgers/ballpark/information/guide",
@@ -6107,7 +6151,7 @@
       "Official Dodgers pages now refer to the venue as \"UNIQLO Field at Dodger Stadium\" after Uniqlo bought the field naming rights in 2026.",
       "Outside food is permitted in a clear bag no larger than 12\" x 12\" x 6\", but not in suites."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-29"
   },
   {
     "slug": "petco-park",
