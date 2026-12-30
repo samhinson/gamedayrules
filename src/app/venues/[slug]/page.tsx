@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ItemRule } from "@/data/types";
+import { AffiliateSlots, venueAffiliateBagQuery, venueAffiliateKinds } from "@/components/AffiliateSlots";
 import { BagBadge, CashlessBadge, LeagueBadge, VerifiedBadge } from "@/components/Badges";
 import { GateChecklist, type ChecklistItem } from "@/components/GateChecklist";
+import { venueBagAnswer, venueSeoDescription, venueSeoTitle } from "@/lib/seo";
 import { venueFaqs } from "@/lib/venue-faq";
 import { SITE_URL, getVenue, leagueLabel, location, teamList, venueLeagues, venues, verifiedDate, verifiedMonth } from "@/lib/venues";
 
@@ -17,12 +19,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const v = getVenue(slug);
   if (!v) return {};
-  const title = `${v.name} Bag Policy & Game-Day Rules (${teamList(v)})`;
-  const description = `${v.name} bag policy: ${v.bagPolicy.label.toLowerCase()}, max ${v.bagPolicy.maxDimensions}. Prohibited items, cashless status, parking and transit for ${teamList(
-    v,
-  )} games in ${location(v)}. Verified ${verifiedMonth(v.lastVerified)}.`;
+  const title = venueSeoTitle(v);
+  const description = venueSeoDescription(v);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `/venues/${v.slug}` },
     openGraph: { title, description, url: `/venues/${v.slug}`, type: "article" },
@@ -129,7 +129,7 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
 
   return (
     <article className="space-y-5">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       <nav aria-label="Breadcrumb" className="text-sm">
         <Link href="/" className="underline">All venues</Link> <span aria-hidden>/</span>{" "}
@@ -148,6 +148,7 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
           <VerifiedBadge venue={v} />
         </div>
         <h1 className="text-3xl font-black leading-tight tracking-tight sm:text-4xl">{v.name} Bag Policy</h1>
+        <p className="max-w-3xl text-base text-neutral-800 sm:text-lg">{venueBagAnswer(v)}</p>
         <p className="text-lg font-semibold text-neutral-800">
           {teamList(v)} · {location(v)}
         </p>
@@ -240,6 +241,8 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
               </div>
             </dl>
           </Section>
+
+          <AffiliateSlots kinds={venueAffiliateKinds(v)} bagQuery={venueAffiliateBagQuery(v)} />
 
           <Section id="getting-there" title="Parking & Transit">
             <div className="grid gap-4 sm:grid-cols-2">

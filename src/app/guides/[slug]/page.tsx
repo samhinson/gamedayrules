@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Venue } from "@/data/types";
+import { AffiliateSlots, guideAffiliateBagQuery, guideAffiliateKinds } from "@/components/AffiliateSlots";
 import { BagBadge } from "@/components/Badges";
 import {
   GUIDE_SLUGS,
@@ -26,8 +27,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const g = getGuide(slug);
   if (!g) return {};
   const url = "/guides/" + g.slug;
+  const absoluteTitle =
+    g.slug === "stadium-water-bottle-rules" || g.slug === "cashless-stadiums-and-arenas" ? g.title : undefined;
   return {
-    title: g.title,
+    title: absoluteTitle ? { absolute: absoluteTitle } : g.title,
     description: g.description,
     alternates: { canonical: url },
     openGraph: { title: g.title, description: g.description, url, type: "article" },
@@ -245,6 +248,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           ))}
         </dl>
       </section>
+
+      <AffiliateSlots kinds={guideAffiliateKinds(g.slug)} bagQuery={guideAffiliateBagQuery(g.slug)} />
 
       <p className="text-sm text-neutral-700">
         Policies change and can vary by event. Always confirm with the venue&apos;s official page, linked on every venue page, before you go.

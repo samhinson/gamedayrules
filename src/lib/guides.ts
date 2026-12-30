@@ -581,12 +581,10 @@ function cashlessGuide(): Guide {
   return {
     slug: "cashless-stadiums-and-arenas",
     shortTitle: "Cashless Stadiums & Arenas",
-    title: "Are Stadiums Cashless? Which Venues Don't Take Cash",
-    h1: "Cashless Stadiums & Arenas Guide",
+    title: "Are Stadiums Cashless in 2026? Venue-by-Venue List",
+    h1: "Are Stadiums Cashless? Cards, Mobile Pay and Reverse ATMs",
     description:
-      "Most major stadiums take only cards and mobile pay. See which " +
-      leagueListSummary() +
-      " venues are cashless, what to bring instead of cash, and how reverse ATMs work.",
+      "Most major stadiums take only cards and mobile pay. See which NFL, NBA, MLB, NHL, NWSL and MLS venues are cashless, and how reverse ATMs work.",
     intro: [
       "Most major stadiums and arenas now take only cards and mobile payments. This guide lists which venues are confirmed cashless, explains reverse ATMs for fans who carry cash, and links to every venue page.",
     ],
@@ -617,14 +615,12 @@ function waterGuide(): Guide {
   return {
     slug: "stadium-water-bottle-rules",
     shortTitle: "Water Bottle Rules",
-    title: "Can You Bring a Water Bottle Into a Stadium?",
-    h1: "Stadium & Arena Water Bottle Policies",
+    title: "Can You Bring a Water Bottle Into a Stadium? 2026",
+    h1: "Can You Bring a Water Bottle Into a Stadium?",
     description:
-      "Some stadiums allow a sealed bottle, some allow an empty reusable, and others ban outside bottles. Compare " +
-      leagueListSummary() +
-      " water bottle rules venue by venue.",
+      "Some stadiums allow a sealed bottle, some allow an empty reusable, and others ban outside bottles. Compare water bottle rules venue by venue.",
     intro: [
-      "Water bottle rules vary more than almost any other item. Some venues allow one factory-sealed plastic bottle, some allow an empty reusable bottle you can refill at a fountain, and others ban outside bottles entirely. This guide compares every venue.",
+      "It depends on the venue. Some allow one factory-sealed plastic bottle, some allow an empty reusable bottle you can refill at a fountain, and others ban outside bottles entirely. This guide compares every venue.",
     ],
     sections: [
       {
