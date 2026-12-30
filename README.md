@@ -93,6 +93,10 @@ npm start        # serve the production build
 ## Configuration
 
 - `NEXT_PUBLIC_SITE_URL`: canonical site URL used for metadata, `sitemap.xml` and `robots.txt`. Defaults to `https://gamedayrules.vercel.app`. Set it in Vercel when a custom domain is added.
+- `NEXT_PUBLIC_SPOTHERO_AFFILIATE_URL`: SpotHero affiliate URL for the parking slot on venue pages (and the water-bottle and cashless guides). Leave empty to hide the slot.
+- `NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG`: Amazon Associates tag for clear-bag / stadium-bag and portable-charger slots on venue pages and bag or charger guides. Leave empty to hide those slots.
+
+Affiliate links use `rel="sponsored nofollow"`. An FTC-style disclosure appears only when at least one slot is rendered.
 
 ## Disclaimer
 
