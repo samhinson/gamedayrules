@@ -7,7 +7,7 @@ export const SITE_NAME = "GameDay Rules";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://gamedayrules.vercel.app").replace(/\/$/, "");
 
 /** Display order for leagues across nav, filters and copy. */
-export const LEAGUES: League[] = ["NFL", "NBA", "MLB", "NWSL", "MLS"];
+export const LEAGUES: League[] = ["NFL", "NBA", "MLB", "NHL", "NWSL", "MLS"];
 
 /** Leagues a venue belongs to. Shared venues list every league on one page. */
 export function venueLeagues(v: Venue): League[] {
@@ -26,7 +26,7 @@ export function leagueLabel(v: Venue): string {
 
 /** "stadiums" | "arenas" | "ballparks" */
 export function leagueVenueNoun(league: League, plural = true): string {
-  if (league === "NBA") return plural ? "arenas" : "arena";
+  if (league === "NBA" || league === "NHL") return plural ? "arenas" : "arena";
   if (league === "MLB") return plural ? "ballparks" : "ballpark";
   return plural ? "stadiums" : "stadium";
 }

@@ -19,6 +19,7 @@ const TAB_HREF: Record<LeagueTab, string> = {
   NFL: "/nfl",
   NBA: "/nba",
   MLB: "/mlb",
+  NHL: "/nhl",
   NWSL: "/nwsl",
   MLS: "/mls",
 };

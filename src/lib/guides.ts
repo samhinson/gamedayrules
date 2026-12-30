@@ -75,7 +75,7 @@ export interface Guide {
   faqs: GuideFaq[];
 }
 
-const LEAGUE_ORDER: League[] = ["NFL", "NBA", "MLB", "NWSL", "MLS"];
+const LEAGUE_ORDER: League[] = ["NFL", "NBA", "MLB", "NHL", "NWSL", "MLS"];
 const ITEM_STATUSES: ItemStatus[] = ["allowed", "restricted", "prohibited", "not-stated"];
 
 function allVenues(): Venue[] {

@@ -1,4 +1,4 @@
-export type League = "NFL" | "NBA" | "MLB" | "NWSL" | "MLS";
+export type League = "NFL" | "NBA" | "MLB" | "NHL" | "NWSL" | "MLS";
 
 /**
  * Bag policy verdict used for badges and quick filters.

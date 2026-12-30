@@ -2204,8 +2204,13 @@
     "slug": "td-garden",
     "name": "TD Garden",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Boston Celtics"
+      "Boston Celtics",
+      "Boston Bruins"
     ],
     "city": "Boston",
     "state": "MA",
@@ -2411,8 +2416,13 @@
     "slug": "united-center",
     "name": "United Center",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Chicago Bulls"
+      "Chicago Bulls",
+      "Chicago Blackhawks"
     ],
     "city": "Chicago",
     "state": "IL",
@@ -2546,8 +2556,13 @@
     "slug": "american-airlines-center",
     "name": "American Airlines Center",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Dallas Mavericks"
+      "Dallas Mavericks",
+      "Dallas Stars"
     ],
     "city": "Dallas",
     "state": "TX",
@@ -2614,8 +2629,13 @@
     "slug": "ball-arena",
     "name": "Ball Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Denver Nuggets"
+      "Denver Nuggets",
+      "Colorado Avalanche"
     ],
     "city": "Denver",
     "state": "CO",
@@ -2683,8 +2703,13 @@
     "slug": "little-caesars-arena",
     "name": "Little Caesars Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Detroit Pistons"
+      "Detroit Pistons",
+      "Detroit Red Wings"
     ],
     "city": "Detroit",
     "state": "MI",
@@ -3028,8 +3053,13 @@
     "slug": "crypto-com-arena",
     "name": "Crypto.com Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Los Angeles Lakers"
+      "Los Angeles Lakers",
+      "Los Angeles Kings"
     ],
     "city": "Los Angeles",
     "state": "CA",
@@ -3443,8 +3473,13 @@
     "slug": "madison-square-garden",
     "name": "Madison Square Garden",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "New York Knicks"
+      "New York Knicks",
+      "New York Rangers"
     ],
     "city": "New York",
     "state": "NY",
@@ -3647,8 +3682,13 @@
     "slug": "xfinity-mobile-arena",
     "name": "Xfinity Mobile Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Philadelphia 76ers"
+      "Philadelphia 76ers",
+      "Philadelphia Flyers"
     ],
     "city": "Philadelphia",
     "state": "PA",
@@ -3994,8 +4034,13 @@
     "slug": "scotiabank-arena",
     "name": "Scotiabank Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Toronto Raptors"
+      "Toronto Raptors",
+      "Toronto Maple Leafs"
     ],
     "city": "Toronto",
     "state": "ON",
@@ -4061,8 +4106,13 @@
     "slug": "delta-center",
     "name": "Delta Center",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Utah Jazz"
+      "Utah Jazz",
+      "Utah Mammoth"
     ],
     "city": "Salt Lake City",
     "state": "UT",
@@ -4129,8 +4179,13 @@
     "slug": "capital-one-arena",
     "name": "Capital One Arena",
     "league": "NBA",
+    "leagues": [
+      "NBA",
+      "NHL"
+    ],
     "teams": [
-      "Washington Wizards"
+      "Washington Wizards",
+      "Washington Capitals"
     ],
     "city": "Washington",
     "state": "DC",
@@ -6443,5 +6498,375 @@
       "Washington Spirit's matchday guide says water bottles, including empty, reusable or sealed bottles, are not permitted except during a Heat Advisory."
     ],
     "pursePolicy": "Large purses or similar bags that exceed the 14\" x 14\" x 6\" size restriction are not allowed."
+  },
+  {
+    "slug": "amerant-bank-arena",
+    "name": "Amerant Bank Arena",
+    "league": "NHL",
+    "teams": [
+      "Florida Panthers"
+    ],
+    "city": "Sunrise",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 12x12",
+      "maxDimensions": "12\" x 12\"",
+      "rules": [
+        "Bags sized 12\" x 12\" and under are permitted. Clear bags are not required.",
+        "Bags 4\" x 6\" and under are exempt from X-ray screening and may use any standard entry line. Larger bags, up to 12\" x 12\", must go through X-ray screening in the designated bag lines.",
+        "The Florida Panthers entry policies prohibit coolers, hard-sided bags and backpacks.",
+        "The arena A-Z guide separately says backpacks, including backpack purses and drawstring bags, sized 12\" x 12\" and under are permitted. Check with the arena before bringing a backpack."
+      ],
+      "medicalException": "Bags needed for medical purposes and breast pump bags are exceptions. They are subject to visual search and X-ray screening.",
+      "diaperBagException": "Diaper bags are an exception to the bag restrictions and are subject to visual search and X-ray screening.",
+      "bagCheck": "Oversized bags can be returned to your vehicle or checked for a fee at bag lockers at the bottom of the Publix Plaza stairs in front of the main entrance. The same Panthers page also says storage of prohibited bags inside or near the arena is not available."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "One unopened plastic bottle of water per guest is allowed. Outside food and other beverages, alcohol, and metal bottles or cups are prohibited."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Cameras without flash are permitted for Panthers games. Professional cameras, cameras with detachable lenses or lenses longer than 12 inches, GoPros, selfie sticks, and recording devices other than cell phones are prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Hand-held signs up to 2 ft x 2 ft are allowed, though the limit can vary by show. No posts or poles, and signs cannot obstruct views or contain derogatory or foul language."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Umbrellas of a reasonable size are permitted at Florida Panthers games, subject to additional screening. Opening umbrellas inside the arena is not allowed."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Amerant Bank Arena is completely cashless and does not accept cash. Parking lots accept credit or debit cards only. There are no ATMs inside the building."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All tickets are delivered electronically as mobile tickets. Display the QR code in the SeatGeek or Florida Panthers app for entry."
+    },
+    "parking": [
+      "The arena has 7,200 on-site parking spaces. Advance prepaid parking is available for Panthers games and concerts.",
+      "General parking is in A Lot (Gate 2 or 3) and D Lot (Gate 1 or 7). For Panthers games, general parking at the gate is listed at $40-$50 plus tax; prices are subject to change.",
+      "Parking lots open approximately two hours before an event. Accessible parking on the north and south sides is first come, first served."
+    ],
+    "transit": [
+      "Public transit: Not stated on the official pages we checked.",
+      "Rideshare: drivers enter through Gate 3 for drop-off and pickup at the North Pedestrian Walkway.",
+      "Taxis use Gate 1."
+    ],
+    "officialSource": {
+      "url": "https://www.nhl.com/panthers/info/entrypolicies",
+      "label": "Florida Panthers Entry Policies"
+    },
+    "lastVerified": "2026-12-30",
+    "notes": [
+      "No re-entry after a ticket is scanned.",
+      "Outside food and beverages, laptops, weapons, selfie sticks, drones, brooms, and artificial noisemakers are prohibited. Cowbells are permitted but may be removed if disruptive.",
+      "Additional official sources: https://www.amerantbankarena.com/arena-info/a-z-guide and https://www.amerantbankarena.com/plan-your-visit/directions-parking"
+    ]
+  },
+  {
+    "slug": "benchmark-international-arena",
+    "name": "Benchmark International Arena",
+    "league": "NHL",
+    "teams": [
+      "Tampa Bay Lightning"
+    ],
+    "city": "Tampa",
+    "state": "FL",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 12x12x12",
+      "maxDimensions": "12\" x 12\" x 12\"",
+      "rules": [
+        "Bags larger than 12\" x 12\" x 12\" are prohibited.",
+        "For hockey games, bags larger than 4\" x 6\" x 1.5\" must go through an X-ray scanner before entry.",
+        "Camera bags and binocular bags are prohibited. Binoculars themselves are permitted.",
+        "The bag policy is subject to change depending on the visiting concert or event."
+      ],
+      "medicalException": "Medical bags larger than 12\" x 12\" x 12\" are permitted but are subject to additional search procedures.",
+      "diaperBagException": "Parenting bags larger than 12\" x 12\" x 12\" are permitted but are subject to additional search procedures.",
+      "bagCheck": "Not stated. The arena lists an Item Check-In Area among its services but the checked pages do not explain its bag storage rules."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "One empty reusable water bottle is allowed. For Tampa Bay Lightning home games, empty plastic and metal reusable water bottles are permitted; glass is not. Concerts and other non-hockey events allow only empty plastic water bottles."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "For NHL games, still cameras with a lens smaller than 6 inches are permitted. iPads are permitted for hockey only. Video and audio recording devices and camera bags are prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Hand-held paper or lightweight poster signs up to 22\" x 28\" are permitted. No sticks, poles, hard frames or attached items, and signs may not be hung or posted inside."
+      },
+      "umbrellas": {
+        "status": "allowed",
+        "note": "Umbrellas are permitted. Keep them closed and place them under your seat."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "All arena-managed retail and concession locations use cashless payment. Concert merchandise sales may not be cashless."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "All tickets for games, concerts and events are mobile only."
+    },
+    "parking": [
+      "The arena does not control any downtown parking; nearby lots and garages are available. Most accept payment on arrival, first come, first served. Advance booking is available through JustPark.",
+      "Nearby options include Teal Lot (about a 3-minute walk), Foundation 2 Lot (about 4 minutes), and Tampa Convention Center Garage (about 6 minutes).",
+      "The arena recommends Pam Iorio Parking Garage, at Channelside Drive and Florida Avenue, for accessible parking."
+    ],
+    "transit": [
+      "The arena's parking guide describes a free TECO Streetcar ride to Benchmark International Arena from Fort Brooke Garage, Channelside Parking Garage and the Florida Aquarium Lot."
+    ],
+    "officialSource": {
+      "url": "https://www.benchmarkintlarena.com/arena-info/a-z-faq",
+      "label": "Benchmark International Arena Guide"
+    },
+    "lastVerified": "2026-12-30",
+    "notes": [
+      "Outside food and beverages are prohibited except for medical purposes. Other prohibited items include weapons, sharp objects, laser pointers, noisemakers and wrapped gifts.",
+      "No re-entry during hockey games or events.",
+      "Additional official sources: https://www.benchmarkintlarena.com/plan-your-visit/parking and https://www.benchmarkintlarena.com/ticket-information/"
+    ],
+    "concertBagPolicy": "The bag policy is subject to change depending on the visiting concert or event."
+  },
+  {
+    "slug": "bridgestone-arena",
+    "name": "Bridgestone Arena",
+    "league": "NHL",
+    "teams": [
+      "Nashville Predators"
+    ],
+    "city": "Nashville",
+    "state": "TN",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 12x12x6",
+      "maxDimensions": "12\" x 12\" x 6\"",
+      "rules": [
+        "Bags larger than 12\" x 12\" x 6\" are prohibited.",
+        "Backpacks of any size are prohibited.",
+        "Bags measuring between 6\" x 4\" x 1.5\" and 12\" x 12\" x 6\", including clear bags and Nashville Locker Room bags, require X-ray screening and visual inspection.",
+        "Bags smaller than 6\" x 4\" x 1.5\" may use express screening lanes for visual inspection.",
+        "Luggage is prohibited."
+      ],
+      "medicalException": "Bags needed for medical reasons are allowed and will be X-rayed. For additional accommodations, the arena asks guests to contact Customer Service 24 hours before the event.",
+      "diaperBagException": "Diaper bags are allowed and will be X-rayed.",
+      "bagCheck": "Bridgestone Arena does not provide on-site storage. Guests with prohibited items will not be admitted."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked. Charging stations are available, and ChargeFUZE kiosks at Sections 109, 207 and 328 dispense portable chargers."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "Empty, clear plastic water bottles up to 32 oz are permitted. The arena otherwise prohibits bottles or cans and outside food and drink."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Camera rules vary by event; small digital cameras may be permitted for certain events. Professional lenses, flash attachments, GoPros, camcorders, selfie sticks, tablets and tripods are prohibited at all times."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Hand-held signs up to 2 ft x 3 ft are permitted. They cannot be obscene, obstruct views, attach to sticks or poles, or have anything affixed to them. Banners and flags cannot be hung or fastened in the arena."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Small and compact umbrellas are permitted inside Bridgestone Arena."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Bridgestone Arena is cashless. It accepts mobile payment and most major credit cards: Visa, MasterCard, American Express and Discover."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Not stated on the official pages we checked. The arena guide describes box office will call, but does not say whether mobile tickets are required."
+    },
+    "parking": [
+      "Metropolis is the official parking provider, with parking facilities near Bridgestone Arena.",
+      "There is a parking garage attached to Bridgestone Arena at 6th Avenue South and Demonbreun Street. Fifth + Broadway Garage is directly across the street at 6th Avenue South and Broadway."
+    ],
+    "transit": [
+      "Free BEEP Shuttle: complimentary parking at Nissan Stadium Lot E with an optional two-way shuttle to Bridgestone Arena. The shuttle runs every 15-20 minutes from two hours before until two hours after the game. Be ready to show a ticket.",
+      "WeGo Central, the main WeGo Public Transit hub, is downtown. WeGo Route 18 runs to and from Nashville International Airport.",
+      "Guest drop-off is on the eastbound curb lane of Broadway between 6th and 5th Avenues."
+    ],
+    "officialSource": {
+      "url": "https://www.bridgestonearena.com/a-to-z-guide",
+      "label": "Bridgestone Arena A to Z Guide"
+    },
+    "lastVerified": "2026-12-30",
+    "notes": [
+      "Prohibited items include coolers, laptops, tablets, outside food and drink, noisemakers such as cowbells, and gifts for artists, athletes or event participants.",
+      "No re-entry, except for service animal needs or personal emergencies after contacting event staff.",
+      "Additional official sources: https://www.bridgestonearena.com/plan-your-visit/bag-policy and https://www.bridgestonearena.com/directions-parking"
+    ]
+  },
+  {
+    "slug": "enterprise-center",
+    "name": "Enterprise Center",
+    "league": "NHL",
+    "teams": [
+      "St. Louis Blues"
+    ],
+    "city": "St. Louis",
+    "state": "MO",
+    "bagPolicy": {
+      "verdict": "size-limited",
+      "label": "Bags up to 16x16",
+      "maxDimensions": "16\" x 16\"",
+      "rules": [
+        "Bags larger than 16\" x 16\" are prohibited. Clear bags are not required.",
+        "Backpacks of any type, coolers, hard-sided bags and luggage are prohibited.",
+        "All bags, including purses and approved medical or childcare bags, must pass X-ray screening.",
+        "Clutches no larger than 6\" x 4\" x 1.5\" are permitted and may be visually inspected; X-ray screening is not required for them.",
+        "The arena warns that bringing a bag may delay entry by 30 minutes or more."
+      ],
+      "medicalException": "Arena management may grant exceptions for medical needs, subject to screening and approval. Medical bags must pass X-ray screening.",
+      "diaperBagException": "Arena management may grant exceptions for childcare needs, subject to screening and approval. Childcare bags must pass X-ray screening.",
+      "bagCheck": "Backpacks, coolers, hard-sided bags, luggage and bags larger than 16\" x 16\" cannot be stored or checked on-site. There is no coat check."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked. Charging stations are available at several portals, but the arena does not provide charging cables."
+      },
+      "waterBottles": {
+        "status": "restricted",
+        "note": "An empty plastic reusable water bottle up to 2 liters is allowed and will be inspected. Aluminum, stainless steel, other metal and glass bottles, single-use water bottles, flasks and thermoses are prohibited. Exceptions are made for baby bottles with milk or juice."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Non-flash, non-professional still photography is permitted at Blues games. Cameras with a detachable lens are considered professional. Other events may have different rules."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "Small signs, banners, posters and flags up to 24\" x 36\" are allowed if related to the event. They cannot be attached to sticks or poles, hung on the building, or obstruct views or sponsors."
+      },
+      "umbrellas": {
+        "status": "allowed",
+        "note": "Umbrellas are allowed in Enterprise Center."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Concessions and retail locations are cash-free. Debit and credit cards, Google Pay and Apple Pay are accepted. Reverse ATMs are at Portals 2 and 13 on the Plaza Level. Surrounding parking facilities may still require cash."
+    },
+    "mobileTicketing": {
+      "required": true,
+      "note": "Blues tickets are distributed and used for entry via mobile delivery. Screenshots and printed PDF tickets are not accepted."
+    },
+    "parking": [
+      "Approximately 6,500 parking spaces are within 1,800 feet of Enterprise Center, including a 1,270-car garage immediately adjacent to the building.",
+      "SpotHero is the official parking partner for reserving parking ahead of time. Two-hour metered street parking is available on many surrounding streets.",
+      "Guest drop-off and pickup should take place on Market or Clark. The section of 14th Street between Market and Clark closes during events."
+    ],
+    "transit": [
+      "Take MetroLink to Civic Center Station, just off 14th and Spruce Streets.",
+      "Civic Center MetroBus Transfer Center is one block from the arena at 14th and Spruce Streets and serves 16 MetroBus routes."
+    ],
+    "officialSource": {
+      "url": "https://www.enterprisecenter.com/guest-services/arena-a-z-guide",
+      "label": "Enterprise Center Arena Policies"
+    },
+    "lastVerified": "2026-12-30",
+    "notes": [
+      "Prohibited items include outside food and beverages, noisemakers, wrapped gifts, laser pointers, selfie sticks, tripods and weapons.",
+      "During games, guests must wait until play stops before going to their seats.",
+      "Additional official sources: https://www.enterprisecenter.com/plan-your-visit/parking and https://www.enterprisecenter.com/plan-your-visit/metrolink"
+    ],
+    "pursePolicy": "Purses are permitted within the general bag limits and must pass X-ray screening before entry."
+  },
+  {
+    "slug": "nationwide-arena",
+    "name": "Nationwide Arena",
+    "league": "NHL",
+    "teams": [
+      "Columbus Blue Jackets"
+    ],
+    "city": "Columbus",
+    "state": "OH",
+    "bagPolicy": {
+      "verdict": "small-clutch-only",
+      "label": "Small clutch only",
+      "maxDimensions": "8\" x 5\" x 1\" clutch",
+      "rules": [
+        "Bags are generally not permitted. The exceptions are medical bags, diaper bags, or clutches no larger than 8\" x 5\" x 1\".",
+        "Medical bags, diaper bags and clutches are X-rayed in dedicated screening lines at each entry.",
+        "All other bags outside the policy are prohibited, including clear bags, backpacks, fanny packs, purses, cinch bags, messenger bags and crossbody bags."
+      ],
+      "medicalException": "Medical bags are an exception to the limited bag policy and are X-rayed in dedicated screening lines.",
+      "diaperBagException": "Diaper bags are an exception to the limited bag policy and are X-rayed in dedicated screening lines.",
+      "bagCheck": "Rentable Binbox lockers are within the McConnell Blvd. and Front St. entrances. Oversized bags can be stored after a secondary screening. Lockers cannot be rented in advance and do not accept cash; download the Binbox app before first use."
+    },
+    "items": {
+      "portableChargers": {
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked."
+      },
+      "waterBottles": {
+        "status": "prohibited",
+        "note": "Outside food and beverages are prohibited. Prohibited containers include coolers, cans, heavy plastic or glass bottles, and thermoses."
+      },
+      "cameras": {
+        "status": "restricted",
+        "note": "Point and shoot cameras with a non-detachable lens are typically permitted. Video cameras, professional cameras with detachable or zoom lenses, GoPros, selfie sticks and tripods are prohibited."
+      },
+      "signs": {
+        "status": "restricted",
+        "note": "The Columbus Blue Jackets arena page prohibits signs and posters larger than 22\" x 28\" and signs on sticks. Banners, flags, posters and signs that interfere with other guests' views are prohibited."
+      },
+      "umbrellas": {
+        "status": "restricted",
+        "note": "Small collapsible umbrellas are permitted. Golf-style umbrellas and umbrellas with a pointed tip are prohibited."
+      }
+    },
+    "cashless": {
+      "status": "cashless",
+      "note": "Nationwide Arena is cashless for ticketing, concessions and merchandise. Debit and credit cards are accepted, and concessions and the Team Shop also take Apple Pay and Google Pay. Cash-2-Card reverse ATMs are in the Ticketmaster Box Office, Main Concourse and Upper Concourse."
+    },
+    "mobileTicketing": {
+      "required": null,
+      "note": "Not stated on the official pages we checked."
+    },
+    "parking": [
+      "More than 15,000 parking spaces in surface lots and garages are within a 10-minute walk. Parking can be purchased in advance or on the day of the event; prices vary by location.",
+      "All pickups and drop-offs take place on West Street. Vehicles must be attended at all times.",
+      "Suggested accessible parking is at the north entrance of the McConnell garage or the northeast entrance of the Front Street garage."
+    ],
+    "transit": [
+      "From the north or south, take COTA Lines 1, 2 or 5 to N. High St. and Ohio Center Way, then walk one block west.",
+      "From the west, take COTA Lines 3 or 8 to Neil Ave and Vine St, walk south to Nationwide Blvd, and turn left toward the arena.",
+      "From the east, take COTA Lines 6 or 9 to West Nationwide Blvd and N. Front St, then walk one block west."
+    ],
+    "officialSource": {
+      "url": "https://www.nationwidearena.com/a-z-guide",
+      "label": "Nationwide Arena A to Z Guide"
+    },
+    "lastVerified": "2026-12-30",
+    "notes": [
+      "At Blue Jackets games, guests must remove their hats, empty all metal from their pockets and present it to security, and walk through a metal detector.",
+      "Prohibited items include laptops, tablets, noisemakers, stickers, wrapped gifts and weapons.",
+      "Additional official sources: https://www.nhl.com/bluejackets/arena/ and https://www.nationwidearena.com/directions-parking"
+    ],
+    "pursePolicy": "Only clutches no larger than 8\" x 5\" x 1\" are permitted as regular bags; purses outside the limited bag policy are prohibited."
   }
 ]
