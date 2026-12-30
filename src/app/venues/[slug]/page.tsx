@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ItemRule } from "@/data/types";
-import { AffiliateSlots, venueAffiliateKinds } from "@/components/AffiliateSlots";
+import { AffiliateSlots, venueAffiliateBagQuery, venueAffiliateKinds } from "@/components/AffiliateSlots";
 import { BagBadge, CashlessBadge, LeagueBadge, VerifiedBadge } from "@/components/Badges";
 import { GateChecklist, type ChecklistItem } from "@/components/GateChecklist";
 import { venueBagAnswer, venueSeoDescription, venueSeoTitle } from "@/lib/seo";
@@ -242,7 +242,7 @@ export default async function VenuePage({ params }: { params: Promise<{ slug: st
             </dl>
           </Section>
 
-          <AffiliateSlots kinds={venueAffiliateKinds(v.bagPolicy.verdict === "clear-bag")} />
+          <AffiliateSlots kinds={venueAffiliateKinds(v)} bagQuery={venueAffiliateBagQuery(v)} />
 
           <Section id="getting-there" title="Parking & Transit">
             <div className="grid gap-4 sm:grid-cols-2">
