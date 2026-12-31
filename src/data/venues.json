@@ -193,8 +193,8 @@
       "note": "M&T Bank Stadium is a cashless venue. Reverse ATMs are on the lower level, club level and High Noon Overlook."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All tickets are fully digital and managed in the Baltimore Ravens Mobile App. Print-at-home tickets are not available, and screenshots are not accepted. Fans without a smartphone should contact the ticket office at 410-261-7283."
     },
     "parking": [
       "Ravens stadium lots are permit parking; passes allow entry to the designated lot. Stadium lots include Lots A-H, K, L, N, NN, O, EWH and SWH.",
@@ -210,7 +210,7 @@
       "url": "https://www.baltimoreravens.com/game-day/nfl-bag-policy",
       "label": "Ravens NFL Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Food may be brought in a clear plastic bag."
     ],
@@ -412,8 +412,8 @@
       "note": "Soldier Field is a cashless venue; ATMs are located around the stadium campus."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All guests must enter Bears home games at Soldier Field with a mobile ticket, accessed in the Chicago Bears Official App or a digital wallet. Add tickets before arriving."
     },
     "parking": [
       "The North Garage, Waldron Deck and South Parking Lot are reserved for Bears season coupon holders on Bears game days. Cash parking is available at the Adler Planetarium and Burnham Harbor lots.",
@@ -429,7 +429,7 @@
       "url": "https://www.soldierfield.com/plan-your-visit/bag-policy",
       "label": "Soldier Field Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "pursePolicy": "Each member of a family, including children, may carry an approved clear bag and a clutch purse. Small non-clear bags must not exceed 4.5\" x 6.5\".",
     "concertBagPolicy": "Soldier Field says the NFL Clear Bag Policy is in place for all events at the stadium."
   },
@@ -554,8 +554,8 @@
       "note": "Huntington Bank Field is a fully cashless stadium; cash-to-card machines are located across from several sections."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Print-at-home PDF tickets are no longer valid for entry. Use mobile tickets in the Cleveland Browns app or a digital wallet; screenshots are not accepted."
     },
     "parking": [
       "Lots next to the stadium are reserved for passholders: the Purple Lot, Tan Lot and VIP valet in the North Coast Harbor area, the West 3rd Orange Lot and the Great Lakes Science Center Garage Red Lot.",
@@ -570,7 +570,7 @@
       "url": "https://huntingtonbankfield.com/clear-bag-prohibited-items/",
       "label": "Huntington Bank Field Clear Bag & Prohibited Items"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Small amounts of food are allowed in a sealed or gallon clear bag."
     ]
@@ -840,8 +840,8 @@
       "note": "Lambeau Field is entirely cashless; game-day parking is cashless and costs $50. Free cash-to-card stations are available."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "All guests must enter Packers home games at Lambeau Field with a mobile ticket in the Green Bay Packers app or a digital wallet. Screenshots of the ticket are not accepted."
     },
     "parking": [
       "Most surrounding lots are sold to season pass holders. PMI offers nearby lots that can be reserved for individual games, and limited parking is available in Lot 15 at Titletown.",
@@ -856,7 +856,7 @@
       "url": "https://www.packers.com/lambeau-field/carry-in-policy",
       "label": "Lambeau Field Carry-In Policy"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-31"
   },
   {
     "slug": "nrg-stadium",
@@ -982,8 +982,8 @@
       "note": "Lucas Oil Stadium is completely cashless; cash-to-card kiosks are in Sections 105 and 129."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Printed PDF tickets are not accepted at Lucas Oil Stadium gates for Colts games. Access tickets in the Indianapolis Colts app."
     },
     "parking": [
       "Denison Parking owns and operates nearly 2,000 spaces in lots surrounding the stadium; reserve online in advance."
@@ -997,7 +997,7 @@
       "url": "https://www.lucasoilstadium.com/attending-an-event/clear-bag-policy/",
       "label": "Lucas Oil Stadium Clear Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Umbrella-style strollers are permitted."
     ],
@@ -1053,8 +1053,8 @@
       "note": "EverBank Stadium is a cashless venue; ATMs have been removed. Guest Services can help convert cash."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Printed PDF tickets and parking passes are not accepted. Season tickets, single-game tickets and parking passes are fully digital and accessed on a mobile device through the Jacksonville Jaguars app."
     },
     "parking": [
       "All Jaguars-controlled stadium lots are sold in advance on a full-season basis.",
@@ -1068,7 +1068,7 @@
       "url": "https://everbankstadium.com/a-z-guide",
       "label": "EverBank Stadium A-Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Outside food is permitted for Jaguars home games if unwrapped and placed in a one-gallon clear plastic bag."
     ]
@@ -1266,8 +1266,8 @@
       "note": "SoFi Stadium is a cashless facility; ReadySTATION cash-to-card kiosks are available."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Mobile tickets are required and must be presented upon arrival."
     },
     "parking": [
       "Parking is assigned to color-coded Hyundai parking zones (Blue, Brown, Green, Orange, Pink, Purple). All guests must have a parking pass.",
@@ -1281,7 +1281,7 @@
       "url": "https://www.sofistadium.com/plan-your-visit/stadium-policies",
       "label": "SoFi Stadium Stadium Policies"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "pursePolicy": "Small clutch bags cannot exceed 4.5\" x 6.5\". Purses larger than a clutch bag are prohibited.",
     "concertBagPolicy": "SoFi Stadium says permitted bags for all events should be clear and no bigger than 12\" x 6\" x 12\", plus a gallon freezer bag or small clutch. The stadium also says the bag policy may vary per event, so check the event's Know Before You Go information."
   },
@@ -1336,7 +1336,7 @@
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "note": "Dolphins tickets are accessed in the Miami Dolphins app; screenshots are not accepted. Guests without a smartphone can arrange entry through Membership Services or the SW Ticket Office on game day."
     },
     "parking": [
       "Parking is prepaid only, except $10 Lots 70 and 95, which include the complimentary GEICO HRS Express shuttle. Inner and outer lots open four hours before kickoff.",
@@ -1350,7 +1350,7 @@
       "url": "https://www.hardrockstadium.com/stadium-policy/",
       "label": "Hard Rock Stadium Stadium Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "pursePolicy": "All purses or bags that exceed 12\" x 6\" x 12\" are prohibited. Non-clear bags that exceed 4.5\" x 6.5\" are prohibited.",
     "concertBagPolicy": "Hard Rock Stadium says the Clear Bag Policy is in effect for all events. The A-Z Guide also says stadium policies can change for the requirements of the event promoter or the nature of the event."
   },
@@ -1404,8 +1404,8 @@
       "note": "Cash payments are not accepted inside U.S. Bank Stadium."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Digital tickets are the only form of tickets accepted for entry at U.S. Bank Stadium. Access them in the Vikings App."
     },
     "parking": [
       "The stadium does not directly manage public parking; the Factory Motor Parts Parking Garage is connected by skyway. About 20,000 spaces are nearby."
@@ -1418,7 +1418,7 @@
       "url": "https://www.usbankstadium.com/plan-your-visit/a-z-guide",
       "label": "U.S. Bank Stadium A-Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Strollers are not permitted."
     ],
@@ -1475,8 +1475,8 @@
       "note": "Gillette Stadium is completely cashless; five cash-to-card kiosks convert cash to Visa prepaid cards."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "Tickets to all events at Gillette Stadium are accessible via mobile device only, through the Gillette Stadium App."
     },
     "parking": [
       "Free general parking is available on the opposite side of Route 1 for ticket holders. Prepaid stadium-side parking is sold online.",
@@ -1490,7 +1490,7 @@
       "url": "https://www.gillettestadium.com/bag-policy/",
       "label": "Gillette Stadium Bag Policy"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "pursePolicy": "A small wristlet or handheld wallet, with or without a handle or strap, not exceeding 6.5\" x 4.5\" is permitted. Bags of any other kind are not permitted except the listed clear bags.",
     "concertBagPolicy": "Gillette Stadium says the bag policy applies on all ticketed event and game days. Cameras with detachable lenses and professional cameras are not permitted at Gillette Stadium concerts."
   },
@@ -1696,7 +1696,7 @@
       "url": "https://www.lincolnfinancialfield.com/a-z-stadium-information/",
       "label": "Lincoln Financial Field A-Z Stadium Information"
     },
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2026-12-31"
   },
   {
     "slug": "acrisure-stadium",
@@ -1966,8 +1966,8 @@
       "note": "All food and beverage locations are cashless, and all parking lots require cashless payment."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NFL teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "There are no printed tickets. Each guest needs their own mobile ticket. If you cannot pull up a ticket, the ticket office is between the Suzuki Marine Gate and the Fifth Third Bank Gate."
     },
     "parking": [
       "About 10,000 on-site and 15,000 off-site spots, first come, first served; pay on entry.",
@@ -1981,7 +1981,7 @@
       "url": "https://www.raymondjamesstadium.com/az-guide",
       "label": "Raymond James Stadium A-Z Guide"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Unlike most NFL stadiums, Raymond James Stadium does not allow clear bags."
     ],
@@ -2465,8 +2465,8 @@
       "note": "Fully cashless; Apple Pay, Google Pay, Samsung Pay and credit/debit cards accepted."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "required": true,
+      "note": "For Chicago Bulls games, printed and screenshot tickets are not accepted at United Center gates. Access tickets in the Chicago Bulls App."
     },
     "parking": [
       "Official United Center lots are Lots A, B, C, D, F, H, J and K; accessible parking is in Lot C from the Warren Boulevard entrance. Lots open to the public 2.5 hours before event time."
@@ -2479,7 +2479,7 @@
       "url": "https://www.unitedcenter.com/venue/frequently-asked-questions/",
       "label": "United Center FAQ"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Strollers must be checked at a Guest Relations booth (Gates 2 or 6, section 221, or the 300 level across from section 325)."
     ],
@@ -3537,7 +3537,7 @@
       "url": "https://www.msg.com/madison-square-garden/faqs",
       "label": "Madison Square Garden FAQs"
     },
-    "lastVerified": "2026-12-24",
+    "lastVerified": "2026-12-31",
     "notes": [
       "Strollers are permitted if collapsible and able to fit under the seat."
     ],
