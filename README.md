@@ -51,7 +51,7 @@ Each venue has:
   "parking": ["..."],
   "transit": ["..."],
   "officialSource": { "url": "https://...", "label": "..." },
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2027-01-01",
   "notes": ["..."]               // optional
 }
 ```
@@ -69,15 +69,16 @@ For each venue whose official policy page changed (or on the weekly pass):
 
 1. Open the venue's `officialSource.url` and compare it with the stored fields.
 2. Edit only that venue's object in `src/data/venues.json`. Keep the JSON valid (double quotes, no trailing commas).
-3. Set its `lastVerified` to the date you checked it, e.g. `"2026-12-30"`. The site shows this as "Verified Dec 2026".
-4. Validate and rebuild:
+3. Set its `lastVerified` to the date you checked it, e.g. `"2027-01-01"`. The site shows this as "Verified Jan 2027".
+4. For a new calendar year, recheck official bag policies, then set `SITE_YEAR` in `src/config/site.ts`. Search titles use `SITE_YEAR` only for venues whose `lastVerified` is in that year, so an unverified page is not relabeled by a rebuild.
+5. Validate and rebuild:
 
    ```bash
    npm run validate:data
    npm run build
    ```
 
-5. Commit and push. Vercel redeploys automatically from the connected GitHub repo.
+6. Commit and push. Vercel redeploys automatically from the connected GitHub repo.
 
 To add a venue, append a new object with a unique `slug`; its page, sitemap entry and cards are generated automatically.
 
@@ -92,6 +93,7 @@ npm start        # serve the production build
 
 ## Configuration
 
+- `SITE_YEAR` in `src/config/site.ts`: displayed year for search titles. Update it only after the yearly policy recheck. It is not taken from the build date.
 - `NEXT_PUBLIC_SITE_URL`: canonical site URL used for metadata, `sitemap.xml` and `robots.txt`. Defaults to `https://gamedayrules.vercel.app`. Set it in Vercel when a custom domain is added.
 - `NEXT_PUBLIC_SPOTHERO_AFFILIATE_URL`: SpotHero affiliate URL for the parking slot on venue pages (and the water-bottle and cashless guides). Leave empty to hide the slot.
 - `NEXT_PUBLIC_AMAZON_ASSOCIATES_TAG`: Amazon Associates tag for clear-bag / stadium-bag and portable-charger slots on venue pages and bag or charger guides. Leave empty to hide those slots.

@@ -1,4 +1,5 @@
 import type { Venue } from "@/data/types";
+import { SITE_YEAR } from "@/config/site";
 import { verifiedMonth } from "@/lib/venues";
 
 const TITLE_MIN = 45;
@@ -9,47 +10,64 @@ const DESC_MAX = 155;
 const DIM =
   String.raw`(\d+(?:\.\d+)?(?:\/\d+)?)\s*"?\s*[x×]\s*(\d+(?:\.\d+)?(?:\/\d+)?)\s*"?(?:\s*[x×]\s*(\d+(?:\.\d+)?(?:\/\d+)?)\s*"?)?`;
 
-/** Hand-tuned SERP titles for high-impression pages when the template is weak. */
-const VENUE_TITLE_OVERRIDES: Record<string, string> = {
-  "arrowhead-stadium": "Arrowhead Stadium Bag Policy: Clear 12x6x12 or Clutch",
-  "td-garden": "TD Garden Bag Policy: 6x4x1.5 Small Clutch Only 2026",
-  "chase-center": "Chase Center Bag Policy: Bags up to 14x14x6 2026",
-  "mercedes-benz-stadium": "Mercedes-Benz Stadium Bag Policy: Clear Bag or Clutch",
-  "ball-arena": "Ball Arena Bag Policy: 4x6x1.5 Clutch Only 2026",
-  "kaseya-center": "Kaseya Center Bag Policy: 10x6x2 Bags Only 2026",
-  "ford-field": "Ford Field Bag Policy: Clear 12x6x12 or Clutch 2026",
-  "acrisure-stadium": "Acrisure Stadium Bag Policy: Clear Bag or Clutch",
-  "toyota-center": "Toyota Center Bag Policy: 10x6x2 Bags & Concerts",
-  "madison-square-garden": "Madison Square Garden Bag Policy: 22x14x9 Bags 2026",
-  "target-center": "Target Center Bag Policy: 5x9 Clutch Only 2026",
+/** Year shown in titles: SITE_YEAR only after this year's verification. */
+export function seoYear(iso: string | undefined): string | null {
+  const verified = verifiedYear(iso);
+  if (!verified) return null;
+  return verified === String(SITE_YEAR) ? String(SITE_YEAR) : verified;
+}
+
+function withSeoYear(title: string, year: string | null): string {
+  return year ? `${title} ${year}` : title;
+}
+
+/** Hand-tuned SERP titles for high-impression pages when the template is weak. Year is appended only when the override asks for it. */
+const VENUE_TITLE_OVERRIDES: Record<string, { title: string; year?: boolean }> = {
+  "arrowhead-stadium": { title: "Arrowhead Stadium Bag Policy: Clear 12x6x12 or Clutch" },
+  "td-garden": { title: "TD Garden Bag Policy: 6x4x1.5 Small Clutch Only", year: true },
+  "chase-center": { title: "Chase Center Bag Policy: Bags up to 14x14x6", year: true },
+  "mercedes-benz-stadium": { title: "Mercedes-Benz Stadium Bag Policy: Clear Bag or Clutch" },
+  "ball-arena": { title: "Ball Arena Bag Policy: 4x6x1.5 Clutch Only", year: true },
+  "kaseya-center": { title: "Kaseya Center Bag Policy: 10x6x2 Bags Only", year: true },
+  "ford-field": { title: "Ford Field Bag Policy: Clear 12x6x12 or Clutch", year: true },
+  "acrisure-stadium": { title: "Acrisure Stadium Bag Policy: Clear Bag or Clutch" },
+  "toyota-center": { title: "Toyota Center Bag Policy: 10x6x2 Bags & Concerts" },
+  "madison-square-garden": { title: "Madison Square Garden Bag Policy: 22x14x9 Bags", year: true },
+  "target-center": { title: "Target Center Bag Policy: 5x9 Clutch Only", year: true },
 };
 
 const VENUE_DESCRIPTION_OVERRIDES: Record<string, string> = {
   "arrowhead-stadium":
-    'Arrowhead Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Regular purses are not allowed. Verified Dec 2026.',
+    'Arrowhead Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Regular purses are not allowed. Verified {verified}.',
   "td-garden":
-    'TD Garden bag policy: small bags, clutches and wristlets only, max 6" x 4" x 1.5". Larger bags are not allowed. Concerts may differ. Verified Dec 2026.',
+    'TD Garden bag policy: small bags, clutches and wristlets only, max 6" x 4" x 1.5". Larger bags are not allowed. Concerts may differ. Verified {verified}.',
   "chase-center":
     'Chase Center bag policy: bags and purses up to 14" x 14" x 6". Bags need not be clear. Backpacks are not permitted. Concert pages repeat this rule.',
   "mercedes-benz-stadium":
-    'Mercedes-Benz Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Concert pages list the same rules. Verified 2026.',
+    'Mercedes-Benz Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Concert pages list the same rules. Verified {year}.',
   "ball-arena":
-    'Ball Arena bag policy: clutches, wristlets and fanny packs 4" x 6" x 1.5" or smaller. Bags and purses are not allowed. Same rule for most events. 2026.',
+    'Ball Arena bag policy: clutches, wristlets and fanny packs 4" x 6" x 1.5" or smaller. Bags and purses are not allowed. Same rule for most events. {year}.',
   "kaseya-center":
-    'Kaseya Center bag policy: only bags not exceeding 10" x 6" x 2". Larger bags, purses and backpacks are prohibited. Medical and infant bags allowed. 2026.',
+    'Kaseya Center bag policy: only bags not exceeding 10" x 6" x 2". Larger bags, purses and backpacks are prohibited. Medical and infant bags allowed. {year}.',
   "ford-field":
-    'Ford Field bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Regular purses and backpacks are not allowed. Verified 2026.',
+    'Ford Field bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Regular purses and backpacks are not allowed. Verified {year}.',
   "acrisure-stadium":
-    'Acrisure Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Concert pages use the same NFL clear-bag rule. 2026.',
+    'Acrisure Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Concert pages use the same NFL clear-bag rule. {year}.',
   "toyota-center":
-    'Toyota Center bag policy: bags no larger than 10" x 6" x 2". Concerts use the same size limit. Rockets games require designated bag entrances. 2026.',
+    'Toyota Center bag policy: bags no larger than 10" x 6" x 2". Concerts use the same size limit. Rockets games require designated bag entrances. {year}.',
   "madison-square-garden":
-    'Madison Square Garden bag policy: bags need not be clear, but oversized bags larger than 22" x 14" x 9" are prohibited. All bags are X-ray screened. 2026.',
+    'Madison Square Garden bag policy: bags need not be clear, but oversized bags larger than 22" x 14" x 9" are prohibited. All bags are X-ray screened. {year}.',
   "target-center":
-    'Target Center bag policy: small clutch only, max 5" x 9". Larger purses are prohibited. Concert rules can differ by event. Verified Dec 2026.',
+    'Target Center bag policy: small clutch only, max 5" x 9". Larger purses are prohibited. Concert rules can differ by event. Verified {verified}.',
   "us-bank-stadium":
-    'U.S. Bank Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Other events, including concerts, can differ. 2026.',
+    'U.S. Bank Stadium bag policy: clear bag up to 12" x 6" x 12", or a small clutch up to 4.5" x 6.5". Other events, including concerts, can differ. {year}.',
 };
+
+function fillDescriptionOverride(template: string, v: Venue): string {
+  const year = seoYear(v.lastVerified) ?? "";
+  const verified = v.lastVerified ? verifiedMonth(v.lastVerified) : year;
+  return template.replaceAll("{verified}", verified).replaceAll("{year}", year);
+}
 
 export interface BagAllowance {
   clearPretty: string | null;
@@ -252,11 +270,11 @@ function titleFacts(v: Venue): string[] {
 }
 
 export function venueSeoTitle(v: Venue): string {
+  const year = seoYear(v.lastVerified);
   const override = VENUE_TITLE_OVERRIDES[v.slug];
-  if (override) return override;
+  if (override) return override.year ? withSeoYear(override.title, year) : override.title;
 
   const base = `${v.name} Bag Policy`;
-  const year = verifiedYear(v.lastVerified);
   const concerts = hasConcertPolicy(v);
   const facts = shortTitleFacts(v);
 
@@ -328,7 +346,7 @@ function fitDescription(text: string): string {
 
 export function venueSeoDescription(v: Venue): string {
   const override = VENUE_DESCRIPTION_OVERRIDES[v.slug];
-  if (override) return fitDescription(override);
+  if (override) return fitDescription(fillDescriptionOverride(override, v));
 
   const fact = descriptionFact(v);
   const month = v.lastVerified ? verifiedMonth(v.lastVerified) : "";
