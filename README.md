@@ -65,6 +65,8 @@ Bag policy verdicts:
 
 ## Weekly update routine
 
+Start with **`docs/VERIFICATION_LOG.md`**: it records what was last checked, the sources used and what is still open. Add an entry after each pass.
+
 For each venue whose official policy page changed (or on the weekly pass):
 
 1. Open the venue's `officialSource.url` and compare it with the stored fields.
