@@ -1,5 +1,6 @@
 import type { BagPolicyVerdict, ItemStatus, League, Venue } from "@/data/types";
 import { BAG_VERDICT_LABELS } from "@/data/types";
+import { SITE_YEAR } from "@/config/site";
 import { leagueListSummary, leagueVenueNoun, venueCount, venueInLeague, venues, venuesByLeague } from "@/lib/venues";
 
 export const ITEM_STATUS_LABELS: Record<ItemStatus, string> = {
@@ -581,7 +582,7 @@ function cashlessGuide(): Guide {
   return {
     slug: "cashless-stadiums-and-arenas",
     shortTitle: "Cashless Stadiums & Arenas",
-    title: "Are Stadiums Cashless in 2026? Venue-by-Venue List",
+    title: `Are Stadiums Cashless in ${SITE_YEAR}? Venue-by-Venue List`,
     h1: "Are Stadiums Cashless? Cards, Mobile Pay and Reverse ATMs",
     description:
       "Most major stadiums take only cards and mobile pay. See which NFL, NBA, MLB, NHL, NWSL and MLS venues are cashless, and how reverse ATMs work.",
@@ -615,7 +616,7 @@ function waterGuide(): Guide {
   return {
     slug: "stadium-water-bottle-rules",
     shortTitle: "Water Bottle Rules",
-    title: "Can You Bring a Water Bottle Into a Stadium? 2026",
+    title: `Can You Bring a Water Bottle Into a Stadium? ${SITE_YEAR}`,
     h1: "Can You Bring a Water Bottle Into a Stadium?",
     description:
       "Some stadiums allow a sealed bottle, some allow an empty reusable, and others ban outside bottles. Compare water bottle rules venue by venue.",
