@@ -46,7 +46,7 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "State Farm Stadium is a cashless venue, including parking areas, which accept credit cards only."
+      "note": "State Farm Stadium is a cashless venue, including parking areas, which accept credit cards only. Cash-to-card ATMs are available throughout the stadium."
     },
     "mobileTicketing": {
       "required": true,
@@ -1119,8 +1119,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Arrowhead Stadium is cashless. Mastercard, American Express, Visa and Discover are accepted."
     },
     "mobileTicketing": {
       "required": null,
@@ -1140,7 +1140,8 @@
     },
     "lastVerified": "2027-01-01",
     "notes": [
-      "Formerly GEHA Field at Arrowhead Stadium; the stadium returned to the name Arrowhead Stadium for the 2026 season."
+      "Formerly GEHA Field at Arrowhead Stadium; the stadium returned to the name Arrowhead Stadium for the 2026 season.",
+      "Additional official source: https://www.arrowheadstadiumkc.com/plan-your-visit/know-before-you-go"
     ]
   },
   {
@@ -1315,7 +1316,7 @@
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "Factory-sealed plastic bottles of water 20 oz or less."
+        "note": "Factory-sealed plastic bottles of water 20 oz or less are allowed. Reusable water bottles are not permitted."
       },
       "cameras": {
         "status": "restricted",
@@ -1384,7 +1385,7 @@
       },
       "waterBottles": {
         "status": "restricted",
-        "note": "One section allows one 32 oz factory-sealed plastic water bottle or one 32 oz empty reusable bottle; another says one 20 oz factory-sealed bottle. Bottles and cans otherwise prohibited."
+        "note": "Vikings games: one factory-sealed plastic water bottle up to 32 oz, or one empty reusable bottle up to 32 oz (no metal or glass). Other events vary: one section of the official guide allows one 20 oz factory-sealed bottle and another says to check the event page. Other bottles and cans are prohibited."
       },
       "cameras": {
         "status": "restricted",
@@ -1963,7 +1964,7 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "All food and beverage locations are cashless, and all parking lots require cashless payment."
+      "note": "All food and beverage locations are cashless, and all parking lots require cashless payment. Reverse ATMs at select locations convert cash to a Visa value card."
     },
     "mobileTicketing": {
       "required": true,
@@ -2109,7 +2110,7 @@
     },
     "cashless": {
       "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "note": "Cashless status is not confirmed for the whole stadium on the official pages we checked. Gameday beverage service at the sportsbook is cashless. Bring a card or mobile wallet."
     },
     "mobileTicketing": {
       "required": null,
@@ -2393,7 +2394,7 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Cashless; concession stands, bars and retail accept major credit/debit cards and mobile payments."
+      "note": "Cashless; concession stands, bars and retail accept major credit/debit cards and mobile payments. Cash-to-card kiosks are located throughout the arena."
     },
     "mobileTicketing": {
       "required": true,
@@ -2819,7 +2820,7 @@
     },
     "cashless": {
       "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "note": "The official guides we checked do not say outright that Chase Center is cashless. The 2026-27 Warriors guide lists three cash-to-card kiosks, at Portals 10, 22 and 55. Bring a card or mobile wallet."
     },
     "mobileTicketing": {
       "required": null,
@@ -2942,8 +2943,8 @@
         "note": "Not stated on the official page we checked. Rental phone charging stations are at Sections 2, 5, 17 and 116 and across from Sections 207 and 226."
       },
       "waterBottles": {
-        "status": "prohibited",
-        "note": "Cans, bottles, coolers or similar containers and outside food or drinks are on the prohibited list."
+        "status": "restricted",
+        "note": "One empty plastic refillable bottle, 32 oz or smaller, is allowed per guest to fill inside. Other bottles, cans, coolers and outside food or drinks are prohibited."
       },
       "cameras": {
         "status": "restricted",
@@ -2981,7 +2982,8 @@
     },
     "lastVerified": "2027-01-01",
     "notes": [
-      "Collapsible strollers may be stored beneath your seat."
+      "Collapsible strollers may be stored beneath your seat.",
+      "Additional official source: https://www.gainbridgefieldhouse.com/plan-your-visit/a-z-guide"
     ],
     "pursePolicy": "Gainbridge Fieldhouse prohibits bags larger than 6\" x 10\" x 2\". The official prohibited-items page does not state a separate purse exception.",
     "concertBagPolicy": "Gainbridge Fieldhouse says items on the prohibited list are subject to change based on individual events. Check the Know Before You Go email for the event."
@@ -3656,8 +3658,8 @@
       }
     },
     "cashless": {
-      "status": "not-confirmed",
-      "note": "Cashless status not confirmed on the official page we checked. Bring a card or mobile wallet."
+      "status": "cashless",
+      "note": "Kia Center is 100% cashless for all transactions inside the arena, including food, beverage and merchandise. The box office accepts cash."
     },
     "mobileTicketing": {
       "required": true,
@@ -3676,7 +3678,10 @@
     },
     "lastVerified": "2027-01-01",
     "pursePolicy": "Purses are included in Kia Center's no-bag policy. Guests may bring one small clutch 4.5\" x 6.5\" x 1\" or less. The page also says exceptions are made for small clutch bags no larger than 6.5\" x 4.5\".",
-    "concertBagPolicy": "Kia Center says bags are not permitted at Kia Center events. Camera rules differ for other events, but the bag-policy page does not publish a separate concert bag size."
+    "concertBagPolicy": "Kia Center says bags are not permitted at Kia Center events. Camera rules differ for other events, but the bag-policy page does not publish a separate concert bag size.",
+    "notes": [
+      "Additional official sources: https://www.nba.com/magic/frequently-asked-questions and https://www.kiacenter.com/box-office"
+    ]
   },
   {
     "slug": "xfinity-mobile-arena",
@@ -4510,7 +4515,7 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "Tropicana Field is cash-free. Credit cards, debit cards and Rays Wallet payments are accepted for concessions, merchandise and parking."
+      "note": "Tropicana Field is cash-free. Credit cards, debit cards and Rays Wallet payments are accepted for concessions, merchandise and parking. Reverse ATMs are across from the Gate 3 Guest Services desk and in the 3rd Base Food Hall."
     },
     "mobileTicketing": {
       "required": true,
@@ -5829,7 +5834,7 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "American Family Field is cashless at concession stands and at all retail locations and portable kiosks. Credit/debit cards, Brewers Gift Cards, Apple Pay, Google Pay and pre-paid cards are accepted. Cash-to-card kiosks are next to Guest Relations near Section 116, behind Section 221 and near Section 418."
+      "note": "American Family Field is cashless at concession stands and at all retail locations and portable kiosks. Credit/debit cards, Brewers Gift Cards, Apple Pay, Google Pay and pre-paid cards are accepted. ATMs are on the Field Level."
     },
     "mobileTicketing": {
       "required": null,
