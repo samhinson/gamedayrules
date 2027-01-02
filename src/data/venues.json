@@ -1169,8 +1169,8 @@
     },
     "items": {
       "portableChargers": {
-        "status": "allowed",
-        "note": "chargeFUZE mobile charging kiosks rent portable chargers throughout the stadium."
+        "status": "not-stated",
+        "note": "Not stated on the official pages we checked. chargeFUZE kiosks throughout the stadium rent portable chargers."
       },
       "waterBottles": {
         "status": "restricted",
@@ -1198,7 +1198,8 @@
       "note": "Entry with a valid electronic ticket on a mobile device (or commemorative ticket stock). PDF print-at-home tickets not accepted."
     },
     "parking": [
-      "Stadium parking lots are sold through ParkMobile or SpotHero; buy in advance. Lots clear one hour after the event.",
+      "Single-event and game-day parking passes are sold through the SpotHero app and must be bought in advance. Lots open about four hours before kickoff for Raiders games, there is no re-entry, and lots are cleared one hour after the event.",
+      "The best walking route is from Las Vegas Blvd. over the Hacienda Bridge, which closes to cars on select event days.",
       "The ADA drop-off lot is in Lot B near Gate 2."
     ],
     "transit": [
@@ -1209,7 +1210,7 @@
       "url": "https://www.allegiantstadium.com/plan-your-visit/a-z-guide",
       "label": "Allegiant Stadium A-Z Guide"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "notes": [
       "Strollers are prohibited and can be checked at bag check for $20."
     ],
@@ -1617,8 +1618,9 @@
       "note": "Tickets to all events are accessible via mobile device only."
     },
     "parking": [
-      "The MetLife Sports Complex has about 27,500 parking spaces on the east and west sides.",
-      "Bus parking is in Lot L."
+      "The MetLife Sports Complex has about 27,500 parking spaces on the east and west sides. Prices vary by event; parking can be paid with cash, credit card or a pre-paid permit.",
+      "Tailgating is permitted at MetLife Stadium.",
+      "Bus parking is in Lot L; chartered buses should exit from the MetLife or Moody's Gates."
     ],
     "transit": [
       "NJ TRANSIT Meadowlands Rail Service runs from Secaucus Junction for events over 50,000.",
@@ -1629,7 +1631,7 @@
       "url": "https://www.metlifestadium.com/plan-your-visit/clear-bag-policy",
       "label": "MetLife Stadium Bag Policy"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "pursePolicy": "Small non-clear purses or handbags (clutch-type bags) 4.5\" x 6.5\" or less are permitted, one per person. Non-clear purses or handbags larger than that are not permitted.",
     "concertBagPolicy": "MetLife Stadium says permissible bags follow the policy of the event. Bag check is complimentary for NFL events and $5 for non-NFL events. Check the specific event policy before a concert."
   },
@@ -2624,7 +2626,7 @@
       "url": "https://www.americanairlinescenter.com/plan-your-visit/arena-faq",
       "label": "American Airlines Center Arena FAQ"
     },
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "ball-arena",
@@ -2729,7 +2731,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked. Phone charging battery rentals are available at the main entrances."
+        "note": "Not stated on the official page we checked. Phone charging battery rentals are available at the main entrances and on the Upper Concourse at Portal 58."
       },
       "waterBottles": {
         "status": "restricted",
@@ -2754,7 +2756,7 @@
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "note": "All events use mobile ticketing as the primary method of entry; tickets are scanned from your phone."
     },
     "parking": [
       "Garages include the Trinity Health Garage, UWM Garage, Temple West Garage, Comerica Garage, McLaren Garage and Tigers Garage.",
@@ -2768,7 +2770,7 @@
       "url": "https://www.313presents.com/venue/little-caesars-arena/little-caesars-a-z-guide",
       "label": "Little Caesars Arena A-Z Guide"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "notes": [
       "Strollers are allowed in the venue but not in the seating area."
     ]
@@ -3049,7 +3051,7 @@
       "url": "https://www.intuitdome.com/about/a-z-guide",
       "label": "Intuit Dome A-Z Guide"
     },
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "crypto-com-arena",
@@ -3250,14 +3252,14 @@
       "Several lots directly adjacent to the arena have been permanently eliminated; use alternative nearby lots. The P2 Garage is also referenced for parking."
     ],
     "transit": [
-      "Take MetroRail to Government Center Station, transfer to MetroMover's Omni Loop and get off at Park West Station.",
+      "Take MetroRail to Government Center Station, transfer to MetroMover's Omni Loop and get off at Park West Station. MetroRail runs 5 AM to midnight and may run until 1 AM after special events.",
       "Uber/rideshare drop-off is at the corner of Bayshore Drive and HEAT Blvd., near Gate 6. Bus and taxi drop-off is at Gate 3 on NE 8th Street."
     ],
     "officialSource": {
       "url": "https://www.kaseyacenter.com/guest-services/a-z-guide",
       "label": "Kaseya Center A-Z Guide"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "pursePolicy": "Kaseya Center prohibits bags, purses, backpacks, briefcases and duffle bags larger than 10\" x 6\" x 2\". Medical and infant bags are permitted and must go through an X-ray machine."
   },
   {
@@ -3377,14 +3379,14 @@
     },
     "cashless": {
       "status": "cashless",
-      "note": "All concessions and merchandise stands inside Target Center are cashless."
+      "note": "All concessions, ticketing and merchandise stands are cashless. Concession stands take Apple Pay and Google Pay; the box office does not take Apple Pay, Google Pay or cash."
     },
     "mobileTicketing": {
       "required": null,
-      "note": "Most NBA teams use mobile tickets in the team app or Ticketmaster. Load tickets before you arrive."
+      "note": "Tickets are in the AXS or Ticketmaster app depending on the event. Refresh the app before you arrive."
     },
     "parking": [
-      "Target Center is connected by skyway to Ramps A and B and the Mayo Clinic Square Ramp. About 25,000 spaces are in downtown lots and ramps; reserve through SpotHero.",
+      "Target Center is connected by skyway to Ramps A and B and the Mayo Clinic Square Ramp. Nearly 25,000 spaces are in 38 downtown lots and ramps, and limited metered street parking is available; reserve through SpotHero.",
       "The ADA drop-off is at 1st Ave and 6th St, entering the Life Time Lobby."
     ],
     "transit": [
@@ -3394,7 +3396,7 @@
       "url": "https://www.targetcenter.com/plan-your-visit-1/faqs",
       "label": "Target Center Arena Policies & FAQ"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "notes": [
       "Strollers are not permitted inside Target Center."
     ],
@@ -4983,7 +4985,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Reliant Charging Stations throughout the park rent power packs (free for the first day), which can be returned to any Reliant kiosk."
       },
       "waterBottles": {
         "status": "restricted",
@@ -5007,11 +5009,11 @@
       "note": "Daikin Park is cashless. Reverse ATMs are at Sections 108, 218, 315 and near the Team Store in center field. Astros-owned parking lots are cashless."
     },
     "mobileTicketing": {
-      "required": null,
-      "note": "Most MLB teams use mobile tickets in the MLB Ballpark app. Load tickets before you arrive."
+      "required": true,
+      "note": "All fans must use the MLB Ballpark app or Mobile Account Manager to enter. PDFs, screenshots and photos of tickets are not accepted, and tickets cannot be printed on site."
     },
     "parking": [
-      "About 25,000 parking spaces in private lots and garages are within a half-mile of Daikin Park.",
+      "About 25,000 parking spaces in private lots and garages are within a half-mile of Daikin Park, plus thousands of on-street spaces. Astros-owned lots are cashless.",
       "Individual game parking passes are available in Lot C. Nearby parking can be booked through SpotHero."
     ],
     "transit": [
@@ -5026,7 +5028,7 @@
       "Formerly Minute Maid Park.",
       "Outside food is allowed if contained in a clear plastic bag no larger than one gallon."
     ],
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "angel-stadium",
@@ -5166,7 +5168,7 @@
       "The Athletics are playing at Sutter Health Park in West Sacramento through the 2027 season before moving to Las Vegas.",
       "No outside food or beverage is permitted, except reasonably sized bags of peanuts and/or sunflower seeds."
     ],
-    "lastVerified": "2026-12-24"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "t-mobile-park",
@@ -5265,7 +5267,7 @@
     "items": {
       "portableChargers": {
         "status": "not-stated",
-        "note": "Not stated on the official page we checked."
+        "note": "Not stated on the official page we checked. Four ChargeFuze stations in the ballpark rent portable phone chargers."
       },
       "waterBottles": {
         "status": "restricted",
@@ -5307,7 +5309,7 @@
     "notes": [
       "Outside food is allowed in a sealed clear quart-sized (or smaller) plastic bag, one per ticket."
     ],
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "truist-park",
@@ -6063,7 +6065,7 @@
     "notes": [
       "Food is permitted in a clear plastic bag; small food items are allowed."
     ],
-    "lastVerified": "2027-01-01"
+    "lastVerified": "2027-01-02"
   },
   {
     "slug": "coors-field",
@@ -6643,7 +6645,7 @@
       "url": "https://www.benchmarkintlarena.com/arena-info/a-z-faq",
       "label": "Benchmark International Arena Guide"
     },
-    "lastVerified": "2027-01-01",
+    "lastVerified": "2027-01-02",
     "notes": [
       "Outside food and beverages are prohibited except for medical purposes. Other prohibited items include weapons, sharp objects, laser pointers, noisemakers and wrapped gifts.",
       "No re-entry during hockey games or events.",
